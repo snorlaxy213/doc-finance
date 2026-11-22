@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-07-15T01:15:30+08:00",
+  "updated_at": "2026-11-23T00:50:37+08:00",
   "sources": [
     {
       "source_id": "SRC-20260310-656099b5",
@@ -246,6 +246,258 @@
       "retrieved_at": "2026-07-15T01:06:50+08:00",
       "used_by": [
         "天赐材料_002709_基本面分析_20260708.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-cb2c105b",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641422.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026_正式披露_1225641422.pdf",
+      "sha256": "cb2c105bd720ae840d81b414f4c8d3187543d607c1cdbf0ace5ed5369ea2f800",
+      "bytes": 222905,
+      "pages": 11,
+      "retrieved_at": "2026-11-23T00:47:55+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260821-468d3cf9",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260821",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225486883.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260821_2026H1_半年度报告_1225486883.pdf",
+      "sha256": "468d3cf99dd9f9ff1e4383690dc2909ad7074cb7815dd189193afba312fb023b",
+      "bytes": 1708601,
+      "pages": null,
+      "retrieved_at": "2026-11-23T00:47:55+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261106-90caed7e",
+      "title": "与亿纬锂能签订长期供货协议",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261106",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225659647.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261106_期间待核验_正式披露_1225659647.pdf",
+      "sha256": "90caed7ecee8434b8d7313c3b1c912b02d6db7f92fd684458479038eae2406dd",
+      "bytes": 132335,
+      "pages": null,
+      "retrieved_at": "2026-11-23T00:47:55+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261113-ac537c8d",
+      "title": "池州投资项目",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261113",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669640.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261113_期间待核验_正式披露_1225669640.pdf",
+      "sha256": "ac537c8d301848eb2ae93560c10778c5c4aebe30d26fc900f91ba7d97b896bbf",
+      "bytes": 152563,
+      "pages": 4,
+      "retrieved_at": "2026-11-23T00:47:55+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261113-d9241f92",
+      "title": "回购方案",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261113",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669638.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261113_期间待核验_正式披露_1225669638.pdf",
+      "sha256": "d9241f922478178b19b3e0664bb1698702dcad570947aa35154abbe40c53e3fd",
+      "bytes": 215002,
+      "pages": null,
+      "retrieved_at": "2026-11-23T00:47:55+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261120-e992379f",
+      "title": "回购事项前十名股东",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261120",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-20/1225680135.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261120_期间待核验_正式披露_1225680135.pdf",
+      "sha256": "e992379f2fb8d5090a0dcdabc64ce94c8863b6a4bea3e38c561b1dfeae87d40a",
+      "bytes": 115484,
+      "pages": null,
+      "retrieved_at": "2026-11-23T00:47:56+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261008-3b5d626b",
+      "title": "聆讯后资料集公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261008",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-08/1225595407.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261008_期间待核验_正式披露_1225595407.pdf",
+      "sha256": "3b5d626b03921b6a81eaca32b0c2d00ca857d4b941e764cbd44509a742705496",
+      "bytes": 124290,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T00:47:56+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260831-b1d6f598",
+      "title": "泉果旭源2026年中期报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260831",
+      "official_url": "https://app.qgfund.com/static/files/fundnoticetype/2026/20260831/%E6%B3%89%E6%9E%9C%E6%97%AD%E6%BA%90%E4%B8%89%E5%B9%B4%E6%8C%81%E6%9C%89%E6%9C%9F%E6%B7%B7%E5%90%88%E5%9E%8B%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%912026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E6%8A%A5%E5%91%8A.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260831_2026H1_半年度报告__90_E4_B8_89_E5_B9_B4_E6_8C_81_E6_9C_89_E6_9C_9F.pdf",
+      "sha256": "b1d6f5980d45929c5a5b6a37a96143483b26eb754ced76d363e77fe6f6eac167",
+      "bytes": 1198281,
+      "pages": 45,
+      "retrieved_at": "2026-11-23T00:49:39+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261026-f93a2eb8",
+      "title": "泉果旭源2026年第3季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261026",
+      "official_url": "https://app.qgfund.com/static/files/fundnoticetype/2026/20261026/%E6%B3%89%E6%9E%9C%E6%97%AD%E6%BA%90%E4%B8%89%E5%B9%B4%E6%8C%81%E6%9C%89%E6%9C%9F%E6%B7%B7%E5%90%88%E5%9E%8B%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%912026%E5%B9%B4%E7%AC%AC3%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261026_2026_正式披露__90_E4_B8_89_E5_B9_B4_E6_8C_81_E6_9C_89_E6_9C_9F.pdf",
+      "sha256": "f93a2eb8be5e692288c1dcab98d2b383bc0d5dddc1108afa1cdff09a8976571a",
+      "bytes": 493345,
+      "pages": 12,
+      "retrieved_at": "2026-11-23T00:49:40+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261102-a87b9233",
+      "title": "业绩说明会",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261102",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-02/1225654364.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261102_期间待核验_正式披露_1225654364.pdf",
+      "sha256": "a87b923310c2856d3b483855a51beb23a518482d62afdd02bda6b56c6ca1bd98",
+      "bytes": 141499,
+      "pages": null,
+      "retrieved_at": "2026-11-23T00:49:40+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-855fe31f",
+      "title": "新宙邦2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627130.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_1225627130.pdf",
+      "sha256": "855fe31fa538338b753aaebcac34857a3f6df5d52f6a41664c92f5ef7351c91a",
+      "bytes": 226202,
+      "pages": 13,
+      "retrieved_at": "2026-11-23T00:49:40+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-d8c687a2",
+      "title": "子公司担保",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261030",
+      "official_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-30/12678400.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_期间待核验_正式披露_12678400.pdf",
+      "sha256": "d8c687a207f879b10615cb780f178424350dcbc51978ee61decab33c69d865d4",
+      "bytes": 142358,
+      "pages": null,
+      "retrieved_at": "2026-11-23T00:50:36+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260827-57094685",
+      "title": "中期权益分派实施",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260827",
+      "official_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-8/2026-08-27/12553088.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260827_期间待核验_正式披露_12553088.pdf",
+      "sha256": "57094685268daebc6f030923bca06a814d3100921db563dca773f964936666c0",
+      "bytes": 123992,
+      "pages": 4,
+      "retrieved_at": "2026-11-23T00:50:36+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251031-0fef0b8f",
+      "title": "2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251031",
+      "official_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2025-10-31/aa133ec5-cbf8-4f89-b4a7-8523e619e8ef.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251031_2025Q3_第三季度报告_aa133ec5-cbf8-4f89-b4a7-8523e619e8ef.pdf",
+      "sha256": "0fef0b8f1e4a86e3e03bf39d5717694c2236e8d3f1deb1392442b30f96404d15",
+      "bytes": 982397,
+      "pages": null,
+      "retrieved_at": "2026-11-23T00:50:37+08:00",
+      "used_by": [
+        "天赐材料_002709_基本面分析_20261123_004704.md"
       ],
       "status": "已归档"
     }
