@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-26T12:41:30+08:00",
+  "updated_at": "2026-11-23T00:22:27+08:00",
   "sources": [
     {
       "source_id": "SRC-20240429-d4e2039f",
@@ -16,7 +16,8 @@
       "pages": 306,
       "retrieved_at": "2026-09-26T12:29:38+08:00",
       "used_by": [
-        "智光电气_002169_基本面分析_20260926_124021.md"
+        "智光电气_002169_基本面分析_20260926_124021.md",
+        "智光电气_002169_基本面分析_20261123_001749.md"
       ],
       "status": "已归档"
     },
@@ -34,7 +35,8 @@
       "pages": 269,
       "retrieved_at": "2026-09-26T12:29:37+08:00",
       "used_by": [
-        "智光电气_002169_基本面分析_20260926_124021.md"
+        "智光电气_002169_基本面分析_20260926_124021.md",
+        "智光电气_002169_基本面分析_20261123_001749.md"
       ],
       "status": "已归档"
     },
@@ -70,7 +72,8 @@
       "pages": 256,
       "retrieved_at": "2026-09-26T12:29:37+08:00",
       "used_by": [
-        "智光电气_002169_基本面分析_20260926_124021.md"
+        "智光电气_002169_基本面分析_20260926_124021.md",
+        "智光电气_002169_基本面分析_20261123_001749.md"
       ],
       "status": "已归档"
     },
@@ -88,7 +91,8 @@
       "pages": 3,
       "retrieved_at": "2026-09-26T12:33:06+08:00",
       "used_by": [
-        "智光电气_002169_基本面分析_20260926_124021.md"
+        "智光电气_002169_基本面分析_20260926_124021.md",
+        "智光电气_002169_基本面分析_20261123_001749.md"
       ],
       "status": "已归档"
     },
@@ -124,7 +128,8 @@
       "pages": 3,
       "retrieved_at": "2026-09-26T12:29:39+08:00",
       "used_by": [
-        "智光电气_002169_基本面分析_20260926_124021.md"
+        "智光电气_002169_基本面分析_20260926_124021.md",
+        "智光电气_002169_基本面分析_20261123_001749.md"
       ],
       "status": "已归档"
     },
@@ -142,7 +147,8 @@
       "pages": 4,
       "retrieved_at": "2026-09-26T12:29:40+08:00",
       "used_by": [
-        "智光电气_002169_基本面分析_20260926_124021.md"
+        "智光电气_002169_基本面分析_20260926_124021.md",
+        "智光电气_002169_基本面分析_20261123_001749.md"
       ],
       "status": "已归档"
     },
@@ -160,7 +166,8 @@
       "pages": 204,
       "retrieved_at": "2026-09-26T12:29:36+08:00",
       "used_by": [
-        "智光电气_002169_基本面分析_20260926_124021.md"
+        "智光电气_002169_基本面分析_20260926_124021.md",
+        "智光电气_002169_基本面分析_20261123_001749.md"
       ],
       "status": "已归档"
     },
@@ -196,7 +203,8 @@
       "pages": 3,
       "retrieved_at": "2026-09-26T12:29:39+08:00",
       "used_by": [
-        "智光电气_002169_基本面分析_20260926_124021.md"
+        "智光电气_002169_基本面分析_20260926_124021.md",
+        "智光电气_002169_基本面分析_20261123_001749.md"
       ],
       "status": "已归档"
     },
@@ -233,6 +241,332 @@
       "retrieved_at": "2026-09-26T12:37:06+08:00",
       "used_by": [
         "智光电气_002169_基本面分析_20260926_124021.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-f2b941c1",
+      "title": "智光电气2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639006.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225639006.pdf",
+      "sha256": "f2b941c1af9afae5ca2dcd17d1018de0efe854d2e587dbcb7654ceafd8a70459",
+      "bytes": 197060,
+      "pages": 12,
+      "retrieved_at": "2026-11-23T00:17:49+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251029-dd658197",
+      "title": "智光电气2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-29/1224750192.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251029_2025Q3_第三季度报告_1224750192.pdf",
+      "sha256": "dd6581974ed5601313655456a6951386395114be9eaac17f18c6d710d2b7f4fe",
+      "bytes": 205913,
+      "pages": 12,
+      "retrieved_at": "2026-11-23T00:17:49+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260422-b35bc50d",
+      "title": "智光电气2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260422",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225134484.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260422_2026Q1_第一季度报告_1225134484.pdf",
+      "sha256": "b35bc50d9487797b9a96ebdf9d9d9db89e1423098e2167671bf3bec58c188060",
+      "bytes": 432863,
+      "pages": 12,
+      "retrieved_at": "2026-11-23T00:17:49+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261107-f8ab209e",
+      "title": "2026年11月储能客户订单公告",
+      "document_type": "合同订单",
+      "period": "2026",
+      "published_date": "20261107",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225662445.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261107_2026_合同订单_1225662445.pdf",
+      "sha256": "f8ab209ef2ed6d04130585f5f65da803f165396e01f823e8b2d980d191704ee7",
+      "bytes": 174263,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T00:17:50+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261102-83ffa1bc",
+      "title": "2026年11月2日投资者关系活动记录",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261102",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-02/1225653799.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261102_2026_正式披露_1225653799.pdf",
+      "sha256": "83ffa1bc7a353a4a93a9a0ffe23d5ad6cbe66133fd8c896ce7048b59fb8631c5",
+      "bytes": 135422,
+      "pages": 4,
+      "retrieved_at": "2026-11-23T00:17:50+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261031-af0ea4bb",
+      "title": "2026年智光储能少数股权收购进展",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646816.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261031_2026_正式披露_1225646816.pdf",
+      "sha256": "af0ea4bb3e2c2644a9a1cb26ab58119c10027386720e4ea0fdbe6773d20d8458",
+      "bytes": 174132,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T00:17:50+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261106-51597027",
+      "title": "2026年11月担保进展公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261106",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225658900.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261106_2026_正式披露_1225658900.pdf",
+      "sha256": "515970278a8d4c4eea1ee9eb56fb105996dcdd0e14cfabc05b55bad8fa5aed5f",
+      "bytes": 189825,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T00:17:50+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261024-89c08379",
+      "title": "2026年10月控股股东解押公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619279.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261024_2026_正式披露_1225619279.pdf",
+      "sha256": "89c0837915b5c859290876e8cba0dc00279ea8d73c4e9f75170b1b550c4dd93b",
+      "bytes": 170048,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T00:17:50+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-d06f90cc",
+      "title": "2026年度日常关联交易额度调整",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639009.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026_正式披露_1225639009.pdf",
+      "sha256": "d06f90cc0472fe919a1f579849e2358a47df4610ff67ac9f8a5dd1f5b87a891d",
+      "bytes": 209221,
+      "pages": 4,
+      "retrieved_at": "2026-11-23T00:17:50+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261014-43709747",
+      "title": "2026年粤芯半导体上市事项更正公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261014",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603196.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261014_2026_正式披露_1225603196.pdf",
+      "sha256": "4370974710530983b8e754300c4ffae3d2a69fc3399d2a0fff968c261231b456",
+      "bytes": 182919,
+      "pages": 1,
+      "retrieved_at": "2026-11-23T00:17:50+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20240706-624a2cd6",
+      "title": "2024年行政监管措施公告",
+      "document_type": "监管公告",
+      "period": "2024",
+      "published_date": "20240706",
+      "official_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2024-07-05/f2b13421-809d-4438-9604-836e1104cf55.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2024/20240706_2024_监管公告_f2b13421-809d-4438-9604-836e1104cf55.pdf",
+      "sha256": "624a2cd6b6e3580c42f08e4dde199e043c5998c9182a9f2c0089b3d3c972bc5e",
+      "bytes": 374058,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T00:17:51+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档",
+      "date_override": "20240706"
+    },
+    {
+      "source_id": "SRC-20261028-f823e7d3",
+      "title": "上能电气2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628965.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_2026Q3_第三季度报告_1225628965.pdf",
+      "sha256": "f823e7d32b6f5507b9eb841344bc13e37f4534fd48ba737e0ef51c829421f644",
+      "bytes": 322044,
+      "pages": 12,
+      "retrieved_at": "2026-11-23T00:17:51+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261023-11668c43",
+      "title": "盛弘股份2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615748.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261023_2026Q3_第三季度报告_1225615748.pdf",
+      "sha256": "11668c43371f0d80f75f63bea916801a04059b33a7ede07194d29edeb674ea1f",
+      "bytes": 360851,
+      "pages": 12,
+      "retrieved_at": "2026-11-23T00:17:51+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260831-e232acaf",
+      "title": "华夏中证电网设备主题ETF 2026年中期报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260831",
+      "official_url": "https://www.chinaamc.com.cn/upload/resources/file/2026/08/31/018fef71893f41f98710711487fcb31c.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260831_2026H1_半年度报告_018fef71893f41f98710711487fcb31c.pdf",
+      "sha256": "e232acafa4c70915c033524838fa2e8ede1f73ca4ff24424db7801dc04d1179a",
+      "bytes": 1518057,
+      "pages": 53,
+      "retrieved_at": "2026-11-23T00:17:54+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-332e2a5a",
+      "title": "华夏中证电网设备主题ETF 2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://www.chinaamc.com.cn/front/front/file/preview/78398eaec548d07ed65095b0c12bdfb2/%E5%8D%8E%E5%A4%8F%E4%B8%AD%E8%AF%81%E7%94%B5%E7%BD%91%E8%AE%BE%E5%A4%87%E4%B8%BB%E9%A2%98%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%912026%E5%B9%B4%E7%AC%AC3%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告__81_E7_94_B5_E7_BD_91_E8_AE_BE_E5_A4_87_E4_B8_BB.pdf",
+      "sha256": "332e2a5adb6e0fb1e58643e25a26f7d109d95097e417eb03e21103648820c502",
+      "bytes": 491514,
+      "pages": 13,
+      "retrieved_at": "2026-11-23T00:17:55+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档",
+      "date_override": "20261027"
+    },
+    {
+      "source_id": "SRC-20260715-69d40b97",
+      "title": "2026年半年度业绩预告",
+      "document_type": "业绩预告",
+      "period": "2026H1",
+      "published_date": "20260715",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-07-15/1225424297.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260715_2026H1_业绩预告_1225424297.pdf",
+      "sha256": "69d40b97fb86c5f6542dae8801f957a91126ae7d653047ac0827604f4c27820b",
+      "bytes": 149984,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T00:18:44+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260424-0b714151",
+      "title": "上能电气2025年年度报告摘要",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260424",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225169446.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260424_2025A_年度报告_1225169446.pdf",
+      "sha256": "0b714151040cbedb171347dd7813621146ebc995baf3955adc77fef22b881835",
+      "bytes": 755516,
+      "pages": 16,
+      "retrieved_at": "2026-11-23T00:18:44+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260410-77e1d581",
+      "title": "盛弘股份2025年度财务决算报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20260410",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225089849.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260410_2025_正式披露_1225089849.pdf",
+      "sha256": "77e1d581cac10dd54c85520a96a1cd39d102c5719db7b524fce02569a8727761",
+      "bytes": 169216,
+      "pages": 6,
+      "retrieved_at": "2026-11-23T00:18:44+08:00",
+      "used_by": [
+        "智光电气_002169_基本面分析_20261123_001749.md"
       ],
       "status": "已归档"
     }
