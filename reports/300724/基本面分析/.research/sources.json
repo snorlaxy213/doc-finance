@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-22T10:00:16+08:00",
+  "updated_at": "2026-11-23T00:04:24+08:00",
   "sources": [
     {
       "source_id": "SRC-20260828-ce79af19",
@@ -16,7 +16,8 @@
       "pages": 210,
       "retrieved_at": "2026-09-22T09:39:15+08:00",
       "used_by": [
-        "捷佳伟创_300724_基本面分析_20260922"
+        "捷佳伟创_300724_基本面分析_20260922",
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
       ],
       "status": "已归档"
     },
@@ -34,7 +35,8 @@
       "pages": 253,
       "retrieved_at": "2026-09-22T09:39:16+08:00",
       "used_by": [
-        "捷佳伟创_300724_基本面分析_20260922"
+        "捷佳伟创_300724_基本面分析_20260922",
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
       ],
       "status": "已归档"
     },
@@ -52,7 +54,8 @@
       "pages": 10,
       "retrieved_at": "2026-09-22T09:39:16+08:00",
       "used_by": [
-        "捷佳伟创_300724_基本面分析_20260922"
+        "捷佳伟创_300724_基本面分析_20260922",
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
       ],
       "status": "已归档"
     },
@@ -70,7 +73,8 @@
       "pages": 249,
       "retrieved_at": "2026-09-22T09:41:53+08:00",
       "used_by": [
-        "捷佳伟创_300724_基本面分析_20260922"
+        "捷佳伟创_300724_基本面分析_20260922",
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
       ],
       "status": "已归档"
     },
@@ -125,6 +129,276 @@
       "retrieved_at": "2026-09-22T10:00:16+08:00",
       "used_by": [
         "捷佳伟创_300724_基本面分析_20260922_094926.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-e8cee548",
+      "title": "捷佳伟创2026Q3第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643333.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225643333.pdf",
+      "sha256": "e8cee548e94cff1615f96ad8f84fe9a95721f2f3237689727bac22d01127f7ac",
+      "bytes": 329714,
+      "pages": 11,
+      "retrieved_at": "2026-11-22T23:56:24+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260717-a39d7916",
+      "title": "捷佳伟创2026H1业绩预告",
+      "document_type": "业绩预告",
+      "period": "2026H1",
+      "published_date": "20260717",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-07-17/1225430258.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260717_2026H1_业绩预告_1225430258.pdf",
+      "sha256": "a39d7916553c804feaab01314506dfef7511e55758a5ff65d910791fe93131d9",
+      "bytes": 103360,
+      "pages": 2,
+      "retrieved_at": "2026-11-22T23:56:24+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260720-8f676334",
+      "title": "捷佳伟创关于银行资金冻结及诉讼事项的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260720",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-07-20/1225431761.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260720_期间待核验_正式披露_1225431761.pdf",
+      "sha256": "8f676334a3e3b7f0c18ca5da86242095b3dfb926db650a8b13c0a80271f5cb20",
+      "bytes": 124727,
+      "pages": 4,
+      "retrieved_at": "2026-11-22T23:56:24+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260407-eceeddda",
+      "title": "捷佳伟创股东询价转让结果报告书",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260407",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-07/1225081954.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260407_期间待核验_正式披露_1225081954.pdf",
+      "sha256": "eceedddaf6bee72c3b5bdb9e63dccfd4f78b975c803be384a467e43cb56e6bcb",
+      "bytes": 317424,
+      "pages": 10,
+      "retrieved_at": "2026-11-22T23:56:24+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261117-77702ed0",
+      "title": "捷佳伟创回购股份报告书",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261117",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225675916.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261117_期间待核验_正式披露_1225675916.pdf",
+      "sha256": "77702ed06b6c48c8d31f18ba1e048e29014c255cf8d9713010d400878c733959",
+      "bytes": 137151,
+      "pages": 7,
+      "retrieved_at": "2026-11-22T23:56:25+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261118-7a8a0af2",
+      "title": "捷佳伟创回购事项前十名股东公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261118",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225677223.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261118_期间待核验_正式披露_1225677223.pdf",
+      "sha256": "7a8a0af237b7e33034448b48f345443d3e6dd8e6f032a6ea6f9037bec11eb391",
+      "bytes": 92943,
+      "pages": 2,
+      "retrieved_at": "2026-11-22T23:56:25+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261117-d39fe73a",
+      "title": "捷佳伟创董事会换届及高管聘任公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261117",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225675919.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261117_期间待核验_正式披露_1225675919.pdf",
+      "sha256": "d39fe73aff6ff5497952cc16583693d31de2480542152016fee60f314c7213bf",
+      "bytes": 176570,
+      "pages": 10,
+      "retrieved_at": "2026-11-22T23:56:25+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261028-c68af3be",
+      "title": "迈为股份2026Q3第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631460.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_2026Q3_第三季度报告_1225631460.pdf",
+      "sha256": "c68af3be590089eafda13d4f831543b197f62adac5e9c8765dc788069a04630f",
+      "bytes": 157760,
+      "pages": 10,
+      "retrieved_at": "2026-11-22T23:56:25+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-a5f03d5f",
+      "title": "拉普拉斯2026Q3第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643980.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225643980.pdf",
+      "sha256": "a5f03d5fc5e9b8c8f8d5b0f280114bf16a0feb97e75e49c9e45586a59c4d6f05",
+      "bytes": 199301,
+      "pages": 13,
+      "retrieved_at": "2026-11-22T23:56:25+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-d41908dc",
+      "title": "易方达创业板ETF2026Q3第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/389cd524-d1e2-44e7-b44e-74a961aa94d1.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_389cd524-d1e2-44e7-b44e-74a961aa94d1.pdf",
+      "sha256": "d41908dc95505facec8bc009a1a8c42d8995607d965ea2b4ffad463bbdba59f7",
+      "bytes": 442599,
+      "pages": 14,
+      "retrieved_at": "2026-11-22T23:56:25+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260831-e0f0169a",
+      "title": "易方达创业板ETF2026H1半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260831",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225532088.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260831_2026H1_半年度报告_1225532088.pdf",
+      "sha256": "e0f0169a8a40e9ef36b569ca5f26536bfe8fcd1c9d5a9c46daa8ec2d7eec27ad",
+      "bytes": 1733183,
+      "pages": 52,
+      "retrieved_at": "2026-11-22T23:57:56+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260602-80960ff8",
+      "title": "捷佳伟创2025A年度权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20260602",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-06-02/1225345848.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260602_2025_正式披露_1225345848.pdf",
+      "sha256": "80960ff8bd9b5f12342d15439df2cba78ddc1ab770f01fca21e03bb73dbfe69f",
+      "bytes": 110025,
+      "pages": 3,
+      "retrieved_at": "2026-11-22T23:57:57+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260424-288d7c68",
+      "title": "拉普拉斯2025A年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260424",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225170917.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260424_2025A_年度报告_1225170917.pdf",
+      "sha256": "288d7c68ca934b0a554d0fb8f30cd779b7b0b573008c2d718f09b88ab79823e4",
+      "bytes": 1595949,
+      "pages": 291,
+      "retrieved_at": "2026-11-22T23:57:57+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260428-89da0765",
+      "title": "迈为股份2025A年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260428",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225211530.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260428_2025A_年度报告_1225211530.pdf",
+      "sha256": "89da076566a494d66db5e7d18c84976440a51fded61fb760ddbc97bb280f816d",
+      "bytes": 1601666,
+      "pages": 240,
+      "retrieved_at": "2026-11-22T23:57:57+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251028-583d775d",
+      "title": "捷佳伟创2025Q3第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-28/1224745245.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251028_2025Q3_第三季度报告_1224745245.pdf",
+      "sha256": "583d775d2638447fc7cb22e2dd1acd0800389b33ffcc1dc89c5cbc48ebfee8dd",
+      "bytes": 254048,
+      "pages": 11,
+      "retrieved_at": "2026-11-22T23:58:18+08:00",
+      "used_by": [
+        "捷佳伟创_300724_基本面分析_20261123_000424.md"
       ],
       "status": "已归档"
     }
