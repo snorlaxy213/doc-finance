@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-26T11:37:42+08:00",
+  "updated_at": "2026-11-23T10:20:27+08:00",
   "sources": [
     {
       "source_id": "SRC-20260331-0290f380",
@@ -18,7 +18,8 @@
       "used_by": [
         "中际旭创_300308_基本面分析_草稿.md",
         "中际旭创_300308_基本面分析_20260721_222011.md",
-        "中际旭创_300308_基本面分析_20260926_113712.md"
+        "中际旭创_300308_基本面分析_20260926_113712.md",
+        "中际旭创_300308_基本面分析_20261123_101555.md"
       ],
       "status": "已归档",
       "date_override": "20260331"
@@ -39,7 +40,8 @@
       "used_by": [
         "中际旭创_300308_基本面分析_草稿.md",
         "中际旭创_300308_基本面分析_20260721_222011.md",
-        "中际旭创_300308_基本面分析_20260926_113712.md"
+        "中际旭创_300308_基本面分析_20260926_113712.md",
+        "中际旭创_300308_基本面分析_20261123_101555.md"
       ],
       "status": "已归档"
     },
@@ -248,7 +250,8 @@
       "pages": 184,
       "retrieved_at": "2026-09-26T11:24:45+08:00",
       "used_by": [
-        "中际旭创_300308_基本面分析_20260926_113712.md"
+        "中际旭创_300308_基本面分析_20260926_113712.md",
+        "中际旭创_300308_基本面分析_20261123_101555.md"
       ],
       "status": "已归档",
       "date_override": "20260824"
@@ -357,7 +360,8 @@
       "pages": 2,
       "retrieved_at": "2026-09-26T11:33:59+08:00",
       "used_by": [
-        "中际旭创_300308_基本面分析_20260926_113712.md"
+        "中际旭创_300308_基本面分析_20260926_113712.md",
+        "中际旭创_300308_基本面分析_20261123_101555.md"
       ],
       "status": "已归档"
     },
@@ -376,6 +380,276 @@
       "retrieved_at": "2026-09-26T11:33:59+08:00",
       "used_by": [
         "中际旭创_300308_基本面分析_20260926_113712.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-7a133d74",
+      "title": "中际旭创2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225643953.pdf",
+      "sha256": "7a133d74da02f470eea4bd237b1f9285b3656368fee247dc3bdfacf55ee495c8",
+      "bytes": 893684,
+      "pages": 14,
+      "retrieved_at": "2026-11-23T10:15:55+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261118-d0bf6e27",
+      "title": "关于收到董事长提议回购公司股份的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261118",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225678038.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261118_期间待核验_正式披露_1225678038.pdf",
+      "sha256": "d0bf6e2759bee7881b7400194bb9e98918580af1a6173f2ae448bc87e2c81d69",
+      "bytes": 149997,
+      "pages": 3,
+      "retrieved_at": "2026-11-23T10:15:56+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261113-356bda2d",
+      "title": "关于全资子公司参与投资光合叁期基金的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261113",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669449.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261113_期间待核验_正式披露_1225669449.pdf",
+      "sha256": "356bda2d0270a6566172e92b935ff2744f98dc62776b2e15beec41edeb836fd1",
+      "bytes": 229977,
+      "pages": 21,
+      "retrieved_at": "2026-11-23T10:15:56+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261106-822e49bf",
+      "title": "关于股份回购事项的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261106",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225660601.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261106_期间待核验_正式披露_1225660601.pdf",
+      "sha256": "822e49bf71885dbe5559a7c2dde4e65d4c97022651a64ee659c0acd2a44491cd",
+      "bytes": 152570,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T10:15:56+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261102-19e4b69f",
+      "title": "H股公告（截至2026年10月31日止股份发行人的证券变动月报表）",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261102",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-02/1225654249.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261102_2026_正式披露_1225654249.pdf",
+      "sha256": "19e4b69fb8a819f57c7210658d284a95d1bcede7f9807d0cadc2c7ae54d280f0",
+      "bytes": 151415,
+      "pages": 11,
+      "retrieved_at": "2026-11-23T10:15:56+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-ed74df4b",
+      "title": "关于变更回购A股股份用途并注销的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643958.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_期间待核验_正式披露_1225643958.pdf",
+      "sha256": "ed74df4b687a970547dfc2411e82164f6d43d0ddb2f3c5c1e50adf39d1af889c",
+      "bytes": 155115,
+      "pages": 3,
+      "retrieved_at": "2026-11-23T10:15:56+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260928-429bb1bb",
+      "title": "关于控股股东部分股票解除质押的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260928",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-28/1225584868.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260928_期间待核验_正式披露_1225584868.pdf",
+      "sha256": "429bb1bb603749a093b4234865c7352e756a4f876fffb4a9f382019ea66f26e3",
+      "bytes": 127827,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T10:15:57+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261001-92ec24c5",
+      "title": "关于协议受让北京中石伟业科技股份有限公司部分股权完成过户登记的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261001",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-01/1225589955.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261001_期间待核验_正式披露_1225589955.pdf",
+      "sha256": "92ec24c509a31928d3f2f26fd8159e20509ca857ed97fdec07c541740f7f0791",
+      "bytes": 131889,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T10:15:57+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-f3cf1ab2",
+      "title": "关于聘任2026年H股审计机构的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643959.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026_正式披露_1225643959.pdf",
+      "sha256": "f3cf1ab27fb1728dc55edf7c10abaf3e460d8899ac550c10bcc4e40cb83a45af",
+      "bytes": 135569,
+      "pages": 2,
+      "retrieved_at": "2026-11-23T10:15:57+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260928-524730d2",
+      "title": "2026年半年度A股权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "2026H1",
+      "published_date": "20260928",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-28/1225584867.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260928_2026H1_正式披露_1225584867.pdf",
+      "sha256": "524730d2c418e19f0531facd1e220a570511f9fa2f5d72e1f788d92b2442ab06",
+      "bytes": 151188,
+      "pages": 4,
+      "retrieved_at": "2026-11-23T10:15:57+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-bc972965",
+      "title": "新易盛2026年三季报",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225642947.pdf",
+      "sha256": "bc972965b5f68482234ab6750272ecafc4e13658112eb838c532f5022b2e4345",
+      "bytes": 456932,
+      "pages": 11,
+      "retrieved_at": "2026-11-23T10:15:57+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260829-d55ef1be",
+      "title": "中欧信息科技2026年中期报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260829",
+      "official_url": "https://www.zofund.com/2026/wsnotice/20260829/fd6cf524f6764ee2833e037b683d6d6a.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260829_2026H1_半年度报告_fd6cf524f6764ee2833e037b683d6d6a.pdf",
+      "sha256": "d55ef1be72cae687001c29b51281f8587b90a66563b284d590cf893f9d9f39d7",
+      "bytes": 596257,
+      "pages": 56,
+      "retrieved_at": "2026-11-23T10:15:58+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-addd962c",
+      "title": "中欧信息科技2026年三季报",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://www.zofund.com/2026/wsnotice/20261027/fc5aabc216db44f888425da1d7b9bb4f.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_fc5aabc216db44f888425da1d7b9bb4f.pdf",
+      "sha256": "addd962c726918f2b4ea187de47e7c0a1fdaa7234143511515e496395055effe",
+      "bytes": 318192,
+      "pages": 14,
+      "retrieved_at": "2026-11-23T10:15:59+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261103-6dedeaa3",
+      "title": "2026年11月3日投资者关系活动记录表",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261103",
+      "official_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-03/12690558.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261103_2026_正式披露_12690558.pdf",
+      "sha256": "6dedeaa3e47f434cd1d0fb01e0fd794802f757122e8e4bec63b3888468b37088",
+      "bytes": 249197,
+      "pages": 6,
+      "retrieved_at": "2026-11-23T10:15:59+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-83e9f349",
+      "title": "国泰通信设备ETF2026年三季报",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-10-27/515880_20261027_EN9R.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_515880_20261027_EN9R.pdf",
+      "sha256": "83e9f3495cf713ab914cc63c8cf889e342872b4edfb096c2ec4a2d222bd71cb4",
+      "bytes": 288440,
+      "pages": 17,
+      "retrieved_at": "2026-11-23T10:18:55+08:00",
+      "used_by": [
+        "中际旭创_300308_基本面分析_20261123_101555.md"
       ],
       "status": "已归档"
     }
