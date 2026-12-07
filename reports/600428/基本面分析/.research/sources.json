@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07T16:35:21+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261205-ea59208c",
+      "title": "中远海特关于召开2026年第三季度业绩说明会的公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708590.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_2026Q3_正式披露_1225708590.pdf",
+      "sha256": "ea59208c95a00231b198b9cacd67350325043481e7177a931ddc62a8497f5929",
+      "bytes": 140745,
+      "pages": 3,
+      "retrieved_at": "2026-12-07T16:29:51+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-fa92e913",
+      "title": "中远海特2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637420.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026Q3_第三季度报告_1225637420.pdf",
+      "sha256": "fa92e91387e2050c792a5d262f6004ad035de536795967432d2c17dca94800e2",
+      "bytes": 227943,
+      "pages": 14,
+      "retrieved_at": "2026-12-07T16:29:51+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261024-7736603d",
+      "title": "中远海特关于中期票据发行的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619500.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261024_期间待核验_正式披露_1225619500.pdf",
+      "sha256": "7736603d2bf3d9e501cabf072962d10d3e47d500fb329ac3b909a322ed6182c8",
+      "bytes": 120066,
+      "pages": 2,
+      "retrieved_at": "2026-12-07T16:29:51+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260930-aff0cf91",
+      "title": "中远海特关于委托中远海运重工建造8艘6万吨级多用途重吊船暨关联交易公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260930",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225588585.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260930_期间待核验_正式披露_1225588585.pdf",
+      "sha256": "aff0cf91e7beda4e4832fcdbfe9abd0ccc3ec0e506c5e8344f225f1b53d4decc",
+      "bytes": 207537,
+      "pages": 7,
+      "retrieved_at": "2026-12-07T16:29:51+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260930-09e61e36",
+      "title": "中远海特关于全资子公司光租6艘6万吨级多用途重吊船的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260930",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225588565.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260930_期间待核验_正式披露_1225588565.pdf",
+      "sha256": "09e61e360c34e92d0a37169a9fb43b20db5ef63dc8b22bc3d3edcb6f682fd41a",
+      "bytes": 159798,
+      "pages": 4,
+      "retrieved_at": "2026-12-07T16:29:52+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260827-0860ae34",
+      "title": "中远海特2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260827",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513561.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260827_2026H1_半年度报告_1225513561.pdf",
+      "sha256": "0860ae34e991a4ed696cf735296de5fb5c06bf64abb1d5ccf5e4e93ce870edd7",
+      "bytes": 1386478,
+      "pages": 146,
+      "retrieved_at": "2026-12-07T16:29:52+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260722-62a51b89",
+      "title": "中远海特关于委托中船澄西建造8艘6万吨级多用途重吊船的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260722",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435927.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260722_期间待核验_正式披露_1225435927.pdf",
+      "sha256": "62a51b89a39ee17f30b0dd6f945f14fb859e4dce4d55d159fb0be84d8478a6c2",
+      "bytes": 141219,
+      "pages": 3,
+      "retrieved_at": "2026-12-07T16:29:52+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260722-9e954c3e",
+      "title": "中远海特2025年年度权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20260722",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435883.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260722_2025_正式披露_1225435883.pdf",
+      "sha256": "9e954c3e212ad5137e7bdaddc53655fe1a3e214d23ac1bcf016eb4489451e399",
+      "bytes": 137009,
+      "pages": 5,
+      "retrieved_at": "2026-12-07T16:29:52+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251024-5f70be47",
+      "title": "中远海特2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-24/1224729356.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251024_2025Q3_第三季度报告_1224729356.pdf",
+      "sha256": "5f70be47069c1cc3a8f6d75373efa8af4d57b4cbba0750995b8e6a160201241c",
+      "bytes": 195929,
+      "pages": 13,
+      "retrieved_at": "2026-12-07T16:29:53+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250328-ae4202a8",
+      "title": "中远海特2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250328",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-03-28/1222928599.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250328_2024A_年度报告_1222928599.pdf",
+      "sha256": "ae4202a8eb2fed8f49121fa663c8e0f6eaeba5bfead61e0de18612c72b6991fc",
+      "bytes": 4296371,
+      "pages": 199,
+      "retrieved_at": "2026-12-07T16:29:54+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260429-29b89ff8",
+      "title": "中远海特2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260429",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233026.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260429_2026Q1_第一季度报告_1225233026.pdf",
+      "sha256": "29b89ff8e32460033ce6d8c41f65b1a36d3c673c29b216d389d48ed1e6930216",
+      "bytes": 178985,
+      "pages": 13,
+      "retrieved_at": "2026-12-07T16:29:54+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260326-29c0ced4",
+      "title": "中远海特2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260326",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032776.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260326_2025A_年度报告_1225032776.pdf",
+      "sha256": "29c0ced4a649486180ebc26c2d1bac9fad14890b59f5dff0d9d884cf796df032",
+      "bytes": 1701782,
+      "pages": 191,
+      "retrieved_at": "2026-12-07T16:29:55+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-5976f496",
+      "title": "招商轮船2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634179.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026Q3_第三季度报告_1225634179.pdf",
+      "sha256": "5976f4968985453a97bafd36d4b9f4f1ea4cf13c6c2d61a466a01e97d89d052d",
+      "bytes": 504414,
+      "pages": 18,
+      "retrieved_at": "2026-12-07T16:31:03+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-233e6220",
+      "title": "中远海特2026年第三次临时股东会决议",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637440.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026_正式披露_1225637440.pdf",
+      "sha256": "233e622095a7d47dd458352b050f194648f707d21ee3532f473a34c3fcfa27f4",
+      "bytes": 101245,
+      "pages": 4,
+      "retrieved_at": "2026-12-07T16:32:07+08:00",
+      "used_by": [
+        "中远海特_600428_基本面分析_20261207_163520.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
