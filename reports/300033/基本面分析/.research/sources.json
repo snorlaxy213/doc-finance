@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-08T10:03:16+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261023-c1bcb9ab",
+      "title": "2026年三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616007.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261023_2026Q3_第三季度报告_1225616007.pdf",
+      "sha256": "c1bcb9ab4cf15c0fecc324be40dca7a3a6bbeab713b70f64b4edb23cab329632",
+      "bytes": 207218,
+      "pages": 11,
+      "retrieved_at": "2026-12-08T09:58:45+08:00",
+      "used_by": [
+        "同花顺_300033_基本面分析_20261208_100311.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260915-f101c952",
+      "title": "2026年半年度分红派息实施公告",
+      "document_type": "分红实施公告",
+      "period": "2026H1",
+      "published_date": "20260915",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-15/1225566652.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260915_2026H1_分红实施公告_1225566652.pdf",
+      "sha256": "f101c95283d40edbd3eba54d530aa6c693e376ffd8d77c32e4cd2c7933063b52",
+      "bytes": 103809,
+      "pages": 3,
+      "retrieved_at": "2026-12-08T09:58:45+08:00",
+      "used_by": [
+        "同花顺_300033_基本面分析_20261208_100311.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260828-b4baf6be",
+      "title": "关于董事、持股5%以上股东减持计划实施完成的公告",
+      "document_type": "减持完成公告",
+      "period": "2026",
+      "published_date": "20260828",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225526739.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260828_2026_减持完成公告_1225526739.pdf",
+      "sha256": "b4baf6bec51f22cd61e7203adcea4a2f54a2dcb37bf47e10194d23166778e565",
+      "bytes": 134899,
+      "pages": 3,
+      "retrieved_at": "2026-12-08T09:58:45+08:00",
+      "used_by": [
+        "同花顺_300033_基本面分析_20261208_100311.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260822-c8237dcd",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260822",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491733.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260822_2026H1_半年度报告_1225491733.pdf",
+      "sha256": "c8237dcd57e1126a79d9300cccbb08f3b06698750a27b0f92957274f912be76b",
+      "bytes": 1306919,
+      "pages": 110,
+      "retrieved_at": "2026-12-08T09:58:46+08:00",
+      "used_by": [
+        "同花顺_300033_基本面分析_20261208_100311.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260423-efe4c621",
+      "title": "2026年一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260423",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225154869.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260423_2026Q1_第一季度报告_1225154869.pdf",
+      "sha256": "efe4c62153276aec44ebf3f101e4196a094b83998e29446f4cef1ab5768b9b55",
+      "bytes": 516107,
+      "pages": 11,
+      "retrieved_at": "2026-12-08T09:58:46+08:00",
+      "used_by": [
+        "同花顺_300033_基本面分析_20261208_100311.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260310-5f0ac7f8",
+      "title": "2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260310",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225002186.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260310_2025A_年度报告_1225002186.pdf",
+      "sha256": "5f0ac7f8c84a7e53dcd681d4b2bd3392f1164f76e45853d5d3e49d20d0a88722",
+      "bytes": 3239697,
+      "pages": 137,
+      "retrieved_at": "2026-12-08T09:58:46+08:00",
+      "used_by": [
+        "同花顺_300033_基本面分析_20261208_100311.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251023-df6a41b8",
+      "title": "2025年三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-23/1224724978.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251023_2025Q3_第三季度报告_1224724978.pdf",
+      "sha256": "df6a41b8876fa19da21446c7e183e5905c219220f1481f177069b2931b73f214",
+      "bytes": 523654,
+      "pages": 11,
+      "retrieved_at": "2026-12-08T09:58:47+08:00",
+      "used_by": [
+        "同花顺_300033_基本面分析_20261208_100311.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250225-fdd7e548",
+      "title": "2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250225",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-02-25/1222627630.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250225_2024A_年度报告_1222627630.pdf",
+      "sha256": "fdd7e5488064d06eb93f5b1253e6cfe3384bb257e7720a3d7100f431fc28d4d9",
+      "bytes": 3172843,
+      "pages": 138,
+      "retrieved_at": "2026-12-08T09:58:47+08:00",
+      "used_by": [
+        "同花顺_300033_基本面分析_20261208_100311.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261024-adf0a204",
+      "title": "东方财富2026年第三季度报告",
+      "document_type": "东方财富第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620147.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261024_2026Q3_东方财富第三季度报告_1225620147.pdf",
+      "sha256": "adf0a2045f52d569890e7ef14d6709dde8c518e18ac4122811a3c3d61a61ac7d",
+      "bytes": 953261,
+      "pages": 12,
+      "retrieved_at": "2026-12-08T09:59:47+08:00",
+      "used_by": [
+        "同花顺_300033_基本面分析_20261208_100311.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260402-08e378be",
+      "title": "同花顺2025年度权益分派实施公告",
+      "document_type": "权益分派公告",
+      "period": "2025A",
+      "published_date": "20260402",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-02/1225075817.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260402_2025A_权益分派公告_1225075817.pdf",
+      "sha256": "08e378be58da28674228e602e2027208fbc36ad04fdc493f427c63e7670c3752",
+      "bytes": 128618,
+      "pages": 4,
+      "retrieved_at": "2026-12-08T09:59:47+08:00",
+      "used_by": [
+        "同花顺_300033_基本面分析_20261208_100311.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
