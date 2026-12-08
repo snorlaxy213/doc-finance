@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-08T16:42:51+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20260416-01e6c280",
+      "title": "2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260416",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-16/1225107886.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260416_2025A_年度报告_1225107886.pdf",
+      "sha256": "01e6c280c6f682f08cf06478ccf245c3a4e180fa8fddf49fb9eb1259503ffb81",
+      "bytes": 2086170,
+      "pages": 278,
+      "retrieved_at": "2026-12-08T16:42:35+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250416-7232e531",
+      "title": "2024年度审计报告",
+      "document_type": "审计报告",
+      "period": "2024",
+      "published_date": "20250416",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-16/1223100863.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250416_2024_审计报告_1223100863.pdf",
+      "sha256": "7232e5314862beb62da01152f790bea464f47d37aa6586de420cfd85c360b04c",
+      "bytes": 3032611,
+      "pages": null,
+      "retrieved_at": "2026-12-08T16:42:36+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260422-f7f9f9b9",
+      "title": "2026年一季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260422",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225134944.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260422_2026_正式披露_1225134944.pdf",
+      "sha256": "f7f9f9b984438f42e0ed4f385dd4de59ba707a4f87d2c8b0b1ad712842d1c88f",
+      "bytes": 172074,
+      "pages": 12,
+      "retrieved_at": "2026-12-08T16:42:36+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260820-ba5ec151",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260820",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482078.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260820_2026H1_半年度报告_1225482078.pdf",
+      "sha256": "ba5ec151f05af01ad99586f822992c879f3aec2ab673097a3ba3eee468ef9dfd",
+      "bytes": 1183569,
+      "pages": null,
+      "retrieved_at": "2026-12-08T16:42:36+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-cef025ca",
+      "title": "永赢先锋半导体智选2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261027",
+      "official_url": "https://pdf.dfcfw.com/pdf/H2_AN202610271830983075_1.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026_正式披露_H2_AN202610271830983075_1.pdf",
+      "sha256": "cef025ca7f3b0e88ac89fff9b0d59cc44ca50f13d60a66809d6a77624d7f6efb",
+      "bytes": 692615,
+      "pages": 13,
+      "retrieved_at": "2026-12-08T16:42:36+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-c907a08a",
+      "title": "新洁能2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636891.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026_正式披露_1225636891.pdf",
+      "sha256": "c907a08ab23c05671e6ecd8312bec91512922fd8f1f31f1556ff71a216d11164",
+      "bytes": 188120,
+      "pages": 11,
+      "retrieved_at": "2026-12-08T16:42:36+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261023-18bcb489",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615164.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261023_2026_正式披露_1225615164.pdf",
+      "sha256": "18bcb4890e15bfe4261ed1531ee97cf5c6afb69c4738be4f40eac79c2e3e87af",
+      "bytes": 155603,
+      "pages": 13,
+      "retrieved_at": "2026-12-08T16:42:37+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251024-23e8e8c7",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-24/1224727116.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251024_2025_正式披露_1224727116.pdf",
+      "sha256": "23e8e8c7af294a525cb4c65fab75fe9b7aa29bcae58fd353b41762641a30293f",
+      "bytes": 151395,
+      "pages": null,
+      "retrieved_at": "2026-12-08T16:42:37+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261117-9adff1b9",
+      "title": "车规生产线投资公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261117",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225673525.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261117_期间待核验_正式披露_1225673525.pdf",
+      "sha256": "9adff1b9d4a754b09a288816ededbdafde6e452cd55784d4ef4eb9ac8e1d3b9d",
+      "bytes": 129078,
+      "pages": 4,
+      "retrieved_at": "2026-12-08T16:42:37+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261117-33417907",
+      "title": "子公司财务资助公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261117",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225673528.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261117_期间待核验_正式披露_1225673528.pdf",
+      "sha256": "334179078148760296e0436eb566476910cefa9625bd17bac293176bb723af9a",
+      "bytes": 117881,
+      "pages": 4,
+      "retrieved_at": "2026-12-08T16:42:37+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261202-91294081",
+      "title": "第三次临时股东会决议公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261202",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225703172.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261202_期间待核验_正式披露_1225703172.pdf",
+      "sha256": "912940810972742ca07eb11efccb469c92bb22bbabfcf0abe6a60db864ee485d",
+      "bytes": 68507,
+      "pages": null,
+      "retrieved_at": "2026-12-08T16:42:37+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260924-ef1db7a4",
+      "title": "子公司担保进展",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260924",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225581909.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260924_期间待核验_正式披露_1225581909.pdf",
+      "sha256": "ef1db7a4c05c08f7d6a80d9ee703a56fd4f3a21b2d1c729f324409c166dcdcad",
+      "bytes": 153652,
+      "pages": 8,
+      "retrieved_at": "2026-12-08T16:42:51+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260617-65b2a386",
+      "title": "2025年度权益分派实施",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20260617",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-06-17/1225375296.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260617_2025_正式披露_1225375296.pdf",
+      "sha256": "65b2a386d0fcd233b5282b75ad7482007fedfa794f459c5609591a90940e1580",
+      "bytes": 143357,
+      "pages": 3,
+      "retrieved_at": "2026-12-08T16:42:51+08:00",
+      "used_by": [
+        "捷捷微电20261208首次研究"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
