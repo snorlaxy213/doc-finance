@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-09T10:57:45+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20250429-908b4270",
+      "title": "2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250429",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223382771.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250429_2024A_年度报告_1223382771.pdf",
+      "sha256": "908b427035c0f9cbdf55988ed731af073fec68109e739158248be512438eac0d",
+      "bytes": 6874989,
+      "pages": 247,
+      "retrieved_at": "2026-12-09T10:52:12+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251031-0ce2f60e",
+      "title": "2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224773518.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251031_2025Q3_第三季度报告_1224773518.pdf",
+      "sha256": "0ce2f60eeda0f86622dcca94aebe8b6cd9989d9015b51c469f9c34c6f2f330d8",
+      "bytes": 395999,
+      "pages": 12,
+      "retrieved_at": "2026-12-09T10:52:12+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260430-9a1a8175",
+      "title": "2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260430",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225261915.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260430_2025A_年度报告_1225261915.pdf",
+      "sha256": "9a1a8175f9949af08a3b864fbc64ec03457b69286bb38d0caaad0ad7950904c3",
+      "bytes": 2048378,
+      "pages": 255,
+      "retrieved_at": "2026-12-09T10:52:12+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260430-1bead12b",
+      "title": "2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260430",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225261922.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260430_2026Q1_第一季度报告_1225261922.pdf",
+      "sha256": "1bead12b98f00fc22043fff3957a3a6e81aefdd40c6340383afdcf44ce6fd9b3",
+      "bytes": 272121,
+      "pages": 10,
+      "retrieved_at": "2026-12-09T10:52:13+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260828-571de07f",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260828",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225523124.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260828_2026H1_半年度报告_1225523124.pdf",
+      "sha256": "571de07f5766eba8a321b4aad033fbbdc9025f4aa966731c7a606a6060bb3bd3",
+      "bytes": 1842447,
+      "pages": 187,
+      "retrieved_at": "2026-12-09T10:52:13+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-d1cef0b6",
+      "title": "2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637104.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026Q3_第三季度报告_1225637104.pdf",
+      "sha256": "d1cef0b673707cb5d2068f2e76d07cb5b786ae6fe325dc11c88625b47cce07a2",
+      "bytes": 352358,
+      "pages": 10,
+      "retrieved_at": "2026-12-09T10:52:13+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-23b518a6",
+      "title": "三七互娱2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642884.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225642884.pdf",
+      "sha256": "23b518a64b9f846b7053839f404817fdd9515b3d846a6d748c4b3dcc06ee439b",
+      "bytes": 197219,
+      "pages": 10,
+      "retrieved_at": "2026-12-09T10:52:13+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261202-7e106e0b",
+      "title": "回购进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261202",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699215.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261202_期间待核验_正式披露_1225699215.pdf",
+      "sha256": "7e106e0ba99cb8d8fe66af3cff7d69ceaab691c75e6cf9baf77941eb7d223e97",
+      "bytes": 79944,
+      "pages": 2,
+      "retrieved_at": "2026-12-09T10:52:14+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260916-68d8d158",
+      "title": "中期权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260916",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225565993.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260916_期间待核验_正式披露_1225565993.pdf",
+      "sha256": "68d8d158b36d4d2b79dc8f8bfa67f10db8ea0ac5ea67cebcc1c3fe97cd256392",
+      "bytes": 156663,
+      "pages": 3,
+      "retrieved_at": "2026-12-09T10:52:14+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261010-0b6c4c9a",
+      "title": "担保公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261010",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-10/1225599763.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261010_期间待核验_正式披露_1225599763.pdf",
+      "sha256": "0b6c4c9a0539299980cd4c44fbef9153a20681d2067fd630b692c22fb6c54de3",
+      "bytes": 101030,
+      "pages": 3,
+      "retrieved_at": "2026-12-09T10:52:14+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261103-5b006403",
+      "title": "回购前十大股东",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261103",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225653591.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261103_期间待核验_正式披露_1225653591.pdf",
+      "sha256": "5b00640359d6c7e3c4e5337068285895bcb30a8ea4cf3cd21ef7b7955b634864",
+      "bytes": 91605,
+      "pages": 2,
+      "retrieved_at": "2026-12-09T10:53:43+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260522-58cf2ff3",
+      "title": "2025年度权益分派",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20260522",
+      "official_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-05-22/ad477c35-adab-4687-8dce-2eb539465cf3.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260522_2025_正式披露_ad477c35-adab-4687-8dce-2eb539465cf3.pdf",
+      "sha256": "58cf2ff3c8d7b9d6579313eebf9e31a030718ea06dec8da54865f3312a198498",
+      "bytes": 106432,
+      "pages": 3,
+      "retrieved_at": "2026-12-09T10:54:14+08:00",
+      "used_by": [
+        "世纪华通_002602_基本面分析_20261209_105744.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
