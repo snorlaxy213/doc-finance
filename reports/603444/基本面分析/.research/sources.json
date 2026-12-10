@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-10T15:09:32+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261023-593f0981",
+      "title": "吉比特2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616527.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261023_2026Q3_第三季度报告_1225616527.pdf",
+      "sha256": "593f0981add1ebc5076c96936bd2908276508ea8779c56a163cb713585954827",
+      "bytes": 442906,
+      "pages": 23,
+      "retrieved_at": "2026-12-10T15:04:32+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260814-fe1efb27",
+      "title": "吉比特2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260814",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225471814.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260814_2026H1_半年度报告_1225471814.pdf",
+      "sha256": "fe1efb2738df94ab48990a5c4995870d91cd422980e118053841c7bc3e3a39db",
+      "bytes": 5453375,
+      "pages": 208,
+      "retrieved_at": "2026-12-10T15:04:34+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260424-c4c66340",
+      "title": "吉比特2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260424",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225158041.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260424_2026Q1_第一季度报告_1225158041.pdf",
+      "sha256": "c4c66340e568d3feeac5e4793781fc1e9539f8aae6f2fe81153d5afdbd251f27",
+      "bytes": 668095,
+      "pages": 23,
+      "retrieved_at": "2026-12-10T15:04:34+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260327-b667627a",
+      "title": "吉比特2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260327",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225034641.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260327_2025A_年度报告_1225034641.pdf",
+      "sha256": "b667627a278b87fd70c9ef5618241d4e72ad65e6b9a49b60dcf46370f55955ad",
+      "bytes": 5897029,
+      "pages": 254,
+      "retrieved_at": "2026-12-10T15:04:36+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250328-76588ed2",
+      "title": "吉比特2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250328",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-03-28/1222922127.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250328_2024A_年度报告_1222922127.pdf",
+      "sha256": "76588ed21455fa8b83d04b48639f2c810852023d84d42a555a6a0eab8c211a00",
+      "bytes": 7421127,
+      "pages": 258,
+      "retrieved_at": "2026-12-10T15:04:38+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261107-f1d3a7ad",
+      "title": "吉比特2026年第三季度权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261107",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225662008.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261107_2026Q3_正式披露_1225662008.pdf",
+      "sha256": "f1d3a7ad6f49c82393c55f3250c8445ea25369779300c8a9fbef89dbef13c04f",
+      "bytes": 112288,
+      "pages": 4,
+      "retrieved_at": "2026-12-10T15:04:38+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261104-0056a5bb",
+      "title": "吉比特办公房产协议进展",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261104",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225654631.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261104_期间待核验_正式披露_1225654631.pdf",
+      "sha256": "0056a5bbdc0dc62865540cc0e40c44a39ddfa99e0e5511739812456c5d44c1b6",
+      "bytes": 151317,
+      "pages": 3,
+      "retrieved_at": "2026-12-10T15:04:38+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-23b518a6",
+      "title": "三七互娱2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642884.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225642884.pdf",
+      "sha256": "23b518a64b9f846b7053839f404817fdd9515b3d846a6d748c4b3dcc06ee439b",
+      "bytes": 197219,
+      "pages": 10,
+      "retrieved_at": "2026-12-10T15:05:47+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260910-c1838cd9",
+      "title": "吉比特2026年半年度权益分派",
+      "document_type": "正式披露",
+      "period": "2026H1",
+      "published_date": "20260910",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-10/1225555436.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260910_2026H1_正式披露_1225555436.pdf",
+      "sha256": "c1838cd9bcc1fe824b44836570573abf6d543058fe8739a60f79aac99bbcb6c4",
+      "bytes": 96761,
+      "pages": 4,
+      "retrieved_at": "2026-12-10T15:05:47+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261026-97139bb8",
+      "title": "吉比特2026年第三季度业绩说明会",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261026",
+      "official_url": "https://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20261026/3281f31f9fd8953b5bb6791459ab091e.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261026_2026Q3_正式披露_3281f31f9fd8953b5bb6791459ab091e.pdf",
+      "sha256": "97139bb8f5ed34e99ef63bf8a5471c0f12c146e1123575206244e71514bc9fd5",
+      "bytes": 1358271,
+      "pages": 23,
+      "retrieved_at": "2026-12-10T15:05:48+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251029-cf42a112",
+      "title": "吉比特2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-29/1224809077.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251029_2025Q3_第三季度报告_1224809077.pdf",
+      "sha256": "cf42a112eeb5d2466af686cdc5a3f66cade10f4657a82c886f8f1f0b6769c7bb",
+      "bytes": 974130,
+      "pages": 23,
+      "retrieved_at": "2026-12-10T15:06:13+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260514-5a9a034b",
+      "title": "吉比特2025年年度权益分派",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20260514",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-05-14/1225304569.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260514_2025_正式披露_1225304569.pdf",
+      "sha256": "5a9a034b61a59f913c18cf877ac861824b27814d28ad78d473768b48de4b9c10",
+      "bytes": 95977,
+      "pages": 4,
+      "retrieved_at": "2026-12-10T15:06:13+08:00",
+      "used_by": [
+        "吉比特_603444_基本面分析_20261210_150932.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
