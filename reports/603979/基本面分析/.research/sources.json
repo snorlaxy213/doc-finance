@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-10T15:19:45+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261209-e9c1dadf",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225713421.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_期间待核验_合同订单_1225713421.pdf",
+      "sha256": "e9c1dadfd789580b9caff815663a2a0c1f046fb6ec8112ab2f48145c8fdfc887",
+      "bytes": 116924,
+      "pages": 2,
+      "retrieved_at": "2026-12-10T15:12:36+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261208-edb0b1e9",
+      "title": "金诚信关于担保额度调剂及为子公司提供担保的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261208",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225711571.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261208_期间待核验_正式披露_1225711571.pdf",
+      "sha256": "edb0b1e97a3b99d9d0dd8900a7ac2fe5cfc011b4793681da280d47300f0c2963",
+      "bytes": 169751,
+      "pages": 6,
+      "retrieved_at": "2026-12-10T15:12:37+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261204-9ddf84ec",
+      "title": "金诚信关于“金诚转债”转股数量累计达到转股前公司已发行股份总额10%暨股份变动公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261204",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705249.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261204_期间待核验_正式披露_1225705249.pdf",
+      "sha256": "9ddf84ec17f552ab707b9157e4d8029e1a2faedfa9bf94e5c08c156cab3019c9",
+      "bytes": 132246,
+      "pages": 3,
+      "retrieved_at": "2026-12-10T15:12:37+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261125-613874e9",
+      "title": "金诚信关于2026年第三季度业绩说明会召开情况的公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261125",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225686150.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261125_2026Q3_正式披露_1225686150.pdf",
+      "sha256": "613874e975e5ea50d6ae33afe909b1ad2516e2bae3b08f2268256d6dbd83d6af",
+      "bytes": 192381,
+      "pages": 5,
+      "retrieved_at": "2026-12-10T15:12:37+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-6098ac76",
+      "title": "金诚信2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225625368.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_1225625368.pdf",
+      "sha256": "6098ac760037078c1da6554b7a65f3f9a249cd6d1e402bfc3540e3835142cb8c",
+      "bytes": 234653,
+      "pages": 16,
+      "retrieved_at": "2026-12-10T15:12:38+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260929-35edfa39",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260929",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225583999.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260929_期间待核验_合同订单_1225583999.pdf",
+      "sha256": "35edfa39a7c30eccb958ddc3499734ff606afd6c0d17b5edbd00ccee849c1b16",
+      "bytes": 111055,
+      "pages": 2,
+      "retrieved_at": "2026-12-10T15:12:38+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260902-e8cf29e6",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260902",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-02/1225540462.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260902_期间待核验_合同订单_1225540462.pdf",
+      "sha256": "e8cf29e6781900a2ba1635f84e12cccbed067eb2fdf1a29739cdfee900585002",
+      "bytes": 109394,
+      "pages": 2,
+      "retrieved_at": "2026-12-10T15:12:38+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260826-e7e65035",
+      "title": "金诚信2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260826",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225502889.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260826_2026H1_半年度报告_1225502889.pdf",
+      "sha256": "e7e650354c13fcf333da903f3be84c8df5428b496f881a5ab8c6338c7941c350",
+      "bytes": 1483332,
+      "pages": 216,
+      "retrieved_at": "2026-12-10T15:12:39+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260821-66cbb3ba",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260821",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225484438.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260821_期间待核验_合同订单_1225484438.pdf",
+      "sha256": "66cbb3ba28676f3bcaf8374dda49e25631cc498c00b0b782f1dfa2c484bc4b4c",
+      "bytes": 113664,
+      "pages": 3,
+      "retrieved_at": "2026-12-10T15:12:39+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260806-758715be",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260806",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-06/1225459176.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260806_期间待核验_合同订单_1225459176.pdf",
+      "sha256": "758715be1723eb9b74c3f7fecb59cd8e73173fdaf927d5e52dd8749c1e83e6ed",
+      "bytes": 144217,
+      "pages": 3,
+      "retrieved_at": "2026-12-10T15:12:39+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260805-7d495ad6",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260805",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-05/1225457531.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260805_期间待核验_合同订单_1225457531.pdf",
+      "sha256": "7d495ad602912a54337845d4cb619fb010e80b4ebe345b71b79d15ccd2fed89b",
+      "bytes": 129124,
+      "pages": 3,
+      "retrieved_at": "2026-12-10T15:12:39+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260602-4baa202a",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260602",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-06-02/1225341600.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260602_期间待核验_合同订单_1225341600.pdf",
+      "sha256": "4baa202a3d89139f06a9a34600c641c06e89042e1bd0f77ef0ae4ae5bbc31f0a",
+      "bytes": 105884,
+      "pages": 2,
+      "retrieved_at": "2026-12-10T15:12:39+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260528-400b3034",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260528",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225332720.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260528_期间待核验_合同订单_1225332720.pdf",
+      "sha256": "400b30349b010218241ed0bc34a438fe3a77de13f521fd6662d686998e53f61c",
+      "bytes": 107895,
+      "pages": 2,
+      "retrieved_at": "2026-12-10T15:12:40+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260428-265cb4d4",
+      "title": "金诚信2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260428",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225201125.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260428_2025A_年度报告_1225201125.pdf",
+      "sha256": "265cb4d469379f2b38802a3254c2228af412c009f4e5f81b1fd78fe4219f42d9",
+      "bytes": 1982925,
+      "pages": 274,
+      "retrieved_at": "2026-12-10T15:12:41+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260428-fe795175",
+      "title": "金诚信2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260428",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225201103.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260428_2026Q1_第一季度报告_1225201103.pdf",
+      "sha256": "fe795175574ad3bed636913bf17e01c118ba07ecde57c2b983a23ffe57d7f4ff",
+      "bytes": 221767,
+      "pages": 14,
+      "retrieved_at": "2026-12-10T15:12:41+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260410-2019fb5f",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260410",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225087029.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260410_期间待核验_合同订单_1225087029.pdf",
+      "sha256": "2019fb5ff7fea6b884b64f3e0bf0a26b255fc7cbf9d4a73590bc34729c26ab90",
+      "bytes": 110226,
+      "pages": 2,
+      "retrieved_at": "2026-12-10T15:12:41+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260325-7e178f89",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260325",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-03-25/1225027123.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260325_期间待核验_合同订单_1225027123.pdf",
+      "sha256": "7e178f89e26b4d7fc27e84463448f06aacdf215c3c70f979581785133fb505d6",
+      "bytes": 112502,
+      "pages": 3,
+      "retrieved_at": "2026-12-10T15:12:41+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260306-68206851",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260306",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-03-06/1224997271.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260306_期间待核验_合同订单_1224997271.pdf",
+      "sha256": "68206851ad16cce836131e62e06d0fd7ee7d4407efa1cf49f5ad002da0b4be4c",
+      "bytes": 110887,
+      "pages": 2,
+      "retrieved_at": "2026-12-10T15:12:41+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260303-9f27d63c",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260303",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-03-03/1224990594.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260303_期间待核验_合同订单_1224990594.pdf",
+      "sha256": "9f27d63c73ca02e8dae029e425488a7f05a18345814b0dcc77da8a55d9bed177",
+      "bytes": 121011,
+      "pages": 3,
+      "retrieved_at": "2026-12-10T15:12:41+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260203-a81a19ea",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260203",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-02-03/1224961752.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260203_期间待核验_合同订单_1224961752.pdf",
+      "sha256": "a81a19eaf9d569297e7f8476d82d2b03357d8f52e456bf1bf9d6a8ecfeecfc71",
+      "bytes": 110062,
+      "pages": 2,
+      "retrieved_at": "2026-12-10T15:12:42+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260120-6ae07315",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260120",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-01-20/1224939317.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260120_期间待核验_合同订单_1224939317.pdf",
+      "sha256": "6ae073157bb268948f973954cb1649142c621dba469495502c9aa74b0e2e92a1",
+      "bytes": 109662,
+      "pages": 3,
+      "retrieved_at": "2026-12-10T15:12:42+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260109-7b4f8e83",
+      "title": "金诚信关于签署日常经营合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20260109",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-01-09/1224924988.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260109_期间待核验_合同订单_1224924988.pdf",
+      "sha256": "7b4f8e83f54ce62db67da4d3e7d2654c45fbc3beefe52ded11016f2af9e5e489",
+      "bytes": 107400,
+      "pages": 2,
+      "retrieved_at": "2026-12-10T15:12:42+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251028-d6099e68",
+      "title": "金诚信2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-28/1224739839.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251028_2025Q3_第三季度报告_1224739839.pdf",
+      "sha256": "d6099e68079857c45faa8e0831c3521c427d34e21e9665f75b2eef826f2dd4d4",
+      "bytes": 220862,
+      "pages": 16,
+      "retrieved_at": "2026-12-10T15:12:42+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250425-b3fed259",
+      "title": "金诚信2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250425",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223284361.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250425_2024A_年度报告_1223284361.pdf",
+      "sha256": "b3fed2596dec08e2af3d54d9339abffd868170c2320479c6c2a1a6384eafdda0",
+      "bytes": 3173771,
+      "pages": 291,
+      "retrieved_at": "2026-12-10T15:12:43+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260702-7853b10c",
+      "title": "金诚信2025年年度权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20260702",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-07-02/1225403742.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260702_2025_正式披露_1225403742.pdf",
+      "sha256": "7853b10c98d76db5e0b21fec44c6d635a65b28e9d9043817a7a1609d9239afbf",
+      "bytes": 142901,
+      "pages": 4,
+      "retrieved_at": "2026-12-10T15:14:10+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261024-ba1ba805",
+      "title": "紫金矿业集团股份有限公司2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261024_2026Q3_第三季度报告_1225620996.pdf",
+      "sha256": "ba1ba80534ed7f59b3d75b355009cfb3927129e227077544160fe4facae84733",
+      "bytes": 259212,
+      "pages": 21,
+      "retrieved_at": "2026-12-10T15:14:10+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260831-d9c6a654",
+      "title": "易方达供给改革2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260831",
+      "official_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20260831/%E6%98%93%E6%96%B9%E8%BE%BE%E4%BE%9B%E7%BB%99%E6%94%B9%E9%9D%A9%E7%81%B5%E6%B4%BB%E9%85%8D%E7%BD%AE%E6%B7%B7%E5%90%88%E5%9E%8B%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%912026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E6%8A%A5%E5%91%8A.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260831_2026H1_半年度报告__9B_E7_BB_99_E6_94_B9_E9_9D_A9_E7_81_B5_E6_B4_BB.pdf",
+      "sha256": "d9c6a65453f425710f785629bd940f2e7af3a5b26f9303c104648c8314bf8b0b",
+      "bytes": 1765294,
+      "pages": 51,
+      "retrieved_at": "2026-12-10T15:15:13+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-97af4feb",
+      "title": "易方达供给改革2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261027/%E6%98%93%E6%96%B9%E8%BE%BE%E4%BE%9B%E7%BB%99%E6%94%B9%E9%9D%A9%E7%81%B5%E6%B4%BB%E9%85%8D%E7%BD%AE%E6%B7%B7%E5%90%88%E5%9E%8B%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%912026%E5%B9%B4%E7%AC%AC3%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告__9B_E7_BB_99_E6_94_B9_E9_9D_A9_E7_81_B5_E6_B4_BB.pdf",
+      "sha256": "97af4feb36bfcbc36c52c3088aa40e82ef420983f5b7844378d972ef0d328895",
+      "bytes": 385356,
+      "pages": 12,
+      "retrieved_at": "2026-12-10T15:15:13+08:00",
+      "used_by": [
+        "金诚信 2026-12-10 基线"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
