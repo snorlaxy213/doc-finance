@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-16T18:00:46+08:00",
+  "updated_at": "2026-12-11T10:18:29+08:00",
   "sources": [
     {
       "source_id": "SRC-20260822-e8220e0e",
@@ -16,7 +16,8 @@
       "pages": 128,
       "retrieved_at": "2026-09-16T17:59:10+08:00",
       "used_by": [
-        "会稽山_601579_基本面分析_20260916"
+        "会稽山_601579_基本面分析_20260916",
+        "会稽山_601579_基本面分析_20261211_101821"
       ],
       "status": "已归档"
     },
@@ -34,7 +35,8 @@
       "pages": 12,
       "retrieved_at": "2026-09-16T17:59:10+08:00",
       "used_by": [
-        "会稽山_601579_基本面分析_20260916"
+        "会稽山_601579_基本面分析_20260916",
+        "会稽山_601579_基本面分析_20261211_101821"
       ],
       "status": "已归档"
     },
@@ -52,7 +54,8 @@
       "pages": 179,
       "retrieved_at": "2026-09-16T17:59:10+08:00",
       "used_by": [
-        "会稽山_601579_基本面分析_20260916"
+        "会稽山_601579_基本面分析_20260916",
+        "会稽山_601579_基本面分析_20261211_101821"
       ],
       "status": "已归档",
       "date_override": "20260401"
@@ -96,6 +99,150 @@
       ],
       "status": "归档失败",
       "error": "下载内容不是有效 PDF 文件头"
+    },
+    {
+      "source_id": "SRC-20261029-ba85d331",
+      "title": "2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635091.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026Q3_第三季度报告_1225635091.pdf",
+      "sha256": "ba85d3312643cfe3f40641f8488cc650eb140ca5cfb9674292604b0dcb193da4",
+      "bytes": 161821,
+      "pages": 11,
+      "retrieved_at": "2026-12-10T15:30:12+08:00",
+      "used_by": [
+        "会稽山_601579_基本面分析_20261211_101821"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-48dbc7ee",
+      "title": "2026年1-9月经营数据",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635108.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026_正式披露_1225635108.pdf",
+      "sha256": "48dbc7eebf10b9798892846343ee1caaeaacfa927d29d286c4d716c3ec3ec048",
+      "bytes": 74492,
+      "pages": null,
+      "retrieved_at": "2026-12-10T15:30:12+08:00",
+      "used_by": [
+        "会稽山_601579_基本面分析_20261211_101821"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-8f6b76ca",
+      "title": "2026年股票交易异常波动",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714148.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_2026_正式披露_1225714148.pdf",
+      "sha256": "8f6b76caeed431416dc4d679c7b181a21b7244740e011e647d79d1f6bf925fca",
+      "bytes": 102278,
+      "pages": null,
+      "retrieved_at": "2026-12-10T15:30:12+08:00",
+      "used_by": [
+        "会稽山_601579_基本面分析_20261211_101821"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260912-e5832da8",
+      "title": "2026年质押公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260912",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225559579.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260912_2026_正式披露_1225559579.pdf",
+      "sha256": "e5832da8beefd19d9944153eaac89e2d2a6d938a56d2a39cedca161f51758428",
+      "bytes": 92582,
+      "pages": null,
+      "retrieved_at": "2026-12-10T15:30:12+08:00",
+      "used_by": [
+        "会稽山_601579_基本面分析_20261211_101821"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251030-75805704",
+      "title": "2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-30/1224759568.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251030_2025Q3_第三季度报告_1224759568.pdf",
+      "sha256": "758057046f52706895e06441c25b4a6125939fda8d29152c12037f939735db19",
+      "bytes": 185195,
+      "pages": 11,
+      "retrieved_at": "2026-12-10T15:30:12+08:00",
+      "used_by": [
+        "会稽山_601579_基本面分析_20261211_101821"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-9fc4f729",
+      "title": "古越龙山2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640856.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225640856.pdf",
+      "sha256": "9fc4f729088e4197c698874f926ea610231e8ec7e17b4d982547db3a80d82c33",
+      "bytes": 190189,
+      "pages": 11,
+      "retrieved_at": "2026-12-10T15:30:13+08:00",
+      "used_by": [
+        "会稽山_601579_基本面分析_20261211_101821"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250402-84e0be2f",
+      "title": "2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250402",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-02/1222984012.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250402_2024A_年度报告_1222984012.pdf",
+      "sha256": "84e0be2f1b4c1768b919731052d4bbbe4b469d1f5c383fc63dcf4e22e1b8f47a",
+      "bytes": 3888740,
+      "pages": 183,
+      "retrieved_at": "2026-12-10T15:30:14+08:00",
+      "used_by": [
+        "会稽山_601579_基本面分析_20261211_101821"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261211-548a4626",
+      "title": "2026年股票交易异常波动公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261211",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225718252.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261211_2026_正式披露_1225718252.pdf",
+      "sha256": "548a462642c05de4f77c9401be95711eecd9fc4d84b00aa6ca5c9fbadc2e0298",
+      "bytes": 104301,
+      "pages": 3,
+      "retrieved_at": "2026-12-11T10:17:19+08:00",
+      "used_by": [
+        "会稽山_601579_基本面分析_20261211_101821"
+      ],
+      "status": "已归档"
     }
   ]
 }
