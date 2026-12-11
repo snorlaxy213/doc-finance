@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11T10:30:17+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20260422-66ae903d",
+      "title": "2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260422",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225142991.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260422_2025A_年度报告_1225142991_66ae903d.pdf",
+      "sha256": "66ae903defdb1e4cf746b892e91cc44eaf3455da2552856f220f5c98c55a7eec",
+      "bytes": 2337012,
+      "pages": 240,
+      "retrieved_at": "2026-12-11T10:23:11+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250430-6a82e5a6",
+      "title": "2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250430",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223419758.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250430_2024A_年度报告_1223419758_6a82e5a6.pdf",
+      "sha256": "6a82e5a60bf653f96e9e744bad0ae1abfd029f6834d58b3b7b4e20e758f828ce",
+      "bytes": 2104935,
+      "pages": 254,
+      "retrieved_at": "2026-12-11T10:23:11+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260422-af7de90f",
+      "title": "2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260422",
+      "official_url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260421/c1446e29b1e641feaa4d068c54c58a01.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260422_2026Q1_第一季度报告_c1446e29b1e641feaa4d068c54c58a01_af7de90f.pdf",
+      "sha256": "af7de90f39f97268ca8f063f85b2dcb7dbbbafba7fa5ea7195faee82e6cdf039",
+      "bytes": 183298,
+      "pages": 16,
+      "retrieved_at": "2026-12-11T10:23:12+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档",
+      "date_override": "20260422"
+    },
+    {
+      "source_id": "SRC-20260818-34546633",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260818",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477147.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260818_2026H1_半年度报告_1225477147_34546633.pdf",
+      "sha256": "34546633410939fa8f43c8c62e961ed9683fc1fb48e2d6049f084076c5f2b751",
+      "bytes": 1911365,
+      "pages": 240,
+      "retrieved_at": "2026-12-11T10:23:12+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261031-7450501c",
+      "title": "2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225647911.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261031_2026Q3_第三季度报告_1225647911_7450501c.pdf",
+      "sha256": "7450501c97a77a563a0b9b9b141e33f86e89d2d07ada4baa1b896f6d611a47f4",
+      "bytes": 484621,
+      "pages": 13,
+      "retrieved_at": "2026-12-11T10:23:13+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251031-e23d58c2",
+      "title": "2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224772272.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251031_2025Q3_第三季度报告_1224772272_e23d58c2.pdf",
+      "sha256": "e23d58c2b839f5aecf2a8ec3c199621cb9d54c3b770bf71efea1afa89be654a8",
+      "bytes": 207690,
+      "pages": 16,
+      "retrieved_at": "2026-12-11T10:23:13+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261031-07b4bf4b",
+      "title": "2026年第三季度经营数据公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225647997.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261031_2026Q3_正式披露_1225647997_07b4bf4b.pdf",
+      "sha256": "07b4bf4b9fa5ecfc3a45afa58ca5fab61a910d4046ed14dd8d86802cd4fb8623",
+      "bytes": 155615,
+      "pages": 4,
+      "retrieved_at": "2026-12-11T10:23:14+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261121-f22f87e5",
+      "title": "2026年11月投资者关系活动记录表",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261121",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225681560.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261121_2026_正式披露_1225681560_f22f87e5.pdf",
+      "sha256": "f22f87e56e4e868f6a087d9793b4676d3b9997325c9bcc533fbb0d27e9898a1b",
+      "bytes": 125621,
+      "pages": 4,
+      "retrieved_at": "2026-12-11T10:23:14+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261016-ba639bae",
+      "title": "2026年度会计师事务所变更公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261016",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225606568.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261016_2026_正式披露_1225606568_ba639bae.pdf",
+      "sha256": "ba639bae2201c261d0357815d3aef3aa687bf69089dcf313ff6171a0040a0156",
+      "bytes": 203540,
+      "pages": 5,
+      "retrieved_at": "2026-12-11T10:23:14+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261103-f969d861",
+      "title": "2026年第三次临时股东会法律意见书",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261103",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225653295.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261103_2026_正式披露_1225653295_f969d861.pdf",
+      "sha256": "f969d8618c5a0feb400c5b4ba6e227cdf04436651dee237eb580545e1561b8d5",
+      "bytes": 653351,
+      "pages": 6,
+      "retrieved_at": "2026-12-11T10:23:16+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261119-6cbf2f67",
+      "title": "要约收购进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261119",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-19/1225677440.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261119_期间待核验_正式披露_1225677440_6cbf2f67.pdf",
+      "sha256": "6cbf2f67be88ea71b63bbf3a4ab4946c80f1982b938925b95bb4577b0e137fc8",
+      "bytes": 117459,
+      "pages": 2,
+      "retrieved_at": "2026-12-11T10:23:16+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260919-a7293bc9",
+      "title": "要约收购报告书摘要",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260919",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-19/1225571312.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260919_期间待核验_正式披露_1225571312_a7293bc9.pdf",
+      "sha256": "a7293bc94ee10feca67d690aa3e17854fdff324d8f317ea11c3c3422f1be4616",
+      "bytes": 374443,
+      "pages": 25,
+      "retrieved_at": "2026-12-11T10:23:16+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-cdddbd99",
+      "title": "前海开源沪港深核心资源2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://www.qhkyfund.com/upload/20261027/20261027179306341333139757.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_20261027179306341333139757_cdddbd99.pdf",
+      "sha256": "cdddbd99a84f8a5e679ce1e53e431e216bce802b89ca5c19198b02cc71311f9c",
+      "bytes": 445945,
+      "pages": 14,
+      "retrieved_at": "2026-12-11T10:23:17+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261026-4da66f06",
+      "title": "锡业股份2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261026",
+      "official_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-10-26/b1d6bd0c-9da3-4dab-8063-e413d3b6a2c1.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261026_2026Q3_第三季度报告_b1d6bd0c-9da3-4dab-8063-e413d3b6a2c1.pdf",
+      "sha256": "4da66f06d41485af0d3b12b21398d3289e0e851a9044e4199ca838a852e3f878",
+      "bytes": 463684,
+      "pages": 12,
+      "retrieved_at": "2026-12-11T10:23:17+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261023-55deba59",
+      "title": "湖南黄金2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615988.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261023_2026Q3_第三季度报告_1225615988.pdf",
+      "sha256": "55deba59084436819dd1b9833e159c872110a58880f802739b7b1a52c6b27e01",
+      "bytes": 221926,
+      "pages": 11,
+      "retrieved_at": "2026-12-11T10:23:18+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-a94745f7",
+      "title": "华宝资源优选2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://dataclouds.cninfo.com.cn/sjother2/fund/2026/20261027/89324636236f6a1446c72966a704b56e.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_89324636236f6a1446c72966a704b56e.pdf",
+      "sha256": "a94745f728f92fa9ef84a2721cc2e66cfde63c1ffbb81ee546725c1bfbf27b34",
+      "bytes": 503576,
+      "pages": 12,
+      "retrieved_at": "2026-12-11T10:23:18+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20240429-c466d052",
+      "title": "2024年上交所对华锡有色及有关责任人予以通报批评的决定",
+      "document_type": "正式披露",
+      "period": "2024",
+      "published_date": "20240429",
+      "official_url": "https://www.sse.com.cn/disclosure/credibility/supervision/measures/criticism/c/10753826/files/14453ae2513f486abbd3d6a9ccd4adce.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2024/20240429_2024_正式披露_14453ae2513f486abbd3d6a9ccd4adce.pdf",
+      "sha256": "c466d052a08d96a74be4f37caab1622d9efdbd8a48854cfea9cc36b0b7233d21",
+      "bytes": 385409,
+      "pages": 4,
+      "retrieved_at": "2026-12-11T10:27:25+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档",
+      "date_override": "20240429"
+    },
+    {
+      "source_id": "FAILED-cbd4046ae0d3",
+      "title": "2024年会计差错警示函整改报告",
+      "document_type": "正式披露",
+      "period": "2024",
+      "published_date": "20240622",
+      "official_url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-06-22/600301_20240622_Z4MT.pdf",
+      "alternate_urls": [],
+      "local_path": "",
+      "sha256": "",
+      "bytes": 0,
+      "pages": null,
+      "retrieved_at": "",
+      "last_attempt_at": "2026-12-11T10:27:25+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "归档失败",
+      "error": "下载内容不是有效 PDF 文件头"
+    },
+    {
+      "source_id": "SRC-20261103-bf168807",
+      "title": "2026年第三次临时股东会决议公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261103",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225653302.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261103_2026_正式披露_1225653302.pdf",
+      "sha256": "bf16880793a70f45fb2fa0d0402e8686aafb6d78975e3a1d76ae72cf1dbd6474",
+      "bytes": 85985,
+      "pages": 2,
+      "retrieved_at": "2026-12-11T10:27:25+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20240622-e3247227",
+      "title": "2024年会计差错警示函整改报告",
+      "document_type": "正式披露",
+      "period": "2024",
+      "published_date": "20240622",
+      "official_url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2024/2024-6/2024-06-22/10287463.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2024/20240622_2024_正式披露_10287463.pdf",
+      "sha256": "e3247227f1c8aaa1958a712b4b61f5f0552600c3f0148aa8326bb9d8d1a0a4a9",
+      "bytes": 390375,
+      "pages": 4,
+      "retrieved_at": "2026-12-11T10:28:22+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260831-6b37e9d2",
+      "title": "永赢睿信混合2026年中期报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260831",
+      "official_url": "https://static.howbuy.com/gkxx/ggfile/2026/2026-8/2026-08-31/5514436.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260831_2026H1_半年度报告_5514436.pdf",
+      "sha256": "6b37e9d2981022accfd93bf928adad6937850ad6b2043d2e811b52b4d6683f42",
+      "bytes": 1446371,
+      "pages": 53,
+      "retrieved_at": "2026-12-11T10:29:06+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-6ece25ab",
+      "title": "永赢睿信混合2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://dataclouds.cninfo.com.cn/sjother2/fund/2026/20261027/c2de1cc2f1b9190484827faf4e0a904c.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_c2de1cc2f1b9190484827faf4e0a904c.pdf",
+      "sha256": "6ece25abc3811e7ace4dd94929ebdd49eb8560b92774da8acdd7f5fcd509aeb0",
+      "bytes": 438323,
+      "pages": 13,
+      "retrieved_at": "2026-12-11T10:29:06+08:00",
+      "used_by": [
+        "华锡有色_600301_基本面分析_20261211_102216.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
