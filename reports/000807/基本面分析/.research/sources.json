@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11T11:01:02+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261030-e4c87749",
+      "title": "云铝股份2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643518.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026_正式披露_1225643518.pdf",
+      "sha256": "e4c87749b58656e2192ac79cf4f0a620b8131e75c5a3f689ac30ba4893eee981",
+      "bytes": 176604,
+      "pages": 8,
+      "retrieved_at": "2026-12-11T10:55:52+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260828-5ba2611a",
+      "title": "云铝股份2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260828",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225522152.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260828_2026H1_半年度报告_1225522152.pdf",
+      "sha256": "5ba2611a2c84b88142842a16bbfcf406f9ca08ab92cb0a28f4be8708d2a3238c",
+      "bytes": 3564903,
+      "pages": 145,
+      "retrieved_at": "2026-12-11T10:55:54+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260424-89f5a57b",
+      "title": "云铝股份2026年一季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260424",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225161365.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260424_2026_正式披露_1225161365.pdf",
+      "sha256": "89f5a57b664599c09859fe1910cd9dc6625ee5be9cdbb0a81f9f2df5bf5361c2",
+      "bytes": 179887,
+      "pages": null,
+      "retrieved_at": "2026-12-11T10:55:54+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260328-9e95477d",
+      "title": "云铝股份2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260328",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225043142.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260328_2025A_年度报告_1225043142.pdf",
+      "sha256": "9e95477d713a06853954ec3549742367a0642b6e061ba222a06178d82c0bf7fd",
+      "bytes": 5384122,
+      "pages": 188,
+      "retrieved_at": "2026-12-11T10:55:57+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251025-3bf833b1",
+      "title": "云铝股份2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251025",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-25/1224734912.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251025_2025_正式披露_1224734912.pdf",
+      "sha256": "3bf833b1a8dd386748fcaec88d2875d1526d02edac6de9fd81e8e74c7f5ee6a6",
+      "bytes": 200206,
+      "pages": 9,
+      "retrieved_at": "2026-12-11T10:55:57+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250327-94aec319",
+      "title": "云铝股份2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250327",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-03-27/1222911954.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250327_2024A_年度报告_1222911954.pdf",
+      "sha256": "94aec3194b25b59effa05256f7f0aef138ef976fd78025af61f8b4d6388102c4",
+      "bytes": 11465562,
+      "pages": 185,
+      "retrieved_at": "2026-12-11T10:56:02+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20240328-5e1c3f34",
+      "title": "云铝股份2023年年度报告",
+      "document_type": "年度报告",
+      "period": "2023A",
+      "published_date": "20240328",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219425757.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2024/20240328_2023A_年度报告_1219425757.pdf",
+      "sha256": "5e1c3f343c8bbaaa5490eadf5733be25b3d0ff64f947a01d7e762ab0c774bd5b",
+      "bytes": 11667147,
+      "pages": 197,
+      "retrieved_at": "2026-12-11T10:56:06+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-f9631808",
+      "title": "天山铝业2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622444.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026_正式披露_1225622444.pdf",
+      "sha256": "f96318088c933395b5c115ab239ec7098ceecb53b8b2fb95368f4edee60512db",
+      "bytes": 169995,
+      "pages": null,
+      "retrieved_at": "2026-12-11T10:56:06+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-97020a18",
+      "title": "云铝股份关于调整2026年度日常关联交易预计金额的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643521.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026_正式披露_1225643521.pdf",
+      "sha256": "97020a182e7a84384131df262189d94fbf32a17dea1b2e507ce5c6443d901e59",
+      "bytes": 188814,
+      "pages": null,
+      "retrieved_at": "2026-12-11T10:56:06+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261023-80c6e99a",
+      "title": "云铝股份2026年中期利润分配实施公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616786.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261023_2026_正式披露_1225616786.pdf",
+      "sha256": "80c6e99a3b557b5197d84274df46d3cc769c240f58e7e9c2ebebf8eff68198de",
+      "bytes": 95525,
+      "pages": 2,
+      "retrieved_at": "2026-12-11T10:57:12+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260604-c4d355b4",
+      "title": "云铝股份2025年度利润分配实施公告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20260604",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-06-04/1225349789.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260604_2025_正式披露_1225349789.pdf",
+      "sha256": "c4d355b4d47f5c1acaffdfe45fa80c01f7e655d581af48e5717a95519c399964",
+      "bytes": 95455,
+      "pages": null,
+      "retrieved_at": "2026-12-11T10:57:12+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261111-ef32326c",
+      "title": "云铝股份2026年三季度业绩说明会",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261111",
+      "official_url": "https://pdf.dfcfw.com/pdf/H2_AN202611111831627818_1.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261111_2026_正式披露_H2_AN202611111831627818_1.pdf",
+      "sha256": "ef32326c5567cf2438992d3960462279e0c2204a6c5b449023f7feb5b0714ae8",
+      "bytes": 73639,
+      "pages": 1,
+      "retrieved_at": "2026-12-11T10:57:19+08:00",
+      "used_by": [
+        "云铝股份_000807_基本面分析_20261211_110102.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
