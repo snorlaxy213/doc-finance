@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-06T17:31:10+08:00",
+  "updated_at": "2026-12-13T02:12:30+08:00",
   "sources": [
     {
       "source_id": "FAILED-3d9b8cd480c9",
@@ -388,6 +388,60 @@
       "used_by": [
         "中国船舶20260906更新",
         "中国船舶_600150_基本面分析_20260906_173035.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261031-6af3467b",
+      "title": "2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225647448.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261031_2026Q3_第三季度报告_1225647448.pdf",
+      "sha256": "6af3467b5c2550575f1ea31045fd6e6cfadd9efb3225d2073701a2ac70e011bd",
+      "bytes": 224767,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T02:11:51+08:00",
+      "used_by": [
+        "20261213"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261112-cccde391",
+      "title": "关于公司下属子公司签订重大合同的公告",
+      "document_type": "合同订单",
+      "period": "期间待核验",
+      "published_date": "20261112",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-12/1225667453.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261112_期间待核验_合同订单_1225667453.pdf",
+      "sha256": "cccde3919e387e4abfd4f89e623dc72bbb63f03cb07912f7ec2e34259a1d348e",
+      "bytes": 122722,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T02:11:51+08:00",
+      "used_by": [
+        "20261213"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261119-cfdd68c4",
+      "title": "2026年第三季度业绩说明会召开情况的公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261119",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-19/1225677666.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261119_2026Q3_正式披露_1225677666.pdf",
+      "sha256": "cfdd68c481d31182881067e90dc25743caeb9263cb3181a43c24356d4d470417",
+      "bytes": 198164,
+      "pages": 7,
+      "retrieved_at": "2026-12-13T02:12:30+08:00",
+      "used_by": [
+        "20261213"
       ],
       "status": "已归档"
     }
