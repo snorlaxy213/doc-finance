@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-13T20:05:17+08:00",
+  "updated_at": "2026-12-13T02:28:16+08:00",
   "sources": [
     {
       "source_id": "FAILED-eb240f072abd",
@@ -116,7 +116,8 @@
       "pages": 146,
       "retrieved_at": "2026-08-02T18:37:38+08:00",
       "used_by": [
-        "松发股份_603268_基本面分析_20260802"
+        "松发股份_603268_基本面分析_20260802",
+        "恒力重工_603268_基本面分析_20261213_022816.md"
       ],
       "status": "已归档"
     },
@@ -134,7 +135,8 @@
       "pages": 232,
       "retrieved_at": "2026-08-02T18:38:43+08:00",
       "used_by": [
-        "松发股份_603268_基本面分析_20260802"
+        "松发股份_603268_基本面分析_20260802",
+        "恒力重工_603268_基本面分析_20261213_022816.md"
       ],
       "status": "已归档"
     },
@@ -152,7 +154,8 @@
       "pages": 12,
       "retrieved_at": "2026-08-02T18:38:43+08:00",
       "used_by": [
-        "松发股份_603268_基本面分析_20260802"
+        "松发股份_603268_基本面分析_20260802",
+        "恒力重工_603268_基本面分析_20261213_022816.md"
       ],
       "status": "已归档"
     },
@@ -188,7 +191,8 @@
       "pages": 2,
       "retrieved_at": "2026-08-02T18:38:44+08:00",
       "used_by": [
-        "松发股份_603268_基本面分析_20260802"
+        "松发股份_603268_基本面分析_20260802",
+        "恒力重工_603268_基本面分析_20261213_022816.md"
       ],
       "status": "已归档"
     },
@@ -206,7 +210,8 @@
       "pages": 3,
       "retrieved_at": "2026-08-02T18:38:45+08:00",
       "used_by": [
-        "松发股份_603268_基本面分析_20260802"
+        "松发股份_603268_基本面分析_20260802",
+        "恒力重工_603268_基本面分析_20261213_022816.md"
       ],
       "status": "已归档"
     },
@@ -244,7 +249,8 @@
       "pages": 182,
       "retrieved_at": "2026-09-13T20:03:39+08:00",
       "used_by": [
-        "松发股份_603268_基本面分析_20260913"
+        "松发股份_603268_基本面分析_20260913",
+        "恒力重工_603268_基本面分析_20261213_022816.md"
       ],
       "status": "已归档"
     },
@@ -298,7 +304,8 @@
       "pages": null,
       "retrieved_at": "2026-09-13T20:04:39+08:00",
       "used_by": [
-        "松发股份_603268_基本面分析_20260913"
+        "松发股份_603268_基本面分析_20260913",
+        "恒力重工_603268_基本面分析_20261213_022816.md"
       ],
       "status": "已归档"
     },
@@ -317,6 +324,168 @@
       "retrieved_at": "2026-09-13T20:05:17+08:00",
       "used_by": [
         "松发股份_603268_基本面分析_20260913"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261208-33482f43",
+      "title": "关于完成工商变更登记暨证券简称变更实施公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261208",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225711970.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261208_期间待核验_正式披露_1225711970.pdf",
+      "sha256": "33482f43e3e2890e28440d8581c89ae2ba002dd2ed0f2b9ae3190049b173e1fe",
+      "bytes": 116925,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T02:24:04+08:00",
+      "used_by": [
+        "恒力重工_603268_基本面分析_20261213_022816.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261205-0969e0b4",
+      "title": "关于归还暂时补充流动资金的募集资金的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708768.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_期间待核验_正式披露_1225708768.pdf",
+      "sha256": "0969e0b48cf51a008cfc192408b73d6dba194f6330a69c393fb16bb727c138cf",
+      "bytes": 147128,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T02:24:05+08:00",
+      "used_by": [
+        "恒力重工_603268_基本面分析_20261213_022816.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261203-49b113a2",
+      "title": "关于2026年员工持股计划实施进展公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261203",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225703186.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261203_2026_正式披露_1225703186.pdf",
+      "sha256": "49b113a295813ca412dc0c3254daca6c813a734e9cc76f9abb8b9cce3792e5ad",
+      "bytes": 78047,
+      "pages": 1,
+      "retrieved_at": "2026-12-13T02:24:05+08:00",
+      "used_by": [
+        "恒力重工_603268_基本面分析_20261213_022816.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261203-24b66f7a",
+      "title": "关于以集中竞价交易方式回购股份的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261203",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225703183.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261203_期间待核验_正式披露_1225703183.pdf",
+      "sha256": "24b66f7ae87f91e122193a09f94c9c9340dedb6647e7b5ea533b6d16fa9c532a",
+      "bytes": 103953,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T02:24:06+08:00",
+      "used_by": [
+        "恒力重工_603268_基本面分析_20261213_022816.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261128-cd60f1f4",
+      "title": "关于下属公司投资建设新项目的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261128",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692611.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261128_期间待核验_正式披露_1225692611.pdf",
+      "sha256": "cd60f1f4f23ddfaff371578aa29a36bece631444786d6386a113cca346e0f315",
+      "bytes": 229296,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T02:24:06+08:00",
+      "used_by": [
+        "恒力重工_603268_基本面分析_20261213_022816.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261125-96d32c34",
+      "title": "关于2026年度第一期绿色短期融资券发行结果的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261125",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225686279.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261125_2026_正式披露_1225686279.pdf",
+      "sha256": "96d32c34a93049712e68de62d0504ef60ab11e7f55cf8d491829c12ce40ea481",
+      "bytes": 91179,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T02:24:09+08:00",
+      "used_by": [
+        "恒力重工_603268_基本面分析_20261213_022816.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-5fa942d8",
+      "title": "关于增加2026年度日常关联交易额度预计的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634609.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026_正式披露_1225634609.pdf",
+      "sha256": "5fa942d86a9944495abbbebb9ebc6295f60aa9fa06f5f88a2c26f2de245294db",
+      "bytes": 111551,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T02:24:09+08:00",
+      "used_by": [
+        "恒力重工_603268_基本面分析_20261213_022816.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-3b1845ba",
+      "title": "2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634565.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026Q3_第三季度报告_1225634565.pdf",
+      "sha256": "3b1845ba81b2fc7ab61d860f49c210fb8b6f7bc6ef717461292d68e365462932",
+      "bytes": 234557,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T02:24:09+08:00",
+      "used_by": [
+        "恒力重工_603268_基本面分析_20261213_022816.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-cc21b814",
+      "title": "关于2026年度新增担保额度的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634554.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026_正式披露_1225634554.pdf",
+      "sha256": "cc21b81422bdc7ef784cb8e2e79483c46106136f308a37e134a081371400a6f6",
+      "bytes": 118374,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T02:24:10+08:00",
+      "used_by": [
+        "恒力重工_603268_基本面分析_20261213_022816.md"
       ],
       "status": "已归档"
     }
