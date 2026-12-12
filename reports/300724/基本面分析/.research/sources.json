@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-23T00:04:24+08:00",
+  "updated_at": "2026-12-13T00:21:57+08:00",
   "sources": [
     {
       "source_id": "SRC-20260828-ce79af19",
@@ -399,6 +399,60 @@
       "retrieved_at": "2026-11-22T23:58:18+08:00",
       "used_by": [
         "捷佳伟创_300724_基本面分析_20261123_000424.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261201-69da5201",
+      "title": "首次回购",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261201",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225699057.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261201_期间待核验_正式披露_1225699057.pdf",
+      "sha256": "69da52017da1a953a22b8726d50df2fb90d71925ca045ccc3ca8ab1e96f054bf",
+      "bytes": 97385,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T00:21:56+08:00",
+      "used_by": [
+        "20261213"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260407-f939c1ae",
+      "title": "询价转让结果",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260407",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-07/1225081953.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260407_期间待核验_正式披露_1225081953.pdf",
+      "sha256": "f939c1aea1a43d6a2b63cefd082879c51f42fa678e1a062ccdf0e124ac3783a3",
+      "bytes": 188312,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T00:21:57+08:00",
+      "used_by": [
+        "20261213"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261126-f4609863",
+      "title": "共同投资进展",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261126",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225689624.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261126_期间待核验_正式披露_1225689624.pdf",
+      "sha256": "f4609863da2c192ee9c8ff41feed8a2cd97c7438d2b55de82cde6cfab290fe18",
+      "bytes": 102939,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T00:21:57+08:00",
+      "used_by": [
+        "20261213"
       ],
       "status": "已归档"
     }
