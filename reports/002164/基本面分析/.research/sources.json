@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-13T12:17:45+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261028-56261bbc",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631439.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_2026_正式披露_1225631439.pdf",
+      "sha256": "56261bbc2a2feda15aefa3d8110122cece9f3c8b751a3d8fccdc550cc26a6e30",
+      "bytes": 161257,
+      "pages": 9,
+      "retrieved_at": "2026-12-13T12:12:27+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261126-f4a63c70",
+      "title": "股票交易异常波动公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261126",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225688504.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261126_期间待核验_正式披露_1225688504.pdf",
+      "sha256": "f4a63c70616b1bb3191dc6c40b14882ad4dc821fb76d73ebfd070be60ce86ec7",
+      "bytes": 132476,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T12:12:27+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261114-3d837438",
+      "title": "股票交易异常波动公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261114",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225670968.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261114_期间待核验_正式披露_1225670968.pdf",
+      "sha256": "3d8374381cf88086e7c8c27e2f6e10fa6284c85ee6f1a98125ab33ee88012fcb",
+      "bytes": 131731,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T12:12:28+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261028-8549524a",
+      "title": "关于2026年前三季度计提资产减值准备的公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631442.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_2026Q3_正式披露_1225631442.pdf",
+      "sha256": "8549524a5a6a38d713f1857db6f166a51332ad2195cd07b292684284a6d12e2d",
+      "bytes": 131617,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T12:12:28+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261016-5119e326",
+      "title": "关于控股股东增持公司股份触及1%整数倍的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261016",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225606593.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261016_期间待核验_正式披露_1225606593.pdf",
+      "sha256": "5119e32687ca8f28a96966f1b1740ee68ec370a59434749aa187b4c44f3bccdf",
+      "bytes": 151855,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T12:12:28+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260827-854525a1",
+      "title": "2026年向特定对象发行A股股票预案",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260827",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513494.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260827_2026_正式披露_1225513494.pdf",
+      "sha256": "854525a17c5e293f3db710c3b08ec7b68fa3d4b6b1e0237ba1c1eea7e7aea17e",
+      "bytes": 951473,
+      "pages": 50,
+      "retrieved_at": "2026-12-13T12:12:31+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260818-c22aa508",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260818",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477033.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260818_2026H1_半年度报告_1225477033.pdf",
+      "sha256": "c22aa5082c9513ada339e64752bf10109f677402c5b3437195b8adfc4381125d",
+      "bytes": 1264491,
+      "pages": 132,
+      "retrieved_at": "2026-12-13T12:12:32+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260429-d2eaf0fb",
+      "title": "2026年一季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260429",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225230311.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260429_2026_正式披露_1225230311.pdf",
+      "sha256": "d2eaf0fbd03fdb203f2302606ee997e54f6fb63a5215e422b8b9f4882d90213c",
+      "bytes": 182164,
+      "pages": 9,
+      "retrieved_at": "2026-12-13T12:12:32+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260429-e042b9e1",
+      "title": "2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260429",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225230303.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260429_2025A_年度报告_1225230303.pdf",
+      "sha256": "e042b9e147358b3c1d41ff44ccb85d4721afcbdb6950f6f8956e23d21c1f08fe",
+      "bytes": 1345339,
+      "pages": 157,
+      "retrieved_at": "2026-12-13T12:12:36+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250429-5b115f3b",
+      "title": "2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250429",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223356802.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250429_2024A_年度报告_1223356802.pdf",
+      "sha256": "5b115f3bb0ab71190dcbfd14e523c55fc9788074cc8e9d225385c6d93f05e2b5",
+      "bytes": 4445927,
+      "pages": 167,
+      "retrieved_at": "2026-12-13T12:12:41+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260827-584b82ee",
+      "title": "五年监管核查",
+      "document_type": "监管公告",
+      "period": "期间待核验",
+      "published_date": "20260827",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513500.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260827_期间待核验_监管公告_1225513500.pdf",
+      "sha256": "584b82ee50e1b2940cb8a2036d4c38bc03fd04bb8032a56962b4bb06a5414a7d",
+      "bytes": 96351,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T12:13:52+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251030-089581dd",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-30/1224757288.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251030_2025_正式披露_1224757288.pdf",
+      "sha256": "089581dda9c154f4fe2dd18f953aaf466e924f8d1c517e4b91e7742b4683c5f9",
+      "bytes": 154888,
+      "pages": 10,
+      "retrieved_at": "2026-12-13T12:14:06+08:00",
+      "used_by": [
+        "宁波东力_002164_基本面分析_20261213_121745.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
