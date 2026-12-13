@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-26T01:23:01+08:00",
+  "updated_at": "2026-12-13T18:08:08+08:00",
   "sources": [
     {
       "source_id": "SRC-20260325-9810736e",
@@ -162,6 +162,240 @@
       "retrieved_at": "2026-09-26T01:02:00+08:00",
       "used_by": [
         "沪电股份_002463_基本面分析_20260926_012150.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261205-668ae03b",
+      "title": "关于吸收合并全资子公司的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225707429.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_期间待核验_正式披露_1225707429.pdf",
+      "sha256": "668ae03b528cdb1000fdac0cdab48d94fa07d30ff3304c245fa03126425d895c",
+      "bytes": 127475,
+      "pages": 1,
+      "retrieved_at": "2026-12-13T18:03:28+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261201-a5ddbc26",
+      "title": "关于回购公司股份的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261201",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696183.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261201_期间待核验_正式披露_1225696183.pdf",
+      "sha256": "a5ddbc26c301be84bdf2feff09c69bd719da584364fb8de7bef33ee210ddb210",
+      "bytes": 144525,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:03:29+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261120-08344105",
+      "title": "关于为控股子公司提供担保的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261120",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-20/1225678964.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261120_期间待核验_正式披露_1225678964.pdf",
+      "sha256": "08344105d02ffc3509e06b773905bcaec0a48e8752ae9b6abbb46dcc8ab49224",
+      "bytes": 198303,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T18:03:29+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261114-d11dc048",
+      "title": "关于取得金融机构股票回购专项贷款承诺函的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261114",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671033.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261114_期间待核验_正式披露_1225671033.pdf",
+      "sha256": "d11dc0487f279525ec23e61a9ce996327ae9322d11677fb1c0871da5cff8c530",
+      "bytes": 146574,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:03:29+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261110-eacfac8f",
+      "title": "关于实际控制人增持股份计划的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261110",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225664246.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261110_期间待核验_正式披露_1225664246.pdf",
+      "sha256": "eacfac8f30f333900884fa2ce18fccffca438c96fd7b9297ad476cc7d93b9903",
+      "bytes": 153442,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:03:29+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261110-dea89c59",
+      "title": "关于以集中竞价交易方式回购公司股份方案暨回购报告书的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261110",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225664245.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261110_期间待核验_正式披露_1225664245.pdf",
+      "sha256": "dea89c598cfcb1f438f60bd8520eb5cbbe0bc81ee19d258440e3af1b14428655",
+      "bytes": 223364,
+      "pages": 8,
+      "retrieved_at": "2026-12-13T18:03:30+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261028-35fd87b6",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_2026_正式披露_1225627804.pdf",
+      "sha256": "35fd87b6a6973e78236c5114f86493e8c7c477c04e50b8b36ff7a7d7da11ff0f",
+      "bytes": 461780,
+      "pages": 8,
+      "retrieved_at": "2026-12-13T18:03:30+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261016-647e21dd",
+      "title": "关于控股股东提议未来三年分红相关事项的提示性公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261016",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607065.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261016_期间待核验_正式披露_1225607065.pdf",
+      "sha256": "647e21ddfed7f34e4fa1834fbe753a542b3d4dc76f24ce4bd420302d134d7361",
+      "bytes": 164767,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:03:30+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261015-5daed0d0",
+      "title": "2026年前三季度业绩预告",
+      "document_type": "业绩预告",
+      "period": "2026Q3",
+      "published_date": "20261015",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261015_2026Q3_业绩预告_1225604423.pdf",
+      "sha256": "5daed0d06f357ea6087212f57e8a62d9894cb25940d452ae2a93e3d29a5085b2",
+      "bytes": 150355,
+      "pages": 1,
+      "retrieved_at": "2026-12-13T18:03:30+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260930-61e9a371",
+      "title": "未来三年（2026-2028年）股东分红回报规划",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260930",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225588021.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260930_2026_正式披露_1225588021.pdf",
+      "sha256": "61e9a371a1d65f8f9abdfe0e228f661e598981ed8c28bf94f4b109a7f15a7550",
+      "bytes": 130702,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T18:03:31+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251029-a0e43bb5",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-29/1224755010.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251029_2025_正式披露_1224755010.pdf",
+      "sha256": "a0e43bb5bbd6c3118205be057e12ceb72292521cacd9c5f5a5da9501ce26803c",
+      "bytes": 552168,
+      "pages": 10,
+      "retrieved_at": "2026-12-13T18:04:04+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261031-0f0680b9",
+      "title": "东山精密2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646907.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261031_2026Q3_第三季度报告_1225646907.pdf",
+      "sha256": "0f0680b99d02a74c877ed56cf6cce8551efd00f63661ab27d161b740f17b65d4",
+      "bytes": 190833,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T18:04:41+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261114-531c6496",
+      "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261114",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671034.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261114_期间待核验_正式披露_1225671034.pdf",
+      "sha256": "531c6496fd271b3a4a661fdc6dd9c5310bc6310ed1a03ea45f70f02ab7bc69ea",
+      "bytes": 151646,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:08:08+08:00",
+      "used_by": [
+        "沪电股份_002463_基本面分析_20261213_180328.md"
       ],
       "status": "已归档"
     }
