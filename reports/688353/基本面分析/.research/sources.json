@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-13T13:21:43+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261210-4355f481",
+      "title": "关于以集中竞价交易方式首次回购公司股份的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261210",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225716515.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261210_期间待核验_正式披露_1225716515.pdf",
+      "sha256": "4355f481efef069941219132034440a7c6e43b360391bb6b14ec1a204d56f2e8",
+      "bytes": 108743,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T13:21:31+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-425e1d89",
+      "title": "关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225713193.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_期间待核验_正式披露_1225713193.pdf",
+      "sha256": "425e1d89db9d5cef67f91f9a6ce41bb39ee08bca82f195a5151220d801db7af0",
+      "bytes": 114477,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T13:21:31+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261112-0925e5b8",
+      "title": "关于参与投资设立产业基金二期暨关联交易的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261112",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-12/1225666478.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261112_期间待核验_正式披露_1225666478.pdf",
+      "sha256": "0925e5b83fab6b8dfae4ef0b9f7ffdb742636ee47403af2df09fe957c7aee968",
+      "bytes": 115823,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T13:21:32+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261026-c176251d",
+      "title": "2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261026",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225621869.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261026_2026Q3_第三季度报告_1225621869.pdf",
+      "sha256": "c176251dac3080a514a3bee1225510700d57030ec4eca001d8eda38005292308",
+      "bytes": 197679,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T13:21:32+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261026-10ac4a55",
+      "title": "关于增加公司2026年度日常关联交易预计额度的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261026",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225621858.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261026_2026_正式披露_1225621858.pdf",
+      "sha256": "10ac4a55cbb98bc936ace05ce42f5ed0328a7399f7c1141cec627a6e50febc0d",
+      "bytes": 165689,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T13:21:33+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261012-2a013f1e",
+      "title": "关于股东减持计划完成暨减持股份结果的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261012",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-12/1225600468.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261012_期间待核验_正式披露_1225600468.pdf",
+      "sha256": "2a013f1e56b05b28e4cc9f38def5674c57c725ac5a44a030538104b2092e34f0",
+      "bytes": 130163,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T13:21:33+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261012-7cf03477",
+      "title": "2026年半年度权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "2026H1",
+      "published_date": "20261012",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-12/1225600409.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261012_2026H1_正式披露_1225600409.pdf",
+      "sha256": "7cf034774ca3d397bc6a4747be82d89e7c142e195eb9b5ad4b804716ace4ab70",
+      "bytes": 133718,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T13:21:34+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260820-b31a9bcb",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260820",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225481511.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260820_2026H1_半年度报告_1225481511.pdf",
+      "sha256": "b31a9bcb6f18c2411ed83b5e7dc2cebe0a7ea1ed272d3067ca35b8b9cd66a3b4",
+      "bytes": 1528750,
+      "pages": 232,
+      "retrieved_at": "2026-12-13T13:21:34+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251027-1f07b754",
+      "title": "2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224738021.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251027_2025Q3_第三季度报告_1224738021.pdf",
+      "sha256": "1f07b7547343f15af5435ac2f7c1c2dcc202e2996b4ddd2adbaf9a2771493d4c",
+      "bytes": 196099,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T13:21:35+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260430-c9dd62d7",
+      "title": "2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260430",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225254692.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260430_2026Q1_第一季度报告_1225254692.pdf",
+      "sha256": "c9dd62d769538ca3243389c5a5ae8fb49dc9b92b0e0e94bfe11e4a9ae28a395e",
+      "bytes": 160221,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T13:21:35+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260331-820d06a7",
+      "title": "2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260331",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225053046.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260331_2025A_年度报告_1225053046.pdf",
+      "sha256": "820d06a731d73f038d8f4225a300e78a3d76dcb3e5fbb126a1f48686deaaea05",
+      "bytes": 2605050,
+      "pages": 305,
+      "retrieved_at": "2026-12-13T13:21:38+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250425-6cab7874",
+      "title": "2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250425",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223282344.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250425_2024A_年度报告_1223282344.pdf",
+      "sha256": "6cab78748098b98ad1d81c5eabc3fd494f5f9b0ffbcefa895f6b6e3a141e1505",
+      "bytes": 2476670,
+      "pages": 310,
+      "retrieved_at": "2026-12-13T13:21:39+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20240425-8f59e5ab",
+      "title": "2023年年度报告",
+      "document_type": "年度报告",
+      "period": "2023A",
+      "published_date": "20240425",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2024-04-25/1219790237.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2024/20240425_2023A_年度报告_1219790237.pdf",
+      "sha256": "8f59e5abab7970ddf9bd06ad846839d39a94cfb207e2032d870487e4b04eb12f",
+      "bytes": 5160360,
+      "pages": 302,
+      "retrieved_at": "2026-12-13T13:21:40+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260528-d3ee220a",
+      "title": "前期会计差错更正",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260528",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225332803.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260528_期间待核验_正式披露_1225332803.pdf",
+      "sha256": "d3ee220a924ffb4c965abeab032ba97896536ea3bb6f1c2c9895894de4f0dfa8",
+      "bytes": 153831,
+      "pages": 7,
+      "retrieved_at": "2026-12-13T13:21:40+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260528-f56effa2",
+      "title": "2025年第三季度报告（更正后）",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20260528",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225332782.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260528_2025Q3_第三季度报告_1225332782.pdf",
+      "sha256": "f56effa2eb1fabda1839fd8f94c4d35a64c7f52270c815928dc22df35f7b5b3d",
+      "bytes": 199432,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T13:21:41+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260528-40935c5e",
+      "title": "2025年年度报告（更正后）",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260528",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225332787.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260528_2025A_年度报告_1225332787.pdf",
+      "sha256": "40935c5e09c9f0e94edbc5bfdacd72f96fabe0655966c7081dfe8fa1714fb827",
+      "bytes": 2604997,
+      "pages": 305,
+      "retrieved_at": "2026-12-13T13:21:42+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260528-dece5ce5",
+      "title": "关于2025年年度报告的信息披露监管问询函的回复公告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260528",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225332781.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260528_2025A_年度报告_1225332781.pdf",
+      "sha256": "dece5ce56c28eddfb17ff787f7fa5835e98dadb70e13135816d668f9606f3f63",
+      "bytes": 363281,
+      "pages": 41,
+      "retrieved_at": "2026-12-13T13:21:43+08:00",
+      "used_by": [
+        "华盛锂电_688353_基本面分析_20261213_132130.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
