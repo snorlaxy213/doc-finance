@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-07T14:57:10+08:00",
+  "updated_at": "2026-12-13T18:53:53+08:00",
   "sources": [
     {
       "source_id": "SRC-20260429-65f0d086",
@@ -143,7 +143,7 @@
       "bytes": 0,
       "pages": null,
       "retrieved_at": "",
-      "last_attempt_at": "2026-08-07T14:56:46+08:00",
+      "last_attempt_at": "2026-12-13T18:53:40+08:00",
       "used_by": [
         "康龙化成_300759_基本面分析_20260714.md"
       ],
@@ -163,7 +163,7 @@
       "bytes": 0,
       "pages": null,
       "retrieved_at": "",
-      "last_attempt_at": "2026-08-07T14:56:55+08:00",
+      "last_attempt_at": "2026-12-13T18:53:46+08:00",
       "used_by": [
         "康龙化成_300759_基本面分析_20260714.md"
       ],
@@ -183,7 +183,7 @@
       "bytes": 0,
       "pages": null,
       "retrieved_at": "",
-      "last_attempt_at": "2026-08-07T14:57:07+08:00",
+      "last_attempt_at": "2026-12-13T18:53:53+08:00",
       "used_by": [
         "康龙化成_300759_基本面分析_20260714.md"
       ],
@@ -259,6 +259,186 @@
       "retrieved_at": "2026-08-07T14:57:10+08:00",
       "used_by": [
         "康龙化成_300759_基本面分析_20260807_150000.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261028-89e632f6",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629302.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_2026_正式披露_1225629302.pdf",
+      "sha256": "89e632f626ab6598c8346ce8feba92b5c3e7de1f854822133009416000427b0f",
+      "bytes": 485617,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T18:52:53+08:00",
+      "used_by": [
+        "康龙化成_300759_基本面分析_20261213_185232.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261210-c20fea74",
+      "title": "关于追加投资境外参股公司暨关联交易的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261210",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225715640.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261210_期间待核验_正式披露_1225715640.pdf",
+      "sha256": "c20fea7451b345995402d4f7a8830a02d033cc4c9bbe9818e216b084a6bbd56e",
+      "bytes": 214818,
+      "pages": 9,
+      "retrieved_at": "2026-12-13T18:52:54+08:00",
+      "used_by": [
+        "康龙化成_300759_基本面分析_20261213_185232.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261103-93640758",
+      "title": "关于公司实际控制人部分质押股份延期购回的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261103",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225656010.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261103_期间待核验_正式披露_1225656010.pdf",
+      "sha256": "9364075869ce7173345dfcc0192de1ae007ac19167cddad51b3b49e38db8a09a",
+      "bytes": 119381,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:52:56+08:00",
+      "used_by": [
+        "康龙化成_300759_基本面分析_20261213_185232.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261015-9aa49fd7",
+      "title": "股东询价转让结果报告书暨股东权益变动触及1%整数倍的提示性公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261015",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225606939.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261015_期间待核验_正式披露_1225606939.pdf",
+      "sha256": "9aa49fd73ad4722fe58027a1a8ba7f9828181723afa14e7d27b4807afeaed553",
+      "bytes": 199446,
+      "pages": 8,
+      "retrieved_at": "2026-12-13T18:52:56+08:00",
+      "used_by": [
+        "康龙化成_300759_基本面分析_20261213_185232.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260902-bb2db3bb",
+      "title": "关于完成发行人民币2,180百万元于2027年到期的美元结算零息可转换债券的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20260902",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-02/1225544321.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260902_2027_正式披露_1225544321.pdf",
+      "sha256": "bb2db3bb665094637ed0d1079801f6c1830c21bd78aebea020f0ba43d9618877",
+      "bytes": 134181,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:52:57+08:00",
+      "used_by": [
+        "康龙化成_300759_基本面分析_20261213_185232.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260910-b403f19a",
+      "title": "2026年第一次临时股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会决议公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260910",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-10/1225558230.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260910_2026_正式披露_1225558230.pdf",
+      "sha256": "b403f19a7e6fdb5d3b23b5c1fd53209f7357b005a9216ab4269736f8bbd97ae3",
+      "bytes": 141536,
+      "pages": 7,
+      "retrieved_at": "2026-12-13T18:52:58+08:00",
+      "used_by": [
+        "康龙化成_300759_基本面分析_20261213_185232.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260821-e4be77dd",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260821",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487380.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260821_2026H1_半年度报告_1225487380.pdf",
+      "sha256": "e4be77dd5f4d902fcf9193d3029d82b5a83fd9d66d05c09fd845b04852101d8f",
+      "bytes": 3147673,
+      "pages": 161,
+      "retrieved_at": "2026-12-13T18:52:58+08:00",
+      "used_by": [
+        "康龙化成_300759_基本面分析_20261213_185232.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261203-c2c419a6",
+      "title": "H股公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261203",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225706197.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261203_期间待核验_正式披露_1225706197.pdf",
+      "sha256": "c2c419a69e8b101b6b769d5829baef1c88664d092ed7ff0833264dc6e7c7b799",
+      "bytes": 143022,
+      "pages": 10,
+      "retrieved_at": "2026-12-13T18:52:58+08:00",
+      "used_by": [
+        "康龙化成_300759_基本面分析_20261213_185232.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251029-6ac0afc1",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-29/1224755805.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251029_2025_正式披露_1224755805.pdf",
+      "sha256": "6ac0afc13e2f26be4e51158d72638a3203f6a1280405913862f8adceaab8afef",
+      "bytes": 256971,
+      "pages": 14,
+      "retrieved_at": "2026-12-13T18:53:53+08:00",
+      "used_by": [
+        "康龙化成_300759_基本面分析_20261213_185232.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260331-c4950372",
+      "title": "2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260331",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225057837.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260331_2025A_年度报告_1225057837.pdf",
+      "sha256": "c49503724f3e359092f37ae0520a5f40d1c4b1da3e3e3bbb5b46cc73e51c00f0",
+      "bytes": 4060247,
+      "pages": 227,
+      "retrieved_at": "2026-12-13T18:53:53+08:00",
+      "used_by": [
+        "康龙化成_300759_基本面分析_20261213_185232.md"
       ],
       "status": "已归档"
     }
