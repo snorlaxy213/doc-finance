@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-07-21T19:49:56+08:00",
+  "updated_at": "2026-12-13T19:15:49+08:00",
   "sources": [
     {
       "source_id": "SRC-20240328-17ab35d5",
@@ -185,6 +185,186 @@
       "retrieved_at": "2026-07-21T19:49:56+08:00",
       "used_by": [
         "泰格医药_300347_基本面分析_20260721_193959.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261204-46d3ab51",
+      "title": "2026年第四次临时股东会决议的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261204",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225708705.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261204_2026_正式披露_1225708705.pdf",
+      "sha256": "46d3ab516c842583b48038abb7dc41a743c128a735913892975a92c67285a971",
+      "bytes": 131532,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T19:11:35+08:00",
+      "used_by": [
+        "泰格医药_300347_基本面分析_20261213_191525.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261202-c891ab44",
+      "title": "H股公告-证券变动月报表",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261202",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225702987.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261202_期间待核验_正式披露_1225702987.pdf",
+      "sha256": "c891ab447cf1aaa0e5a3dc6868166e1dd4dbdac423e64938a360016e166a200a",
+      "bytes": 134617,
+      "pages": 10,
+      "retrieved_at": "2026-12-13T19:11:35+08:00",
+      "used_by": [
+        "泰格医药_300347_基本面分析_20261213_191525.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261123-1a8b939b",
+      "title": "关于回购公司股份实施完成暨股份变动的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261123",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225683655.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261123_期间待核验_正式披露_1225683655.pdf",
+      "sha256": "1a8b939b62dd3023b6abdea1c23cafbca4a70dab182ad6d75a738fea5461ab83",
+      "bytes": 121006,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T19:11:36+08:00",
+      "used_by": [
+        "泰格医药_300347_基本面分析_20261213_191525.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261118-78b4f7cc",
+      "title": "杭州泰格医药科技股份有限公司关于参与子公司方达控股私有化及出售资产的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261118",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225676242.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261118_期间待核验_正式披露_1225676242.pdf",
+      "sha256": "78b4f7cc11b9e9c4833e414c3a73dd13d05cdebf6a4c5db5e1c61f66404c54b2",
+      "bytes": 126567,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T19:11:36+08:00",
+      "used_by": [
+        "泰格医药_300347_基本面分析_20261213_191525.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261110-868d38be",
+      "title": "关于参与子公司方达控股私有化及出售资产的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261110",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225664363.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261110_期间待核验_正式披露_1225664363.pdf",
+      "sha256": "868d38bed0665f7b51ef102384c6ec7aa3233c6f8a42ad22fea41b8585a4fa92",
+      "bytes": 742117,
+      "pages": 30,
+      "retrieved_at": "2026-12-13T19:11:36+08:00",
+      "used_by": [
+        "泰格医药_300347_基本面分析_20261213_191525.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-f984cf20",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640498.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026_正式披露_1225640498.pdf",
+      "sha256": "f984cf2019e89d84558a11493bcb83c65b82b2277305b78f6cdc4bd48d3b5700",
+      "bytes": 520839,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T19:11:36+08:00",
+      "used_by": [
+        "泰格医药_300347_基本面分析_20261213_191525.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261016-12b77f13",
+      "title": "关于公司实际控制人收到行政处罚决定书的公告（1）",
+      "document_type": "监管公告",
+      "period": "期间待核验",
+      "published_date": "20261016",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225609169.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261016_期间待核验_监管公告_1225609169.pdf",
+      "sha256": "12b77f13d984c769c317809e4ef3b95745e6c757e42c860d4e39ee98411c53fd",
+      "bytes": 120881,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T19:11:37+08:00",
+      "used_by": [
+        "泰格医药_300347_基本面分析_20261213_191525.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261010-d1632d04",
+      "title": "关于向2026年A股限制性股票激励计划激励对象授予限制性股票的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261010",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-10/1225599362.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261010_2026_正式披露_1225599362.pdf",
+      "sha256": "d1632d0421b4008e7e02630ee4745d5e04273144f93dfbc48712719e2cc70794",
+      "bytes": 207521,
+      "pages": 15,
+      "retrieved_at": "2026-12-13T19:11:37+08:00",
+      "used_by": [
+        "泰格医药_300347_基本面分析_20261213_191525.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260829-724636e5",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260829",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225525347.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260829_2026H1_半年度报告_1225525347.pdf",
+      "sha256": "724636e58aa4dab4139df7b8dd4790865f0e16b1b1947c27ec33e2d6820bd28f",
+      "bytes": 4483646,
+      "pages": 171,
+      "retrieved_at": "2026-12-13T19:11:38+08:00",
+      "used_by": [
+        "泰格医药_300347_基本面分析_20261213_191525.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251029-60ab3c20",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-29/1224749521.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251029_2025_正式披露_1224749521.pdf",
+      "sha256": "60ab3c20d7eb3904759c676090e917a54060d970ed4b6cc7e2002a38451dd213",
+      "bytes": 547500,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T19:12:28+08:00",
+      "used_by": [
+        "泰格医药_300347_基本面分析_20261213_191525.md"
       ],
       "status": "已归档"
     }
