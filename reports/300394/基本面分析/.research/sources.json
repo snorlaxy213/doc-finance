@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-26T11:56:40+08:00",
+  "updated_at": "2026-12-13T18:13:12+08:00",
   "sources": [
     {
       "source_id": "SRC-20260819-6f508be2",
@@ -132,6 +132,150 @@
       "used_by": [
         "天孚通信_300394_基本面分析_20260926.md",
         "天孚通信_300394_基本面分析_20260926_115634.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261203-1c11bcd8",
+      "title": "关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261203",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225706953.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261203_期间待核验_正式披露_1225706953.pdf",
+      "sha256": "1c11bcd8870c8bee244bf0df02171a18970414576865e9af13486f23f01bfd5e",
+      "bytes": 167962,
+      "pages": 10,
+      "retrieved_at": "2026-12-13T18:13:11+08:00",
+      "used_by": [
+        "天孚通信_300394_基本面分析_20261213_181224.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261201-ab26bfcc",
+      "title": "关于回购公司股份进展的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261201",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225700511.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261201_期间待核验_正式披露_1225700511.pdf",
+      "sha256": "ab26bfcc17027767271c2dc2a0110c097256a308ed53a362fc0f93ee66ada35b",
+      "bytes": 88566,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:13:11+08:00",
+      "used_by": [
+        "天孚通信_300394_基本面分析_20261213_181224.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261123-1a4f7cc4",
+      "title": "关于公司签订产业项目投资发展合作协议的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261123",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682889.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261123_期间待核验_正式披露_1225682889.pdf",
+      "sha256": "1a4f7cc4d37b21cf2e5abedea633391c78381d503d75b6bea4c010a17360faef",
+      "bytes": 105257,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:13:11+08:00",
+      "used_by": [
+        "天孚通信_300394_基本面分析_20261213_181224.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261118-5337ed44",
+      "title": "关于公司近期经营情况和回购公司股份进展的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261118",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225678291.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261118_期间待核验_正式披露_1225678291.pdf",
+      "sha256": "5337ed44d27b955418ef06121794fc0e50b81b5c30de5e70212b3547f509b53d",
+      "bytes": 121857,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:13:11+08:00",
+      "used_by": [
+        "天孚通信_300394_基本面分析_20261213_181224.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-2177f16e",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634414.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026_正式披露_1225634414.pdf",
+      "sha256": "2177f16eabe6026395de9fc77fff8126735130e4fdcca92b07f0ee7ebbffe7e5",
+      "bytes": 331004,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T18:13:11+08:00",
+      "used_by": [
+        "天孚通信_300394_基本面分析_20261213_181224.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-7b21402d",
+      "title": "关于泰国子公司签订《土地买卖协议》的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_期间待核验_正式披露_1225645208.pdf",
+      "sha256": "7b21402dbead529424a22bcb207a8de39c4b4092457eefd54b3e737fd47ff872",
+      "bytes": 185080,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:13:12+08:00",
+      "used_by": [
+        "天孚通信_300394_基本面分析_20261213_181224.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261008-583d7593",
+      "title": "关于向公司2026年限制性股票激励计划激励对象授予限制性股票的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261008",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-08/1225597867.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261008_2026_正式披露_1225597867.pdf",
+      "sha256": "583d75934c7bcedeab95c60aac31c8c6eee5ff85e5aa2441e426f73b0200c2ab",
+      "bytes": 218699,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T18:13:12+08:00",
+      "used_by": [
+        "天孚通信_300394_基本面分析_20261213_181224.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261023-1e26f4e7",
+      "title": "关于公司近期生产经营情况的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617692.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261023_期间待核验_正式披露_1225617692.pdf",
+      "sha256": "1e26f4e72e7a9f5f653f5a36335de83df68e18038c58a49fcff8100eeb135af6",
+      "bytes": 112082,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:13:12+08:00",
+      "used_by": [
+        "天孚通信_300394_基本面分析_20261213_181224.md"
       ],
       "status": "已归档"
     }
