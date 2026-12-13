@@ -50,13 +50,13 @@ body{
 .masthead .m-stats .ms-v span{font-size:13px;font-weight:500;color:var(--ink-soft);margin-left:2px;}
 .masthead .m-stats .ms-l{font-size:11.5px;color:var(--ink-soft);margin-top:5px;letter-spacing:.02em;}
 .verdict{
-  margin:16px 0 4px;border:1px solid var(--line);border-left:4px solid var(--brand);
-  background:#fbfcfe;border-radius:4px;padding:16px 20px;
+  margin:16px 0 4px;border:1px solid #d8e2ef;border-left:4px solid var(--brand);
+  background:linear-gradient(135deg,#f7faff 0%,#fff 68%);border-radius:4px;padding:16px 20px;
 }
 .verdict-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-bottom:14px;}
 .verdict-head h2{margin:0;font-size:14px;letter-spacing:.1em;color:var(--brand);font-weight:700;}
 .verdict-headline{
-  margin:-2px 0 14px;padding:10px 12px;border:1px solid #dfe7f1;border-radius:4px;
+  margin:-2px 0 0;padding:10px 12px;border:1px solid #dfe7f1;border-radius:4px;
   background:#fff;color:var(--ink);font-size:15px;font-weight:600;line-height:1.7;
 }
 .verdict-headline .label{display:block;margin-bottom:2px;color:var(--brand);font-size:11px;font-weight:700;letter-spacing:.1em;}
@@ -85,7 +85,7 @@ body{
 }
 .verdict .note{display:block;margin-top:14px;}
 .kpis{
-  display:grid;grid-template-columns:repeat(6,1fr);gap:1px;margin:16px 0 4px;
+  display:grid;grid-template-columns:repeat(6,1fr);gap:1px;margin:14px 0 0;
   background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden;
 }
 .kpi{background:#fff;padding:13px 15px;min-width:0;}
@@ -112,15 +112,6 @@ body{
 .forecast-value{font-size:20px;font-weight:700;color:var(--brand);line-height:1.3;margin-top:4px;font-variant-numeric:tabular-nums;}
 .forecast-change{font-size:11.5px;color:var(--ink-soft);margin-top:4px;}
 .forecast-note{margin:11px 0 0!important;font-size:11px!important;color:var(--ink-soft)!important;}
-.update-panel{
-  margin:16px 0 6px;padding:18px 20px;border:1px solid #ded7c9;border-left:4px solid var(--accent);
-  border-radius:4px;background:linear-gradient(135deg,#fffcf6 0%,#fff 72%);
-}
-.update-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px;}
-.update-head span{font-size:10.5px;font-weight:700;letter-spacing:.12em;color:var(--accent);}
-.update-head h2{font-size:18px;margin:0;color:var(--ink);}
-.update-body section{border:0;padding:0;}.update-body h3.sub{margin-top:8px;}
-.update-body .tbl-scroll{background:#fff;}
 .layout{
   display:grid;grid-template-columns:208px minmax(0,1fr);gap:36px;align-items:start;
   padding:14px 0 0;
@@ -198,7 +189,7 @@ footer{
 }
 footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3px;margin-bottom:8px;}
 @media (max-width:1100px){
-  .layout{grid-template-columns:1fr;gap:0;}
+  .layout{grid-template-columns:minmax(0,1fr);gap:0;}
   .sidebar{position:static;max-height:none;overflow:visible;padding:0;}
   .toc{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);
     border-bottom:1px solid var(--line);margin:0 -32px 16px;padding:10px 32px;}
@@ -211,6 +202,7 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
   .kpis{grid-template-columns:repeat(3,1fr);}
   .forecast-grid{grid-template-columns:1fr;}
   .page{padding:0 18px;}
+  .toc{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px;}
   .masthead .m-stats{gap:22px;}
 }
 @media (max-width:460px){.kpis{grid-template-columns:repeat(2,1fr);}}
@@ -229,12 +221,72 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
   tbody tr{break-inside:avoid;}
   .badge{border:1px solid #ccc;}
   .note-copy,.tbl-scroll,.kpis,.verdict,.forecast-panel{break-inside:avoid;}
-  .update-panel{break-inside:avoid;}
   footer{break-inside:avoid;}
   a{color:var(--ink);text-decoration:none;}
   .kpi{border:1px solid #ccc;}
 }
+
+/* New-report layout: compact decision card, source-backed SVG charts, and auditable detail tables. */
+
+
+.financial-visuals{margin:14px 0 0;padding:0;border:none;border-left:none;border-radius:0;background:none;}.visuals-head{display:none;}.chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}.chart-card{min-width:0;padding:13px 14px;border:1px solid #dfe7ef;border-radius:4px;background:#fff;}.chart-card h3{margin:0 0 8px;font-size:13px;color:var(--ink);}.chart-body{overflow-x:auto;}.chart-svg{display:block;width:100%;min-width:500px;height:auto;}.chart-svg .chart-axis{stroke:#aebdcd;stroke-width:1;}.chart-svg .chart-grid{stroke:#e4eaf1;stroke-width:1;}.chart-svg .chart-unit,.chart-svg .chart-legend,.chart-svg .chart-label,.chart-svg .chart-series-label{fill:#566579;font-size:12px;}.chart-svg .chart-value{fill:#1a2433;font-size:11px;font-weight:600;}.chart-svg .chart-track{fill:#edf2f7;}.chart-empty{min-height:130px;display:flex;align-items:center;justify-content:center;padding:18px;border:1px dashed #bdc9d6;border-radius:3px;background:#fbfcfe;color:var(--ink-soft);text-align:center;font-size:12px;}.chart-meta{margin:8px 0 0!important;color:var(--ink-soft);font-size:11px!important;line-height:1.65;}
+details.detail-table{margin:10px 0;border:1px solid var(--line);border-radius:4px;background:#fff;}details.detail-table>summary{cursor:pointer;padding:10px 12px;color:var(--brand);font-size:12.5px;font-weight:700;list-style:none;}details.detail-table>summary::-webkit-details-marker{display:none;}details.detail-table>summary::before{content:"+";display:inline-flex;width:18px;height:18px;margin-right:7px;align-items:center;justify-content:center;border-radius:50%;background:var(--brand-light);vertical-align:-3px;}details.detail-table[open]>summary::before{content:"−";}details.detail-table .tbl-scroll{margin:0;border:0;border-top:1px solid var(--line);border-radius:0;}
+.scope-ref{font-size:.68em;font-weight:700;line-height:1;vertical-align:super}.scope-ref a{color:var(--brand);text-decoration:none;word-break:normal}.scope-link{color:var(--brand);font-weight:700;text-decoration:none;word-break:normal}.scope-notes{margin-top:28px;border-top:2px solid var(--brand);background:#fbfcfe}.scope-notes>summary{cursor:pointer;padding:16px 4px;color:var(--ink);font-size:18px;font-weight:700;list-style:none}.scope-notes>summary::-webkit-details-marker{display:none}.scope-notes>summary::before{content:"+";display:inline-flex;width:22px;height:22px;margin-right:9px;align-items:center;justify-content:center;border-radius:50%;background:var(--brand-light);color:var(--brand);font-size:14px;vertical-align:1px}.scope-notes[open]>summary::before{content:"−"}.scope-notes-body{padding:0 4px 16px}.scope-note-list{margin:12px 0 0;padding:0;list-style:none;counter-reset:scope-note}.scope-note-list>li{position:relative;margin:0;padding:14px 14px 14px 48px;border-top:1px solid var(--line);counter-increment:scope-note;color:var(--ink-soft);font-size:13px;line-height:1.8}.scope-note-list>li:first-child{border-top:0}.scope-note-list>li::before{content:"[" counter(scope-note) "]";position:absolute;left:8px;top:14px;color:var(--brand);font-weight:700}.scope-note-list strong{color:var(--ink)}.scope-back{margin-left:5px;color:var(--brand);font-size:11px;text-decoration:none;word-break:normal}.scope-limit{margin:16px 8px 0;padding:14px 16px;border-left:3px solid #aebdcd;background:#f5f7fa}.scope-limit h3{margin:0 0 8px;font-size:13px}.scope-limit ul{margin:0;padding-left:18px}.scope-limit li{color:var(--ink-soft);font-size:12px;line-height:1.75}
+.risk-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 16px}.risk-card{padding:14px;border:1px solid var(--line);border-top:3px solid #4e8b6d;border-radius:4px;background:#fff}.risk-card.attention{border-top-color:#c18a2e;background:#fffaf0}.risk-card.alert{border-top-color:#b73333;background:#fff5f5}.risk-card.unverified{border-top-color:#aebdcd;background:#f7f8fa}.risk-card .risk-label{color:var(--ink-soft);font-size:11px}.risk-card .risk-value{margin-top:5px;color:var(--ink);font-size:18px;font-weight:700}.risk-card .risk-note{margin-top:4px;color:var(--ink-soft);font-size:11px;line-height:1.55}.risk-chip{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap}.risk-chip::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}.risk-chip.normal{background:#eaf5ef;color:#2f7654}.risk-chip.attention{background:#fff2d8;color:#94620c}.risk-chip.alert{background:#fdecec;color:#a22f2f}.risk-chip.unverified{background:#eef1f5;color:#687789}.risk-matrix thead th,.risk-matrix tbody td{text-align:left}.risk-matrix td:last-child{font-weight:600}.risk-conclusion{margin:16px 0 0;padding:17px 18px;border:1px solid #ead8b6;border-left:4px solid #c18a2e;border-radius:4px;background:#fffaf0}.risk-conclusion-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.risk-conclusion h3{margin:0;font-size:15px}.risk-conclusion .risk-grade{color:#94620c;font-size:20px;font-weight:800}.risk-counts{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.risk-counts span{padding:5px 9px;border:1px solid #ead8b6;border-radius:3px;background:#fff;font-size:11px}.risk-conclusion p{margin:8px 0 0!important;font-size:13px!important;line-height:1.8!important}@media(max-width:860px){.risk-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.risk-overview{grid-template-columns:1fr}}
+@media (max-width:920px){.decision-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.chart-grid{grid-template-columns:1fr;}}@media (max-width:560px){.decision-grid{grid-template-columns:1fr;}.financial-visuals{padding:15px 14px;}.chart-card{padding:11px;}}@media print{.financial-visuals,.decision-card,details.detail-table{break-inside:avoid;}details.detail-table>summary{display:none;}details.detail-table .tbl-scroll{display:block;}}
+/* detail-table 默认展开：隐藏折叠手柄，保留块级容器样式 */
+details.detail-table>summary{display:none;}
+details.detail-table{margin-top:0;}
+details.detail-table .tbl-scroll{border-top:0;}
+
+
+.summary-evidence-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 22px}.summary-evidence-card{min-width:0;padding:16px;border:1px solid var(--line);border-top:3px solid var(--brand);border-radius:4px;background:#f8fafc}.summary-evidence-card h4{margin:6px 0 10px;font-size:17px;color:var(--ink)}.summary-evidence{font-size:13px;line-height:1.7}.summary-evidence-card p{font-size:12px!important;line-height:1.7!important;color:var(--ink-soft);margin:8px 0 0!important}.summary-change-matrix th,.summary-change-matrix td{text-align:left!important}.investment-conclusion{margin:14px 0;padding:18px;border:1px solid var(--line);border-left:4px solid #aebdcd;border-radius:4px;background:#f7f8fa}.investment-conclusion.normal{border-left-color:#4e8b6d;background:#f4faf6}.investment-conclusion.attention{border-left-color:#c18a2e;background:#fffaf0}.investment-conclusion.alert{border-left-color:#b73333;background:#fff5f5}.investment-meta{margin-top:8px;font-size:11px;color:var(--ink-soft)}.investment-basis{font-size:13px!important;line-height:1.8!important;margin:12px 0!important}.investment-conditions{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid var(--line);padding-top:12px}.investment-conditions h4{font-size:13px;margin:0 0 8px;color:var(--brand)}.investment-conditions ul{padding-left:18px;margin:0}.investment-conditions li{font-size:13px;line-height:1.8;margin:0 0 7px}.investment-conditions p{font-size:13px!important;line-height:1.8!important;margin:0!important}.summary-evidence-card,.investment-conclusion{overflow-wrap:anywhere}@media(max-width:760px){.summary-evidence-grid,.investment-conditions{grid-template-columns:1fr}.investment-conditions{gap:16px}}@media print{.summary-evidence-card,.investment-conclusion{break-inside:avoid}}
+
+/* 头部速览面板：结论、关键指标与财务趋势合并为统一整体 */
+.overview-panel{
+  margin:16px 0 4px;border:1px solid #d8e2ef;border-left:4px solid var(--brand);
+  background:linear-gradient(135deg,#f7faff 0%,#fff 68%);border-radius:4px;padding:18px 20px;
+}
+.overview-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;}
+.overview-head h2{margin:0;font-size:14px;letter-spacing:.1em;color:var(--brand);font-weight:700;}
+.overview-head .badges{justify-content:flex-end;}
+.overview-headline{
+  margin:12px 0 0;padding:10px 12px;border:1px solid #dfe7f1;border-radius:4px;
+  background:#fff;color:var(--ink);font-size:15px;font-weight:600;line-height:1.7;
+}
+.overview-headline .label{display:block;margin-bottom:2px;color:var(--brand);font-size:11px;font-weight:700;letter-spacing:.1em;}
+.overview-divider{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line-soft);}
+.overview-label{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--brand);}
+.overview-hint{float:right;font-size:11px;font-weight:400;letter-spacing:0;color:var(--ink-soft);}
+@media (max-width:760px){.overview-hint{float:none;display:block;margin-top:2px;}}
+@media print{.overview-panel{break-inside:avoid;}}
+
+/* 第4节 公司与行业：业务布局速览卡片 */
+.biz-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 16px;}
+.biz-card{padding:14px;border:1px solid var(--line);border-top:3px solid var(--brand);border-radius:4px;background:#fff;}
+.biz-card.biz-warn{border-top-color:#c18a2e;background:#fffaf0;}
+.biz-card .biz-label{color:var(--ink-soft);font-size:11px;}
+.biz-card .biz-value{margin-top:5px;color:var(--ink);font-size:16px;font-weight:700;line-height:1.4;}
+.biz-card .biz-note{margin-top:4px;color:var(--ink-soft);font-size:11px;line-height:1.55;}
+@media(max-width:860px){.biz-overview{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:520px){.biz-overview{grid-template-columns:1fr;}}
+@media print{.biz-card{break-inside:avoid;}}
+
+/* 第6节 财务质量验证：指标速览卡片 */
+.fin-quality{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:14px 0 16px;}
+.fq-card{padding:14px;border:1px solid var(--line);border-top:3px solid #aebdcd;border-radius:4px;background:#fff;}
+.fq-card.fq-normal{border-top-color:#4e8b6d;background:#f4faf6;}
+.fq-card.fq-attention{border-top-color:#c18a2e;background:#fffaf0;}
+.fq-card.fq-alert{border-top-color:#b73333;background:#fff5f5;}
+.fq-card .fq-label{color:var(--ink-soft);font-size:11px;}
+.fq-card .fq-value{margin-top:5px;color:var(--ink);font-size:18px;font-weight:700;}
+.fq-card .fq-note{margin-top:4px;color:var(--ink-soft);font-size:11px;line-height:1.55;}
+@media(max-width:1100px){.fin-quality{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:860px){.fin-quality{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:520px){.fin-quality{grid-template-columns:1fr;}}
+@media print{.fq-card{break-inside:avoid;}}
 </style>
+<meta name="report-generated-at" content="2026-12-13T12:59:15+08:00">
 </head>
 <body>
 <div class="page">
@@ -243,108 +295,48 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
       <div class="kode">300037.SZ · 深圳证券交易所 · 基本面分析</div>
       <h1>新宙邦 · 基本面分析</h1>
       <div class="sub">基本面、财务质量、估值与风险初筛</div>
-      <div class="meta">数据口径 <b>财务数据截至 2026Q1，财务预报截至 2026H1，行情与估值截至 2026-07-27，行业价格与周评截至 2026-07-24 前后。</b> · 生成时间 <b>2026-07-27 23:56</b></div>
+      <div class="meta">报告日期 <b>2026-12-13</b> · 生成时间 <b>2026-12-13 12:59</b> · <a class="scope-link" href="#scope-notes">数据口径、来源与限制</a></div>
     </div>
     <div class="m-stats">
-      <div><div class="ms-v">62.42 元</div><div class="ms-l">收盘价 · 2026-07-27 收盘</div></div>
-<div><div class="ms-v">470.58 亿元</div><div class="ms-l">总市值 · 2026-07-27，按总股本计</div></div>
-<div><div class="ms-v">TTM 34.91x；动态 24.48x；静态 42.89x</div><div class="ms-l">PE · 2026-07-27 行情口径</div></div>
-<div><div class="ms-v">4.43x</div><div class="ms-l">PB · 2026-07-27 行情口径</div></div>
+      <div><div class="ms-v">46.40 元</div><div class="ms-l">收盘价 · 2026-12-11</div></div>
+<div><div class="ms-v">349.80 亿元</div><div class="ms-l">总市值 · 2026-12-11</div></div>
+<div><div class="ms-v">18.49倍</div><div class="ms-l">PE · 2026-12-11</div></div>
+<div><div class="ms-v">3.04倍</div><div class="ms-l">PB · 2026-12-11</div></div>
     </div>
   </header>
 
-  <section class="verdict" aria-label="结论速览">
-    <div class="verdict-head">
+  <section class="overview-panel" aria-label="结论速览">
+    <div class="overview-head">
       <h2>结论速览</h2>
       <div class="badges">
         <span class="badge fund"><span class="k">基本面</span> 强</span>
-<span class="badge qual"><span class="k">财务质量</span> 良好</span>
+<span class="badge qual"><span class="k">财务质量</span> 一般</span>
 <span class="badge valu"><span class="k">估值</span> 合理</span>
 <span class="badge fraud"><span class="k">造假风险初筛</span> 中</span>
       </div>
     </div>
-    <div class="verdict-headline"><span class="label">核心判断</span>2026H1 扣非利润接近翻倍确认主业进入强修复、股价回落使估值降至可接受区间，但应收与现金流仍待半年报验证，基本面上调为强、财务质量维持良好、造假风险初筛维持中。</div>
-    <div class="verdict-grid">
-      <div class="v-col v-up">
-        <div class="v-title">核心理由</div>
-        <ul>
-<li>H1 归母净利润预计 9.70–10.30 亿元、扣非 9.55–10.15 亿元，隐含 Q2 同比仍接近翻倍，盈利修复从单季扩展到半年。</li>
-<li>非经常性损益仅约 0.15 亿元，扣非增速高于归母，利润增长由核心经营主导。</li>
-<li>宁德时代 2026–2028 年电解液框架采购基准量合计 30 万吨，提高需求能见度；但实际价格和数量仍以具体订单为准。</li>
-<li>62.42 元对应 TTM PE 约 34.91x、动态 PE 约 24.48x，较上一版 77.43 元和约 43x TTM PE 明显回落，估值从偏高降至合理。</li>
-<li>财务质量尚未同步上调：2025 年应收增长快于收入，2026Q1 经营现金流/净利润仅 0.29x，H1 预告没有现金流和资产负债表信息。</li>
-</ul>
-      </div>
-      <div class="v-col v-risk">
-        <div class="v-title">主要风险 / 关注</div>
-        <ul>
-<li>2025 年应收账款增速显著快于收入，2026Q1 经营现金流/净利润仅 0.29x。</li>
-<li>电池化学品 2025 年毛利率仅 10.93%，原料涨价能否顺利传导仍不确定。</li>
-</ul>
+    <div class="overview-headline"><span class="label">一句话结论</span>电池材料放量带动利润翻倍，但应收和存货增长更快，现金改善仍需回款验证。</div>
+
+    <div class="overview-divider">
+      <p class="overview-label">关键指标 · 2026Q3</p>
+      <div class="kpis" aria-label="关键指标速览">
+        <div class="kpi"><div class="kl">2026Q3归母净利</div><div class="kv">15.42</div><div class="ks">归母净利润</div></div>
+<div class="kpi"><div class="kl">2026Q3扣非净利</div><div class="kv">15.42</div><div class="ks">扣非归母净利润</div></div>
+<div class="kpi"><div class="kl">2026Q3毛利率</div><div class="kv">23.53%</div><div class="ks">毛利率</div></div>
+<div class="kpi"><div class="kl">2026Q3经营现金流</div><div class="kv">20.59</div><div class="ks">经营现金流净额</div></div>
+<div class="kpi"><div class="kl">2026Q3应收/合同资产</div><div class="kv">60.73</div><div class="ks">应收账款/合同资产</div></div>
+<div class="kpi"><div class="kl">2026Q3存货</div><div class="kv">20.54</div><div class="ks">存货</div></div>
       </div>
     </div>
-    <p class="note">口径:市场估值为时点数据,财务指标需区分年度、半年度、季度和单季口径;所有结论以公司正式披露和已核验来源为准。</p>
+
+    <div class="overview-divider">
+      <p class="overview-label">财务趋势<span class="overview-hint">图表展示趋势；原始明细表格保留在对应章节，直接展开呈现。</span></p>
+<div class="chart-grid"><article class="chart-card"><h3>经营规模与利润趋势</h3><div class="chart-body"><svg class="chart-svg" viewBox="0 0 720 290" role="img" aria-label="经营规模与利润趋势柱状图"><line x1="44" x2="702" y1="242.0" y2="242.0" class="chart-axis"/><text x="44" y="22" class="chart-unit">单位：亿元</text><rect x="44" y="29" width="10" height="10" rx="2" fill="#1f5d8f"/><text x="59" y="38" class="chart-legend">营业收入</text><rect x="182" y="29" width="10" height="10" rx="2" fill="#b65c3b"/><text x="197" y="38" class="chart-legend">归母净利润</text><rect x="320" y="29" width="10" height="10" rx="2" fill="#427a62"/><text x="335" y="38" class="chart-legend">扣非净利润</text><text x="153.7" y="274" text-anchor="middle" class="chart-label">2023A</text><rect x="125.7" y="92.9" width="26.0" height="149.1" rx="2" fill="#1f5d8f"/><text x="138.7" y="87.9" text-anchor="middle" class="chart-value">74.84</text><rect x="153.7" y="221.9" width="26.0" height="20.1" rx="2" fill="#b65c3b"/><text x="166.7" y="216.9" text-anchor="middle" class="chart-value">10.11</text><rect x="181.7" y="223.0" width="26.0" height="19.0" rx="2" fill="#427a62"/><text x="194.7" y="218.0" text-anchor="middle" class="chart-value">9.56</text><text x="373.0" y="274" text-anchor="middle" class="chart-label">2024A</text><rect x="345.0" y="85.7" width="26.0" height="156.3" rx="2" fill="#1f5d8f"/><text x="358.0" y="80.7" text-anchor="middle" class="chart-value">78.47</text><rect x="373.0" y="223.2" width="26.0" height="18.8" rx="2" fill="#b65c3b"/><text x="386.0" y="218.2" text-anchor="middle" class="chart-value">9.42</text><rect x="401.0" y="223.1" width="26.0" height="18.9" rx="2" fill="#427a62"/><text x="414.0" y="218.1" text-anchor="middle" class="chart-value">9.5</text><text x="592.3" y="274" text-anchor="middle" class="chart-label">2025A</text><rect x="564.3" y="50.0" width="26.0" height="192.0" rx="2" fill="#1f5d8f"/><text x="577.3" y="45.0" text-anchor="middle" class="chart-value">96.39</text><rect x="592.3" y="220.1" width="26.0" height="21.9" rx="2" fill="#b65c3b"/><text x="605.3" y="215.1" text-anchor="middle" class="chart-value">10.97</text><rect x="620.3" y="220.3" width="26.0" height="21.7" rx="2" fill="#427a62"/><text x="633.3" y="215.3" text-anchor="middle" class="chart-value">10.9</text></svg></div><p class="chart-meta"><b>数据期间：</b>2023A / 2024A / 2025A <sup class="scope-ref" id="ref-financial-1"><a href="#scope-financial" aria-label="查看数据口径注释 3">[3]</a></sup></p></article><article class="chart-card"><h3>盈利与现金质量趋势</h3><div class="chart-body"><svg class="chart-svg quality-svg" viewBox="0 0 720 302" role="img" aria-label="盈利与现金质量趋势图"><text x="8" y="36.0" class="chart-series-label">毛利率</text><line x1="126" x2="702" y1="62.0" y2="62.0" class="chart-grid"/><polyline fill="none" stroke="#1f5d8f" stroke-width="3" points="126.0,25.0 414.0,44.5 702.0,62.0"/><circle cx="126.0" cy="25.0" r="4" fill="#1f5d8f"/><text x="126.0" y="17.0" text-anchor="middle" class="chart-value">28.94</text><circle cx="414.0" cy="44.5" r="4" fill="#1f5d8f"/><text x="414.0" y="36.5" text-anchor="middle" class="chart-value">26.49</text><circle cx="702.0" cy="62.0" r="4" fill="#1f5d8f"/><text x="702.0" y="54.0" text-anchor="middle" class="chart-value">24.28</text><text x="8" y="100.0" class="chart-series-label">扣非净利率</text><line x1="126" x2="702" y1="126.0" y2="126.0" class="chart-grid"/><polyline fill="none" stroke="#b65c3b" stroke-width="3" points="126.0,89.0 414.0,105.6 702.0,126.0"/><circle cx="126.0" cy="89.0" r="4" fill="#b65c3b"/><text x="126.0" y="81.0" text-anchor="middle" class="chart-value">12.77</text><circle cx="414.0" cy="105.6" r="4" fill="#b65c3b"/><text x="414.0" y="97.6" text-anchor="middle" class="chart-value">12.11</text><circle cx="702.0" cy="126.0" r="4" fill="#b65c3b"/><text x="702.0" y="118.0" text-anchor="middle" class="chart-value">11.3</text><text x="8" y="164.0" class="chart-series-label">ROE</text><line x1="126" x2="702" y1="190.0" y2="190.0" class="chart-grid"/><polyline fill="none" stroke="#427a62" stroke-width="3" points="126.0,153.0 414.0,190.0 702.0,172.2"/><circle cx="126.0" cy="153.0" r="4" fill="#427a62"/><text x="126.0" y="145.0" text-anchor="middle" class="chart-value">11.57</text><circle cx="414.0" cy="190.0" r="4" fill="#427a62"/><text x="414.0" y="182.0" text-anchor="middle" class="chart-value">9.97</text><circle cx="702.0" cy="172.2" r="4" fill="#427a62"/><text x="702.0" y="164.2" text-anchor="middle" class="chart-value">10.74</text><text x="8" y="228.0" class="chart-series-label">经营现金流/净利润</text><line x1="126" x2="702" y1="254.0" y2="254.0" class="chart-grid"/><polyline fill="none" stroke="#8060a8" stroke-width="3" points="126.0,217.0 414.0,254.0 702.0,251.1"/><circle cx="126.0" cy="217.0" r="4" fill="#8060a8"/><text x="126.0" y="209.0" text-anchor="middle" class="chart-value">3.41</text><text x="126.0" y="294" text-anchor="middle" class="chart-label">2023A</text><circle cx="414.0" cy="254.0" r="4" fill="#8060a8"/><text x="414.0" y="246.0" text-anchor="middle" class="chart-value">0.87</text><text x="414.0" y="294" text-anchor="middle" class="chart-label">2024A</text><circle cx="702.0" cy="251.1" r="4" fill="#8060a8"/><text x="702.0" y="243.1" text-anchor="middle" class="chart-value">1.07</text><text x="702.0" y="294" text-anchor="middle" class="chart-label">2025A</text></svg></div><p class="chart-meta"><b>数据期间：</b>2023A / 2024A / 2025A <sup class="scope-ref" id="ref-financial-2"><a href="#scope-financial" aria-label="查看数据口径注释 3">[3]</a></sup></p></article></div>
+    </div>
   </section>
 
-  <div class="kpis" aria-label="关键指标速览">
-    <div class="kpi"><div class="kl">2026Q1归母净利</div><div class="kv">4.80 亿元</div><div class="ks">归母净利润</div></div>
-<div class="kpi"><div class="kl">2026Q1扣非净利</div><div class="kv">4.70 亿元</div><div class="ks">扣非归母净利润</div></div>
-<div class="kpi"><div class="kl">2026Q1毛利率</div><div class="kv">24.28%</div><div class="ks">毛利率</div></div>
-<div class="kpi"><div class="kl">2026Q1经营现金流</div><div class="kv">1.38 亿元</div><div class="ks">经营现金流净额</div></div>
-<div class="kpi"><div class="kl">2026Q1应收/合同资产</div><div class="kv">应收账款 45.23 亿元</div><div class="ks">应收账款/合同资产</div></div>
-<div class="kpi"><div class="kl">2026Q1存货</div><div class="kv">15.44 亿元</div><div class="ks">存货</div></div>
-  </div>
+<section class="forecast-panel forecast-empty" aria-label="最新财务预报"><div class="forecast-head"><div><span class="forecast-kicker">最新财务预报</span><h2>近30日未披露新的正式财务预报</h2></div><span class="forecast-tag neutral">无新增预报</span></div></section>
 
-  <section class="forecast-panel" aria-label="最新财务预报"><div class="forecast-head"><div><span class="forecast-kicker">最新财务预报</span><h2>2026H1</h2></div><div class="forecast-tags"><span class="forecast-tag warn">未经审计</span><span class="forecast-tag">信息可信度 高</span><span class="forecast-tag">盈利质量 强</span></div></div><div class="forecast-grid"><div class="forecast-card"><div class="forecast-label">累计归母净利润</div><div class="forecast-value">9.70–10.30 亿元</div><div class="forecast-change">累计同比 +100.48%–+112.88%</div></div>
-<div class="forecast-card"><div class="forecast-label">累计扣非净利润</div><div class="forecast-value">9.55–10.15 亿元</div><div class="forecast-change">累计同比 +104.88%–+117.75%</div></div>
-<div class="forecast-card"><div class="forecast-label">隐含最新单季归母净利润</div><div class="forecast-value">4.90–5.50 亿元</div><div class="forecast-change">同比 +92.75%–+116.37% · 环比 +1.88%–+14.36%</div></div></div><p class="forecast-note">隐含单季数据根据累计预报和已披露财报推算，并非公司直接披露；正式结果以定期报告为准。</p></section>
-
-  <section class="update-panel" aria-label="本次更新"><div class="update-head"><span>RESEARCH CONTINUITY</span><h2>本次更新 · 与上次报告相比</h2></div><div class="update-body"><div class="tbl-scroll">
-<table>
-<thead><tr>
-<th scope="col">判断维度</th>
-<th scope="col">上次结论</th>
-<th scope="col">本次结论</th>
-<th scope="col">变化级别</th>
-<th scope="col">变化原因与证据</th>
-</tr></thead>
-<tbody>
-<tr>
-<th scope="row">基本面</th>
-<td class="up">中性偏强</td>
-<td class="up">强</td>
-<td>上调</td>
-<td>H1 归母和扣非利润预计同比约翻倍，隐含 Q2 盈利未失速</td>
-</tr>
-<tr>
-<th scope="row">财务质量</th>
-<td class="up">良好</td>
-<td class="up">良好</td>
-<td>不变</td>
-<td class="up">预告利润质量强，但现金流、应收、存货和毛利率尚未披露</td>
-</tr>
-<tr>
-<th scope="row">估值</th>
-<td class="down">偏高</td>
-<td>合理</td>
-<td>下调</td>
-<td>股价较上一版回落 19.38%，动态 PE 降至约 24.48x，盈利预期同步上修</td>
-</tr>
-<tr>
-<th scope="row">财务造假风险初筛</th>
-<td>中</td>
-<td>中</td>
-<td>不变</td>
-<td class="up">扣非利润增强但未解决应收扩张和现金转化偏弱的观察项</td>
-</tr>
-</tbody></table></div>
-<ul>
-<li>本次触发事件：公司于 2026-07-09 披露 2026 年半年度业绩预告；截至 2026-07-27，股价较上一版市场数据日明显回落。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026 年半年度业绩预告</a>、<a href="https://gu.qq.com/sz300037/gp" target="_blank" rel="noopener">腾讯行情</a></li>
-<li>新增确认事实：H1 归母净利润预计 9.70–10.30 亿元、扣非 9.55–10.15 亿元；Q2 隐含归母净利润约 4.90–5.50 亿元，盈利修复延续。</li>
-<li>被证伪或弱化的旧假设：“Q1 高增长可能主要是单季度低基数或短期量价脉冲”的担忧被弱化，但未被完全证伪，因为正式 H1 分部数据和现金流仍未披露。</li>
-<li>仍然有效的旧观点：电池化学品决定收入弹性，有机氟和电子信息化学品支撑利润质量；应收、经营现金流和电池化学品毛利率仍是核心验证点。</li>
-<li>仍待验证事项：H1 营收与毛利率、经营现金流/净利润、应收账款增速、宁德时代框架协议实际执行量与价格、电子信息化学品的收入和毛利率。</li>
-</ul></div></section>
 
   <div class="layout">
     <aside class="sidebar">
@@ -358,296 +350,198 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
 <a href="#s6"><span class="toc-num">06</span>财务质量验证</a>
 <a href="#s7"><span class="toc-num">07</span>股东与机构</a>
 <a href="#s8"><span class="toc-num">08</span>估值与同行对比</a>
-<a href="#s9"><span class="toc-num">09</span>负面信息与风险排查</a>
-<a href="#s10"><span class="toc-num">10</span>财务造假风险初筛</a>
-<a href="#s11"><span class="toc-num">11</span>后续跟踪清单</a>
-<a href="#s12"><span class="toc-num">12</span>信息边界</a>
+<a href="#s9"><span class="toc-num">09</span>风险、治理与会计质量</a>
+<a href="#s10"><span class="toc-num">10</span>后续跟踪清单</a>
         </div>
       </nav>
     </aside>
     <main class="main">
       <section id="s1">
 <h2 class="sec"><span class="num">01</span>核心财务指标</h2>
-<h3 class="sub">1.1 当前估值快照</h3>
-<div class="tbl-scroll">
+<h3 class="sub">1.1 当前估值快照<sup class="scope-ref" id="ref-market-1"><a href="#scope-market" aria-label="查看数据口径注释 1">[1]</a></sup></h3>
+<details class="detail-table" open><summary>查看原始财务明细</summary><div class="tbl-scroll">
 <table>
 <thead><tr>
 <th scope="col">项目</th>
 <th scope="col">最新数据</th>
-<th scope="col">数据日期/口径</th>
 <th scope="col">解读</th>
 </tr></thead>
 <tbody>
 <tr>
 <th scope="row">收盘价</th>
-<td>62.42 元</td>
-<td>2026-07-27 收盘</td>
-<td class="down">较上一版 77.43 元回落 19.38%，业绩预告后估值压力明显释放</td>
+<td>46.40 元</td>
+<td>2026-12-11，不复权</td>
 </tr>
 <tr>
 <th scope="row">总市值</th>
-<td>470.58 亿元</td>
-<td>2026-07-27，按总股本计</td>
-<td>仍是电解液材料头部公司的较高市值水平</td>
+<td>349.80 亿元</td>
+<td>约7.54亿股</td>
 </tr>
 <tr>
 <th scope="row">流通市值</th>
-<td>341.30 亿元</td>
-<td>2026-07-27，按流通股本计</td>
-<td class="up">流通盘较大，机构定价影响较强</td>
+<td>262.59 亿元</td>
+<td>流通A股</td>
 </tr>
 <tr>
 <th scope="row">PE</th>
-<td>TTM 34.91x；动态 24.48x；静态 42.89x</td>
-<td>2026-07-27 行情口径</td>
-<td>TTM 仍不低，但动态估值已开始消化 H1 盈利翻倍</td>
+<td>18.49倍</td>
+<td class="up">TTM，盈利已显著修复</td>
 </tr>
 <tr>
 <th scope="row">PB</th>
-<td>4.43x</td>
-<td>2026-07-27 行情口径</td>
-<td class="up">仍需 ROE 持续修复支撑</td>
+<td>3.04倍</td>
+<td>行情口径，按三季末归母权益直接计算为2.97倍</td>
 </tr>
 <tr>
 <th scope="row">PS</th>
-<td>TTM 约 4.28x</td>
-<td>总市值÷TTM 营收约 109.98 亿元</td>
-<td>对化工材料公司仍有溢价，反映电子化学品与氟化品的平台属性</td>
+<td>2.32倍</td>
+<td>TTM收入约150.88亿元</td>
 </tr>
 <tr>
 <th scope="row">股息率</th>
-<td>约 0.80%</td>
-<td>按 2025 年度拟每股派 0.50 元估算</td>
-<td>股息不是主要定价因素</td>
+<td>1.72%</td>
+<td>2025年度及2026中期合计税前0.80元，不外推</td>
 </tr>
-</tbody></table></div>
-<p>行情与股本数据来源：<a href="https://gu.qq.com/sz300037/gp" target="_blank" rel="noopener">腾讯行情</a>、<a href="https://quote.eastmoney.com/sz300037.html" target="_blank" rel="noopener">东方财富新宙邦行情</a>；TTM 营收按 2025A 加 2026Q1 减 2025Q1 计算，财务基数见<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a>和<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260428_2026Q1_%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225220140.pdf">2026 年第一季度报告</a>。</p>
-<h3 class="sub">1.2 最新财务预报与质量解读</h3>
-<h3 class="sub">1.2.1 累计业绩预报</h3>
-<div class="tbl-scroll">
+</tbody></table></div></details>
+<h3 class="sub">1.2 最新财务预报与质量解读<sup class="scope-ref" id="ref-forecast-1"><a href="#scope-forecast" aria-label="查看数据口径注释 2">[2]</a></sup></h3>
+<p>近30日未披露新的正式财务预报。12月激励草案的考核目标不属于业绩预告。</p>
+<p><strong>预报兑现检查</strong>　半年归母9.84亿元、扣非9.69亿元，均落在7月预告的9.70–10.30、9.55–10.15亿元内。前三季归母和扣非各约15.42亿元，也在10月未经审计的15.30–15.80、15.299–15.799亿元区间内。前三季非经常净贡献约1.1万元。正式报表可信度高，盈利质量中性，合营收益和供应商信用需单独分析。</p>
+<h3 class="sub">1.3 已披露当年期间财报<sup class="scope-ref" id="ref-financial-3"><a href="#scope-financial" aria-label="查看数据口径注释 3">[3]</a></sup></h3>
+<p>合并累计数，金额单位为亿元，EPS单位为元/股。</p>
+<details class="detail-table" open><summary>查看原始财务明细</summary><div class="tbl-scroll">
 <table>
 <thead><tr>
 <th scope="col">指标</th>
-<th scope="col">本期预报区间</th>
-<th scope="col">上年同期</th>
-<th scope="col">同比变化</th>
-<th scope="col">预报中枢</th>
-<th scope="col">质量解读</th>
-</tr></thead>
-<tbody>
-<tr>
-<th scope="row">预报期间</th>
-<td>2026H1</td>
-<td class="muted">不适用</td>
-<td class="muted">不适用</td>
-<td class="muted">不适用</td>
-<td>2026-07-09 公告，未经审计</td>
-</tr>
-<tr>
-<th scope="row">预报营业收入</th>
-<td class="muted">未披露</td>
-<td class="muted">未披露</td>
-<td class="muted">未披露</td>
-<td class="muted">未披露</td>
-<td>不以利润增速倒推收入</td>
-</tr>
-<tr>
-<th scope="row">预报归母净利润</th>
-<td>9.70–10.30 亿元</td>
-<td>4.84 亿元</td>
-<td class="up">+100.48%–+112.88%</td>
-<td>10.00 亿元</td>
-<td>区间宽度约为中枢的 6%，可见度较好</td>
-</tr>
-<tr>
-<th scope="row">预报扣非归母净利润</th>
-<td>9.55–10.15 亿元</td>
-<td>4.66 亿元</td>
-<td class="up">+104.88%–+117.75%</td>
-<td>9.85 亿元</td>
-<td>与归母利润同向且增幅略高，主业贡献占主导</td>
-</tr>
-<tr>
-<th scope="row">预报 EPS</th>
-<td class="muted">未披露</td>
-<td class="muted">未披露</td>
-<td class="muted">未披露</td>
-<td class="muted">未披露</td>
-<td>不在股本口径可能变化时自行推算</td>
-</tr>
-<tr>
-<th scope="row">预计非经常性损益</th>
-<td>约 0.15 亿元</td>
-<td>约 0.18 亿元</td>
-<td>约减少 0.03 亿元</td>
-<td>约 0.15 亿元</td>
-<td class="up">仅占归母净利中枢约 1.5%，不构成增长主因</td>
-</tr>
-</tbody></table></div>
-<p>公司将增长归因于三大板块协同和主要产品产销量快速提升：电池化学品受储能高景气、动力需求增长及关键原料协同保障推动；电子信息化学品受半导体、算力及数字基建需求与新品落地推动；有机氟化学品维持稳健贡献。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026 年半年度业绩预告，第 1–2 页</a></p>
-<h3 class="sub">1.2.2 隐含最新单季度同比与环比</h3>
-<div class="tbl-scroll">
-<table>
-<thead><tr>
-<th scope="col">指标</th>
-<th scope="col">隐含本季度区间</th>
-<th scope="col">去年同季度</th>
-<th scope="col">单季同比</th>
-<th scope="col">上一季度</th>
-<th scope="col">单季环比</th>
-<th scope="col">解读</th>
-</tr></thead>
-<tbody>
-<tr>
-<th scope="row">隐含单季营业收入</th>
-<td class="muted">未披露</td>
-<td class="muted">未披露</td>
-<td class="muted">未披露</td>
-<td>33.61 亿元</td>
-<td class="muted">未披露</td>
-<td>H1 预告未披露收入，不能计算</td>
-</tr>
-<tr>
-<th scope="row">隐含单季归母净利润</th>
-<td>4.90–5.50 亿元</td>
-<td>2.54 亿元</td>
-<td class="up">+92.75%–+116.37%</td>
-<td>4.80 亿元</td>
-<td class="up">+1.88%–+14.36%</td>
-<td>同比高增、环比仍增，Q1 后未明显失速</td>
-</tr>
-<tr>
-<th scope="row">隐含单季扣非归母净利润</th>
-<td>4.85–5.45 亿元</td>
-<td>2.44 亿元</td>
-<td class="up">+98.70%–+123.27%</td>
-<td>4.70 亿元</td>
-<td class="up">+3.31%–+16.09%</td>
-<td class="up">扣非增长略强于归母，主业动能延续</td>
-</tr>
-<tr>
-<th scope="row">隐含单季 EPS</th>
-<td class="muted">未披露</td>
-<td class="muted">未披露</td>
-<td class="muted">未披露</td>
-<td>0.64 元/股</td>
-<td class="muted">未披露</td>
-<td>股本口径未由预告确认</td>
-</tr>
-</tbody></table></div>
-<p>注：隐含 2026Q2 数据根据 H1 累计预告减去已披露 2026Q1 实际数推算；去年 Q2 根据 2025H1 预告对比基数减去 2025Q1 实际数推算，均非公司直接披露。计算基数见<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026 年半年度业绩预告</a>和<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260428_2026Q1_%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225220140.pdf">2026 年第一季度报告</a>。</p>
-<h3 class="sub">财务预报质量判断</h3>
-<ul>
-<li>归母与扣非净利润方向一致，扣非增幅略高，非经常性损益占比低，增长主要由核心经营贡献。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026 年半年度业绩预告，第 1–2 页</a></li>
-<li>隐含 Q2 归母净利润中枢约 5.20 亿元，同比约增长 104.6%、环比约增长 8.2%；扣非净利润中枢约 5.15 亿元，同比约增长 110.9%、环比约增长 9.6%，盈利动能大体稳定。</li>
-<li>预告区间宽度约 6%，且未发生修正，业绩可见度较好；但收入、毛利率、现金流、应收账款、存货和资本开支尚未披露，盈利质量仍需正式半年报闭环验证。</li>
-<li>信息可信度：高。依据是正式公告、区间较窄、扣非与归母走势一致；但相关数据未经审计。</li>
-<li>盈利质量判断：强。依据是扣非利润占比高、Q2 同比与环比均保持增长；该判断仅针对预告利润结构，不替代对现金流和资产负债表的验证。</li>
-</ul>
-<h3 class="sub">1.3 已披露当年期间财报</h3>
-<div class="tbl-scroll">
-<table>
-<thead><tr>
-<th scope="col">指标</th>
-<th scope="col">2025Q1</th>
+<th scope="col">2025Q3</th>
 <th scope="col">2026Q1</th>
+<th scope="col">2026H1</th>
+<th scope="col">2026Q3</th>
 <th scope="col">变化解读</th>
 </tr></thead>
 <tbody>
 <tr>
 <th scope="row">营业收入</th>
-<td>20.02 亿元</td>
-<td>33.61 亿元</td>
-<td>同比 +67.85%，销售规模显著扩大</td>
+<td>66.16</td>
+<td>33.61</td>
+<td>74.63</td>
+<td>120.65</td>
+<td class="up">同比增长82.35%</td>
 </tr>
 <tr>
 <th scope="row">归母净利润</th>
-<td>2.30 亿元</td>
-<td>4.80 亿元</td>
-<td class="up">同比 +109.02%，利润弹性明显强于收入</td>
+<td>7.48</td>
+<td>4.80</td>
+<td>9.84</td>
+<td>15.42</td>
+<td class="up">增长106.19%</td>
 </tr>
 <tr>
 <th scope="row">扣非归母净利润</th>
-<td>2.22 亿元</td>
-<td>4.70 亿元</td>
-<td>同比 +111.69%，不依赖一次性收益</td>
+<td>7.15</td>
+<td>4.70</td>
+<td>9.69</td>
+<td>15.42</td>
+<td class="up">增长115.62%</td>
 </tr>
 <tr>
 <th scope="row">经营现金流净额</th>
-<td class="down">-2.86 亿元</td>
-<td>1.38 亿元</td>
-<td class="up">由负转正，但现金流仍未充分覆盖利润</td>
+<td>9.22</td>
+<td>1.38</td>
+<td>11.27</td>
+<td>20.59</td>
+<td class="up">增长123.18%</td>
 </tr>
 <tr>
 <th scope="row">经营现金流/净利润</th>
-<td class="down">-1.25x</td>
+<td>1.23x</td>
 <td>0.29x</td>
-<td>单季利润现金含量偏低</td>
+<td>1.15x</td>
+<td>1.33x</td>
+<td>按归母口径</td>
 </tr>
 <tr>
 <th scope="row">自由现金流</th>
-<td class="muted">未披露</td>
-<td>约 -2.08 亿元</td>
-<td>按经营现金流减购建长期资产现金约 3.47 亿元估算</td>
+<td>1.87</td>
+<td class="down">-2.08</td>
+<td>4.55</td>
+<td>8.74</td>
+<td>扩产后仍有结余</td>
 </tr>
 <tr>
 <th scope="row">EPS</th>
-<td>0.31 元/股</td>
-<td>0.64 元/股</td>
-<td class="up">每股盈利同步改善</td>
+<td>1.00</td>
+<td>0.64</td>
+<td>1.31</td>
+<td>2.05</td>
+<td>稀释后1.97</td>
 </tr>
 <tr>
 <th scope="row">ROE</th>
-<td>2.32%</td>
+<td>7.41%</td>
 <td>4.37%</td>
-<td class="up">单季资本回报显著修复</td>
+<td>8.82%</td>
+<td>13.58%</td>
+<td>非年化</td>
 </tr>
 <tr>
 <th scope="row">毛利率</th>
-<td>24.55%</td>
+<td>24.51%</td>
 <td>24.28%</td>
-<td class="up">基本持平略降，利润增长更多来自规模与费用效率</td>
+<td>23.91%</td>
+<td>23.53%</td>
+<td>成本增速84.70%</td>
 </tr>
 <tr>
 <th scope="row">扣非净利率</th>
-<td>11.08%</td>
+<td>10.81%</td>
 <td>13.98%</td>
-<td class="up">核心净利率提升 2.90pct</td>
+<td>12.99%</td>
+<td>12.78%</td>
+<td>年内回落</td>
 </tr>
 <tr>
 <th scope="row">资本开支</th>
-<td class="muted">未披露</td>
-<td>约 3.47 亿元</td>
-<td>LiFSI、添加剂、半导体化学品等项目仍在投入</td>
+<td>7.35</td>
+<td>3.47</td>
+<td>6.72</td>
+<td>11.85</td>
+<td class="up">增长约61%</td>
 </tr>
 <tr>
 <th scope="row">存货</th>
-<td class="muted">未披露</td>
-<td>15.44 亿元</td>
-<td>较 2025 年末增加 27.1%，需要结合订单交付和跌价准备观察</td>
+<td>9.96</td>
+<td>15.44</td>
+<td>18.07</td>
+<td>20.54</td>
+<td class="up">同比增长106%</td>
 </tr>
 <tr>
 <th scope="row">应收账款/合同资产</th>
-<td class="muted">未披露</td>
-<td>应收账款 45.23 亿元</td>
-<td class="down">较 2025 年末增加 21.7%，回款仍是核心风险</td>
+<td>30.07</td>
+<td>45.23</td>
+<td>52.45</td>
+<td>60.73</td>
+<td>应收账款净额，合同资产未单列金额</td>
 </tr>
 <tr>
 <th scope="row">总资产</th>
-<td class="muted">未披露</td>
-<td>217.57 亿元</td>
-<td>扩产和营运资本推动资产继续扩张</td>
+<td>185.20</td>
+<td>217.57</td>
+<td>237.56</td>
+<td>259.69</td>
+<td>负债扩张较快</td>
 </tr>
 <tr>
 <th scope="row">归母净资产</th>
-<td class="muted">未披露</td>
-<td>112.19 亿元</td>
-<td class="up">盈利留存推动净资产增长</td>
+<td>102.97</td>
+<td>112.19</td>
+<td>114.52</td>
+<td>117.64</td>
+<td>同比增加约14%</td>
 </tr>
-</tbody></table></div>
-<p>数据来源：<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260428_2026Q1_%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225220140.pdf">2026 年第一季度报告，第 1–11 页</a>。</p>
-<h3 class="sub">1.4 最近三年年度财报</h3>
-<div class="tbl-scroll">
+</tbody></table></div></details>
+<h3 class="sub">1.4 最近三年年度财报<sup class="scope-ref" id="ref-financial-4"><a href="#scope-financial" aria-label="查看数据口径注释 3">[3]</a></sup></h3>
+<details class="detail-table" open><summary>查看原始财务明细</summary><div class="tbl-scroll">
 <table>
 <thead><tr>
 <th scope="col">指标</th>
@@ -762,14 +656,14 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
 <td>107.95 亿元</td>
 <td class="up">净资产稳步增长</td>
 </tr>
-</tbody></table></div>
+</tbody></table></div></details>
 <p>数据来源：<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2024/20240401_2023A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_20240401747398.pdf">2023 年年度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a>。</p>
-<p><strong>核心指标综合判断：</strong> 2025 年收入和利润恢复，2026Q1 及 H1 预告进一步确认盈利加速，且扣非利润同步，增长质量明显好于单纯依赖投资收益的修复。但历史年报显示整体毛利率连续下行，2025 年应收账款显著快于收入增长；2026Q1 应收继续增加、经营现金流/净利润仅 0.29x。因此，利润表证据已经足以支持基本面上调，现金流与资产负债表证据尚不足以把财务质量上调为“优秀”。</p>
+<p><strong>核心指标综合判断</strong>　2023至2025年毛利率持续下降，今年电池材料放量仍未扭转集团毛利率趋势。第三季度单季收入46.02亿元、归母5.59亿元、扣非5.73亿元，同比分别增长94.34%、111.41%、130.02%。按半年累计减一季度推算，二季度归母约5.04亿元，三季度环比再增约11%，但单季毛利率由二季度约23.6%降至22.9%。前三季管理与研发费用合计占收入约7.1%，上年同期约9.8%，规模效应和合营投资收益共同推动净利率上行。现金回升还要对照第6节的付款变化。</p>
 </section>
 <section id="s2">
 <h2 class="sec"><span class="num">02</span>近两年财报趋势与业务结构</h2>
 <h3 class="sub">2.1 近两年财报趋势</h3>
-<div class="tbl-scroll">
+<details class="detail-table" open><summary>查看原始财务明细</summary><div class="tbl-scroll">
 <table>
 <thead><tr>
 <th scope="col">项目</th>
@@ -798,7 +692,7 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
 <td>9.50 亿元</td>
 <td>10.90 亿元</td>
 <td class="up">+14.65%</td>
-<td class="up">核心经营增长真实</td>
+<td class="up">扣非同步增长</td>
 </tr>
 <tr>
 <th scope="row">毛利率</th>
@@ -842,10 +736,10 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
 <td class="up">+51.34%</td>
 <td class="down">明显快于收入，是最重要的财务质量指标</td>
 </tr>
-</tbody></table></div>
+</tbody></table></div></details>
 <p>数据来源：<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a>。</p>
 <h3 class="sub">2.2 分业务情况</h3>
-<div class="tbl-scroll">
+<details class="detail-table" open><summary>查看原始财务明细</summary><div class="tbl-scroll">
 <table>
 <thead><tr>
 <th scope="col">业务</th>
@@ -882,95 +776,54 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
 </tr>
 <tr>
 <th scope="row">其他</th>
-<td>约 0.68 亿元</td>
+<td>0.68亿元</td>
 <td class="muted">未披露</td>
-<td>约 0.69 亿元</td>
+<td>0.69亿元</td>
 <td class="muted">未披露</td>
-<td>占比较小</td>
+<td>规模小</td>
 </tr>
-</tbody></table></div>
-<p>注：2024A 分业务毛利率按 2025 年报披露的 2025A 毛利率及同比变动幅度反推，收入与 2025A 毛利率来自<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a>。</p>
-<p><strong>业务结构判断：</strong> 电池化学品约占 2025 年收入 69%，决定收入弹性，但 10.93% 的毛利率意味着它仍是典型的量价周期业务；有机氟和电子信息化学品收入占比较低，却拥有 48%–62% 的高毛利率，是公司区别于纯电解液企业的利润护城河。2026H1 预告显示三大板块均对增长作出贡献，其中电子信息化学品市占率提升和新品落地是最值得跟踪的结构升级信号，但正式半年报尚未披露各板块收入与毛利率，暂不能量化各板块对 H1 利润增量的贡献。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026 年半年度业绩预告，第 2 页</a></p>
+</tbody></table></div></details>
+<p><strong>业务结构判断</strong>　2026半年报显示，电池化学品收入57.51亿元，同比增长104.27%，毛利率15.32%，同比提高5.61个百分点。该板块新增收入约29.35亿元，占集团半年收入增量约91%。电子信息化学品收入9.56亿元，增长40.80%，毛利率51.68%，贡献约4.94亿元毛利，已超过有机氟的3.96亿元。有机氟收入7.08亿元，下降1.88%，毛利率降至55.87%。低毛利电池业务占比提升和有机氟承压抵消了部分分部改善。三季度分部利润率未核验。</p>
 </section>
 <section id="s3">
 <h2 class="sec"><span class="num">03</span>结论摘要</h2>
 <h3 class="sub">3.1 当前结论</h3>
-<ul>
-<li>基本面判断：强</li>
-<li>财务质量：良好</li>
-<li>估值状态：合理</li>
-<li>财务造假风险初筛：中</li>
-<li>核心理由：</li>
-<ol>
-<li>H1 归母净利润预计 9.70–10.30 亿元、扣非 9.55–10.15 亿元，隐含 Q2 同比仍接近翻倍，盈利修复从单季扩展到半年。</li>
-<li>非经常性损益仅约 0.15 亿元，扣非增速高于归母，利润增长由核心经营主导。</li>
-<li>宁德时代 2026–2028 年电解液框架采购基准量合计 30 万吨，提高需求能见度；但实际价格和数量仍以具体订单为准。</li>
-<li>62.42 元对应 TTM PE 约 34.91x、动态 PE 约 24.48x，较上一版 77.43 元和约 43x TTM PE 明显回落，估值从偏高降至合理。</li>
-<li>财务质量尚未同步上调：2025 年应收增长快于收入，2026Q1 经营现金流/净利润仅 0.29x，H1 预告没有现金流和资产负债表信息。</li>
-</ol>
-</ul>
+<div class="summary-evidence-grid"><article class="summary-evidence-card"><div class="risk-label">核心看点</div><h4>电池业务修复</h4><div class="summary-evidence">半年毛利率回到15.32%</div><p>第2节显示电子材料也已贡献可观毛利</p></article><article class="summary-evidence-card"><div class="risk-label">盈利兑现</div><h4>回款落后</h4><div class="summary-evidence">销售收现占收入约84%</div><p>第6节显示付款节奏放大了现金改善</p></article><article class="summary-evidence-card"><div class="risk-label">估值约束</div><h4>需要持续增长</h4><div class="summary-evidence">17倍估值需盈利20.58亿元</div><p>第8节基准情景仅略高于现价</p></article></div>
 <h3 class="sub">3.2 与上次报告相比</h3>
-<div class="tbl-scroll">
+<div class="summary-change-matrix"><div class="tbl-scroll">
 <table>
 <thead><tr>
-<th scope="col">判断维度</th>
-<th scope="col">上次结论</th>
-<th scope="col">本次结论</th>
-<th scope="col">变化级别</th>
-<th scope="col">变化原因与证据</th>
+<th scope="col">变化项</th>
+<th scope="col">上次 → 本次</th>
+<th scope="col">关键原因</th>
 </tr></thead>
 <tbody>
 <tr>
-<th scope="row">基本面</th>
-<td class="up">中性偏强</td>
-<td class="up">强</td>
-<td>上调</td>
-<td>H1 归母和扣非利润预计同比约翻倍，隐含 Q2 盈利未失速</td>
-</tr>
-<tr>
 <th scope="row">财务质量</th>
-<td class="up">良好</td>
-<td class="up">良好</td>
-<td>不变</td>
-<td class="up">预告利润质量强，但现金流、应收、存货和毛利率尚未披露</td>
+<td class="up">良好 → 一般</td>
+<td class="down">半年应收同比约86%，高于收入约10个百分点，至三季度差距扩大至约20个百分点，信用减值压力加重</td>
 </tr>
 <tr>
-<th scope="row">估值</th>
-<td class="down">偏高</td>
-<td>合理</td>
-<td>下调</td>
-<td>股价较上一版回落 19.38%，动态 PE 降至约 24.48x，盈利预期同步上修</td>
+<th scope="row">盈利依据</th>
+<td>半年预告 → 前三季兑现</td>
+<td>电池毛利率突破上次15%验证线，现金覆盖恢复，但扣非利润也包含合营投资收益</td>
 </tr>
 <tr>
-<th scope="row">财务造假风险初筛</th>
-<td>中</td>
-<td>中</td>
-<td>不变</td>
-<td class="up">扣非利润增强但未解决应收扩张和现金转化偏弱的观察项</td>
+<th scope="row">需求证据</th>
+<td>宁德时代框架 → 新增亿纬长协</td>
+<td>远期采购有意向条款，尚不能锁定盈利</td>
 </tr>
-</tbody></table></div>
-<ul>
-<li>本次触发事件：公司于 2026-07-09 披露 2026 年半年度业绩预告；截至 2026-07-27，股价较上一版市场数据日明显回落。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026 年半年度业绩预告</a>、<a href="https://gu.qq.com/sz300037/gp" target="_blank" rel="noopener">腾讯行情</a></li>
-<li>新增确认事实：H1 归母净利润预计 9.70–10.30 亿元、扣非 9.55–10.15 亿元；Q2 隐含归母净利润约 4.90–5.50 亿元，盈利修复延续。</li>
-<li>被证伪或弱化的旧假设：“Q1 高增长可能主要是单季度低基数或短期量价脉冲”的担忧被弱化，但未被完全证伪，因为正式 H1 分部数据和现金流仍未披露。</li>
-<li>仍然有效的旧观点：电池化学品决定收入弹性，有机氟和电子信息化学品支撑利润质量；应收、经营现金流和电池化学品毛利率仍是核心验证点。</li>
-<li>仍待验证事项：H1 营收与毛利率、经营现金流/净利润、应收账款增速、宁德时代框架协议实际执行量与价格、电子信息化学品的收入和毛利率。</li>
-</ul>
+</tbody></table></div></div>
+<h3 class="sub">3.3 当前投资价值与介入条件</h3>
+<div class="investment-conclusion attention"><div class="risk-conclusion-head"><strong>当前投资价值</strong><span class="risk-chip attention">合理但优势有限</span></div><div class="investment-meta">46.40元，2026-12-11 · 未来12—24个月</div><p class="investment-basis"><strong>核心依据：</strong>第8节基准情景约47.35元，现价已要求维持前三季度的盈利速度。</p><div class="investment-conditions"><div><h4>介入条件</h4><ul><li>年扣非达到约21亿元且应收增速收敛至收入增速附近，经营现金覆盖归母且不再依赖应付扩张。</li><li>若价格下降，需在上述经营前提仍成立时重算安全边际。</li></ul></div><div><h4>推翻条件</h4><ul><li>电池毛利率跌破10%或坏账增加令扣非率跌至10%以下。</li><li>若25亿元扣非兑现且回款同步改善，现有估值约束也应重估。</li></ul></div></div></div>
 </section>
 <section id="s4">
 <h2 class="sec"><span class="num">04</span>公司与行业</h2>
-<ul>
-<li>主营业务：新型电子化学品及功能材料研发、生产、销售与服务，形成电池化学品、有机氟化学品、电子信息化学品三大系列。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a></li>
-<li>主要产品：锂离子电池电解液、添加剂、新型锂盐和碳酸酯溶剂；含氟精细化学品与含氟聚合物；电容器化学品、半导体高纯化学品、蚀刻液、剥离液、PI 材料、清洗液与冷却液等。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a></li>
-<li>市场占有率：公司披露电子信息化学品核心产品市占率在 2026H1 稳步提升，但未在预告中给出具体比例；电解液全球市占率也未取得同期可比的公司最新定量披露。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026 年半年度业绩预告</a></li>
-<li>行业景气度：储能需求与动力电池稳步增长使电解液需求向好；SMM 在 7 月 23 日的周评称电解液价格暂稳，长江有色 7 月 24 日报价显示六氟磷酸锂均价升至约 10.2 万元/吨，行业处于需求修复与成本波动并存阶段。<a href="https://new-energy.smm.cn/list/14042/13569" target="_blank" rel="noopener">SMM 电解液周评列表</a>、<a href="https://pb.ccmn.cn/news/ZX003/202607/5b24df2806244a559096c7e262d9eca4.html" target="_blank" rel="noopener">长江有色六氟磷酸锂报价</a></li>
-<li>核心竞争力：客户与配方认证、一体化原料协同、全球化产能、氟化学技术积累，以及高毛利电子化学品平台。</li>
-<li>主要依赖：对新能源电池需求、电解液与锂盐价格、头部电池客户采购节奏有明显依赖；高毛利有机氟和电子信息化学品降低但未消除单一电解液周期风险。</li>
-</ul>
-<p><strong>宏观与产业视角：</strong> 新宙邦目前同时受益于两个方向：储能与动力电池扩张带来的“量”，以及半导体、算力和数字基建带来的高毛利“结构”。宏观利率并非公司短期利润的首要变量，产业库存、原料价格传导和下游资本开支更重要。六氟磷酸锂上涨既可能改善自供原料的利润，也可能在电解液价格传导滞后时挤压加工环节毛利，因此不能把原料涨价简单等同于公司利润率上升。</p>
+<p>公司为动力及储能电池供应电解液及配套材料，同时经营有机氟、半导体和电容器化学品。客户认证、配方积累和本地供应能力有助于留住订单。2025年前五客户占销售34.61%，最大客户13.84%，前五供应商占采购35.02%。风险集中在电池产业链价格和原料采购。半年电池化学品产能利用率87.90%，电子信息化学品仅55.69%，两者扩产回报不能等同。半年报提到马来西亚在建、波兰二期筹建，10月另拟出资1.2亿元持股60%建设15万吨高纯电子级溶剂项目。新增产能取决于认证和投产，最新市占率未核验。</p>
 </section>
 <section id="s5">
 <h2 class="sec"><span class="num">05</span>订单与需求验证</h2>
+<p>两份协议增强需求可见度，实际收入取决于书面订单和交付。<sup class="scope-ref" id="ref-orders-1"><a href="#scope-orders" aria-label="查看数据口径注释 4">[4]</a></sup></p>
 <div class="tbl-scroll">
 <table>
 <thead><tr>
@@ -989,177 +842,185 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
 <tbody>
 <tr>
 <th scope="row">2026-06-08</th>
-<td><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260608_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225356381.pdf">电解液合作协议</a></td>
-<td>宁德时代长期合作协议</td>
+<td><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260608_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225356381.pdf">关于签订长期合作协议的公告</a></td>
+<td>电解液合作</td>
 <td>宁德时代</td>
-<td>锂离子电池电解液</td>
+<td>电解液</td>
 <td class="muted">未披露</td>
-<td>已签框架协议</td>
-<td>2026-01-01 至 2028-12-31</td>
+<td>框架履行中</td>
+<td>2026–2028</td>
 <td>是</td>
-<td>基准采购量 2026/2027/2028 年分别为 5/10/15 万吨；实际数量与价格以订单为准</td>
-<td>高</td>
+<td>各年基准5、10、15万吨</td>
+<td>中</td>
 </tr>
 <tr>
-<th scope="row">2026-07-09</th>
-<td><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026H1 业绩预告</a></td>
-<td>半年经营验证</td>
+<th scope="row">2026-11-13</th>
+<td><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261113_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225670670.pdf">关于与亿纬锂能签订《长期供货协议》的公告</a></td>
+<td>长期供货</td>
+<td>亿纬锂能</td>
+<td>电解液</td>
 <td class="muted">未披露</td>
-<td>三大业务板块</td>
-<td class="muted">未披露</td>
-<td>已形成预告利润，不是订单</td>
-<td>2026H1</td>
+<td>已签长协</td>
+<td>2026–2030</td>
 <td>是</td>
-<td class="up">电池化学品销量、销售额和盈利大幅增长，电子信息化学品快速发展</td>
-<td>高</td>
-</tr>
-<tr>
-<th scope="row">2026-04-30</th>
-<td><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260430_2026Q1_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_H2_AN202604301821834033_1.pdf">投资者关系活动记录</a></td>
-<td>LiFSI、VC 产能与客户进展</td>
-<td>多家头部电池客户</td>
-<td>LiFSI、VC 等添加剂</td>
-<td class="muted">未披露</td>
-<td>经营交流信息，不是订单</td>
-<td class="muted">未披露</td>
-<td>是</td>
-<td>LiFSI 名义产能接近 5000 吨并规划 1 万吨改扩建；VC 产能约 1 万吨</td>
+<td>预计60万吨，允许上下浮动10%，末两年仅为意向</td>
 <td>中</td>
 </tr>
 </tbody></table></div>
-<ul>
-<li>已披露订单/合同：宁德时代协议披露了年度基准量与浮动安排，但未披露金额，且实际价格、数量由后续订单确定，不能按固定金额订单处理。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260608_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225356381.pdf">电解液合作协议</a></li>
-<li>招投标与客户侧线索：未发现足以确认新增收入的公开招投标或客户侧采购公告。</li>
-<li>订单状态区分：宁德时代协议是已签长期框架协议，确定性高于战略合作意向，低于固定价格、无条件采购合同。</li>
-<li>订单金额与最近年度营收比例：金额未披露，无法计算；30 万吨基准量约相当于公司 2025 年电池化学品销量 53.81 万吨的 55.75%，但分三年履约。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a></li>
-<li>履约周期与收入确认节奏：预计随 2026–2028 年实际订单交付分期确认，不应一次性计入收入。</li>
-<li>合同负债/存货/应收/现金流验证：2026Q1 合同负债约 0.52 亿元，不能视作强订单储备；存货和应收同步增加，需求改善已有迹象，但回款质量仍需 H1 正式财报确认。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260428_2026Q1_%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225220140.pdf">2026 年第一季度报告</a></li>
-<li>订单趋势判断：改善。</li>
-<li>信息可信度：高。协议与业绩预告均为正式公告，但具体订单金额、实际执行量与客户结构未披露。</li>
-</ul>
+<p>亿纬约定生效后30个工作日内预付部分款项用于锁定原料，到账未核验。不能把54万吨当作保底量。9月末合同负债0.43亿元，较年初下降33.5%，早于亿纬公告，不能验证该项预付。半年产量32.11万吨为全部电池化学品。结合应收和库存增长，需求趋势判断为改善，金额可信度有限。未核实独立客户侧招标、复购明细和年内累计合同金额，无法计算占上年收入比例。</p>
 </section>
 <section id="s6">
 <h2 class="sec"><span class="num">06</span>财务质量验证</h2>
-<ul>
-<li>利润与现金流匹配：2025 年经营现金流 11.69 亿元、经营现金流/净利润 1.07x；2026Q1 降至 0.29x。H1 利润预告未披露现金流，暂不能确认利润翻倍是否同步转化为现金。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260428_2026Q1_%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225220140.pdf">2026 年第一季度报告</a></li>
-<li>应收账款与营收匹配：2025 年应收账款增长 51.34%，快于收入增长 22.84%；2026Q1 应收账款进一步升至 45.23 亿元，是最重要的财务质量红旗。</li>
-<li>存货与营收匹配：2025 年存货增长 21.86%，大体匹配收入；2026Q1 升至 15.44 亿元，可能对应备货和原料波动，但若订单或价格不及预期会增加跌价风险。</li>
-<li>资本开支效率与自由现金流：2023–2025 年资本开支分别约 17.90、11.81、9.72 亿元，2025 年自由现金流转正；2026Q1 自由现金流约 -2.08 亿元，扩产仍消耗现金。</li>
-<li>预付款/其他应收款/在建工程/商誉异常：2026Q1 预付款较年初增加约 106.6%，公司解释为预付材料款；结合原料价格波动，需要关注预付款定价、交付和减值风险。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260428_2026Q1_%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225220140.pdf">2026 年第一季度报告</a></li>
-<li>资产负债率与有息负债：2026Q1 资产负债率约 46.73%，较 2025 年末 43.16% 上升；短期借款约 7.01 亿元，另有可转债负债，杠杆仍可控但营运资本占用上升。</li>
-<li>综合判断：财务质量维持“良好”，未上调至“优秀”。利润表质量强，但应收、预付款、单季现金转化和扩产现金消耗需要正式半年报验证。</li>
-</ul>
+<h3 class="sub">财务质量速览</h3>
+<div class="fin-quality" aria-label="财务质量速览"><div class="fq-card fq-attention"><div class="fq-label">现金转化</div><div class="fq-value">1.33倍</div><div class="fq-note">经营现金高于归母，供应商信用增加</div></div><div class="fq-card fq-attention"><div class="fq-label">销售收现</div><div class="fq-value">83.93%</div><div class="fq-note">上年同期98.36%，受票据和税额影响</div></div><div class="fq-card fq-attention"><div class="fq-label">存货</div><div class="fq-value">20.54亿元</div><div class="fq-note">同比约翻倍，前三季成本除以年初期末平均存货约5.64次</div></div><div class="fq-card fq-alert"><div class="fq-label">应收账款</div><div class="fq-value">60.73亿元</div><div class="fq-note">同比约102%，信用减值损失1.26亿元</div></div><div class="fq-card fq-normal"><div class="fq-label">资本开支</div><div class="fq-value">收入的9.82%</div><div class="fq-note">经营现金覆盖购建支出</div></div><div class="fq-card fq-attention"><div class="fq-label">资产负债率</div><div class="fq-value">53.14%</div><div class="fq-note">年初约43.16%，票据支付增多</div></div></div>
+<p>销售收现101.26亿元，同比增长约56%，慢于销售扩张。应收票据9.70亿元、应收款项融资21.04亿元，加上应收账款合计91.47亿元。同期应付票据和应付账款合计从年初47.03亿元升至92.64亿元，增加45.61亿元。采购扩大也会推高应付，不能将增量全额从现金流扣除。若供应商缩短账期而客户继续延付，8.74亿元自由现金流可能迅速收窄。</p>
+<p>货币资金19.96亿元，短借、长借与应付债券合计约27.28亿元，未含租赁与一年内到期项目。预付材料款等增至1.65亿元，其他应收0.74亿元，商誉4.17亿元持平。在建工程从9.90亿元升至15.11亿元，转固后的折旧需要新增毛利覆盖。12月宙邦电容拟申请最高7500万元项目贷款，未计作已提款。新增项目分项ROIC未核验。</p>
 </section>
 <section id="s7">
 <h2 class="sec"><span class="num">07</span>股东与机构</h2>
-<ul>
-<li>十大股东持股占比：2026Q1 前十大股东合计约 41.93%。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260428_2026Q1_%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225220140.pdf">2026 年第一季度报告</a></li>
-<li>实控人/大股东持股与质押：覃九三持股 13.67%，周达文 7.56%，钟美红 5.96%，郑仲天 5.60%，张桂文 3.11%，邓永红 1.44%；一致行动人合计约 37.34%。Q1 前十名股东表未显示质押或冻结，但这不等同于对全部股份状态的实时确认。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260428_2026Q1_%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225220140.pdf">2026 年第一季度报告</a></li>
-<li>大股东减持或增持：近 30 日未发现足以改变控制权或治理判断的正式集中减持公告。</li>
-<li>入驻机构家数：无法从 Q1 报告可靠统计全部机构家数；前十大股东中可见香港中央结算、ETF、公募与保险资管产品。</li>
-<li>机构类型：北向资金、ETF、公募基金与保险资管均有参与。</li>
-<li>治理风险判断：控制权稳定，但关联交易与对合营企业担保需要跟踪。公司为持股 42.8251% 的石磊氟材料按持股比例提供最高 2.14 亿元担保，并取得等额反担保；本次担保后累计对外担保约 7.64 亿元，占最近一期经审计净资产 7.08%，其中合并报表外担保约 2.14 亿元，占净资产 1.98%。金额可控，但石磊氟材料同时是关键原料协同方，需持续关注关联采购定价和信用风险。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260611_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225362898.pdf">关于为合营企业提供担保暨关联交易的公告</a></li>
-</ul>
+<p>三季末前十合计约41.33%，覃九三持13.63%，与邓永红、周达文、郑仲天、钟美红、张桂文合计37.23%，六人表内未见质押。12月回购公告称董事、高管、控股股东、实控人及一致行动人未来三个月、六个月暂无明确减持计划。</p>
+<h3 class="sub">7.1 机构持仓与最新披露变动<sup class="scope-ref" id="ref-shareholder-1"><a href="#scope-shareholder" aria-label="查看数据口径注释 5">[5]</a></sup></h3>
+<p>以2026年9月30日和6月30日前十大股东为准，分别于10月27日和8月21日披露。</p>
+<div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">机构名称</th>
+<th scope="col">类别</th>
+<th scope="col">资金属性</th>
+<th scope="col">最新期持股/占比</th>
+<th scope="col">上期持股/占比</th>
+<th scope="col">变动状态</th>
+<th scope="col">披露依据</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">香港中央结算有限公司</th>
+<td>名义持有人</td>
+<td>混合</td>
+<td>1297.41万股/1.72%</td>
+<td>988.30万股/1.31%</td>
+<td>增持</td>
+<td><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261027_2026Q3_%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225627130.pdf">2026年第三季度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260821_2026H1_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225487079.pdf">2026年半年度报告</a></td>
+</tr>
+<tr>
+<th scope="row">中国人寿传统005L－CT001沪</th>
+<td>险资</td>
+<td>策略未核验</td>
+<td>550.87万股/0.73%</td>
+<td>795.67万股/1.06%</td>
+<td>减持</td>
+<td><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261027_2026Q3_%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225627130.pdf">2026年第三季度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260821_2026H1_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225487079.pdf">2026年半年度报告</a></td>
+</tr>
+<tr>
+<th scope="row">易方达创业板ETF</th>
+<td>ETF</td>
+<td>被动或指数</td>
+<td>574.69万股/0.76%</td>
+<td>未见</td>
+<td>新进</td>
+<td><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261027_2026Q3_%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225627130.pdf">2026年第三季度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260821_2026H1_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225487079.pdf">2026年半年度报告</a></td>
+</tr>
+<tr>
+<th scope="row">鹏华中证细分化工产业主题ETF</th>
+<td>ETF</td>
+<td>被动或指数</td>
+<td>未见</td>
+<td>542.70万股/0.72%</td>
+<td>退出可见前十</td>
+<td><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261027_2026Q3_%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225627130.pdf">2026年第三季度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260821_2026H1_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225487079.pdf">2026年半年度报告</a></td>
+</tr>
+</tbody></table></div>
+<h3 class="sub">7.2 股东与治理判断</h3>
+<p>名义持股不能穿透识别主动资金，指数产品进出也受排名影响。两期未见明确社保或QFII席位，不能据此判断实时持仓。12月拟回购1亿至2亿元，另有1269.10万股激励草案，不能预先假定注销或抵消稀释。H股申请经聆讯审阅，10月信函不构成正式上市批准，未核实后续发行。关联采购与担保见第9节。</p>
 </section>
 <section id="s8">
 <h2 class="sec"><span class="num">08</span>估值与同行对比</h2>
-<ul>
-<li>当前估值：62.42 元、总市值约 470.58 亿元、TTM PE 34.91x、动态 PE 24.48x、PB 4.43x、TTM PS 约 4.28x。<a href="https://gu.qq.com/sz300037/gp" target="_blank" rel="noopener">腾讯行情</a></li>
-<li>同行业估值对比：</li>
-</ul>
+<p>滚动收入约96.39＋120.65－66.16＝150.88亿元，归母约10.97＋15.42－7.48＝18.91亿元。按12月11日市值计算约18.5倍滚动利润。同期天赐材料收23.92元，行情PE约10.07倍、PB约2.32倍。两家前三季对比如下。<sup class="scope-ref" id="ref-peer-1"><a href="#scope-peer" aria-label="查看数据口径注释 6">[6]</a></sup></p>
 <div class="tbl-scroll">
 <table>
 <thead><tr>
 <th scope="col">公司</th>
-<th scope="col">总市值</th>
-<th scope="col">PE（TTM）</th>
-<th scope="col">动态 PE</th>
-<th scope="col">PB</th>
-<th scope="col">2026Q1 营收</th>
-<th scope="col">2026Q1 归母净利</th>
-<th scope="col">2026Q1 毛利率</th>
-<th scope="col">解读</th>
+<th scope="col">收入同比</th>
+<th scope="col">毛利率</th>
+<th scope="col">扣非净利率</th>
+<th scope="col">ROE</th>
+<th scope="col">经营现金/归母</th>
 </tr></thead>
 <tbody>
 <tr>
 <th scope="row">新宙邦</th>
-<td>470.58 亿元</td>
-<td>34.91x</td>
-<td>24.48x</td>
-<td>4.43x</td>
-<td>33.61 亿元</td>
-<td>4.80 亿元</td>
-<td>24.28%</td>
-<td>业务多元、盈利稳定性较好，仍有平台溢价</td>
+<td>82.35%</td>
+<td>23.53%</td>
+<td>12.78%</td>
+<td>13.58%</td>
+<td>1.33倍</td>
 </tr>
 <tr>
 <th scope="row">天赐材料</th>
-<td>780.57 亿元</td>
-<td>27.23x</td>
-<td>11.80x</td>
-<td>4.23x</td>
-<td>66.73 亿元</td>
-<td>16.54 亿元</td>
-<td>38.65%</td>
-<td class="up">对六氟和电解液涨价弹性更强，动态估值显著更低</td>
-</tr>
-<tr>
-<th scope="row">瑞泰新材</th>
-<td>115.35 亿元</td>
-<td>35.78x</td>
-<td>22.83x</td>
-<td>1.59x</td>
-<td>6.77 亿元</td>
-<td>1.26 亿元</td>
-<td>9.15%</td>
-<td>杠杆低、PB 低，但规模和毛利率弱于新宙邦</td>
-</tr>
-<tr>
-<th scope="row">多氟多</th>
-<td>399.63 亿元</td>
-<td>76.33x</td>
-<td>26.60x</td>
-<td>4.68x</td>
-<td>32.16 亿元</td>
-<td>3.76 亿元</td>
-<td>27.61%</td>
-<td class="down">锂盐弹性强，周期性与杠杆风险更高</td>
+<td>117.12%</td>
+<td>29.43%</td>
+<td>16.31%</td>
+<td>20.08%</td>
+<td>0.59倍</td>
 </tr>
 </tbody></table></div>
-<p>估值数据截至 2026-07-27，来源：<a href="https://gu.qq.com/sz300037/gp" target="_blank" rel="noopener">新宙邦</a>、<a href="https://gu.qq.com/sz002709/gp" target="_blank" rel="noopener">天赐材料</a>、<a href="https://gu.qq.com/sz301238/gp" target="_blank" rel="noopener">瑞泰新材</a>、<a href="https://gu.qq.com/sz002407/gp" target="_blank" rel="noopener">多氟多</a>；2026Q1 财务数据来自各公司定期报告及公开 F10，跨公司毛利率口径存在产品结构差异。</p>
-<ul>
-<li>同行业收入增速/毛利率/扣非净利率/ROE/现金流质量对比：天赐材料在本轮电解液和六氟价格修复中的利润弹性更强；新宙邦的优势是有机氟和电子信息化学品降低纯电解液周期波动；瑞泰新材资产负债率较低但规模与毛利率弱；多氟多周期弹性高但 TTM 盈利基数和杠杆风险更大。</li>
-<li>估值是否匹配成长与财务质量：新宙邦 TTM PE 仍高于天赐材料，但动态 PE 已降至约 24.5x，且 H1 扣非利润预计翻倍。考虑到高毛利业务和利润稳定性溢价，当前估值更接近“合理而非便宜”；若 H1 现金流、应收和分部毛利率不支持利润增长，估值应重新评估。</li>
-</ul>
+<p>同行利润弹性更大，新宙邦的估值溢价需要电子材料利润和现金转化持续支持。前三季投资收益2.69亿元，同比多2.24亿元，主要来自合营公司。同期财务费用因汇兑等增至1.11亿元。即使非经常损益接近零，扣非也会随上游周期波动。</p>
+<p>以观察期内可持续的一年扣非利润乘情景PE，按约7.539亿股计算，股数固定，不含分红、融资和新增稀释。下列数值用于敏感性分析。</p>
+<div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">情景</th>
+<th scope="col">收入</th>
+<th scope="col">扣非率</th>
+<th scope="col">扣非利润</th>
+<th scope="col">PE</th>
+<th scope="col">权益价值</th>
+<th scope="col">每股折算</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">保守</th>
+<td>150亿元</td>
+<td>10%</td>
+<td>15亿元</td>
+<td>14倍</td>
+<td>210亿元</td>
+<td>27.86元</td>
+</tr>
+<tr>
+<th scope="row">基准</th>
+<td>175亿元</td>
+<td>12%</td>
+<td>21亿元</td>
+<td>17倍</td>
+<td>357亿元</td>
+<td>47.35元</td>
+</tr>
+<tr>
+<th scope="row">乐观</th>
+<td>195亿元</td>
+<td>13%</td>
+<td>25.35亿元</td>
+<td>19倍</td>
+<td>481.65亿元</td>
+<td>63.89元</td>
+</tr>
+</tbody></table></div>
+<p>保守情景维持滚动收入，价差压缩和坏账使利润率低于2025年，倍数取同行与自身之间，仍保留电子材料溢价。基准收入介于前三季年化161亿元与第三季年化184亿元之间，假设高利用率延续，利润率取2025年与今年前三季之间。17倍较现有倍数略低，以反映回款压力。乐观情景需要新增产能消化、毛利改善和估值维持在目前附近。倍数为研究假设，未验证历史分位。</p>
+<p>按17倍反推，现价需要年扣非20.58亿元，接近前三季简单年化20.56亿元。若仅给14倍则需要24.99亿元，接近激励草案2027年全额公司层面考核目标25亿元，较2025年扣非增长约129%。2028和2029年目标为31亿、40亿元，均不能当作盈利承诺。基准下每下降1个百分点扣非率，每股估值减少约3.95元，显著超过基准与现价之差。</p>
 </section>
 <section id="s9">
-<h2 class="sec"><span class="num">09</span>负面信息与风险排查</h2>
-<ul>
-<li>是否亏损：2023–2025 年及 2026Q1 均盈利，2026H1 预告继续盈利且大幅增长。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026 年半年度业绩预告</a></li>
-<li>是否 ST 或退市风险：截至报告执行日未发现 ST、退市风险警示或触发持续经营重大不确定性的正式公告。</li>
-<li>审计意见：2025 年年报为标准无保留意见，审计机构为安永华明会计师事务所。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a></li>
-<li>监管问询/处罚：近 30 日未发现针对公司财务真实性、信息披露或 2025 年报的新增重大监管处罚；该结论基于公开披露检索，不代表对所有子公司行政处罚数据库的穷尽核验。</li>
-<li>诉讼仲裁：未发现足以改变当前基本面判断的新增重大诉讼仲裁公告。</li>
-<li>负面新闻：主要风险来自化工安全环保、PFAS 等含氟材料监管、海外贸易摩擦、电解液与锂盐价格波动，以及扩产项目回报不及预期。</li>
-<li>关联交易/客户供应商真实性争议：2025 年前五大客户占销售额 34.61%，第一大客户占 13.84%；前五大供应商占采购额 35.02%，其中关联方采购占年度采购总额 16.08%。未发现监管、审计或司法确认的客户供应商真实性问题，但关联采购占比较高，需要持续关注定价公允性。<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a></li>
-</ul>
+<h2 class="sec"><span class="num">09</span>风险、治理与会计质量</h2>
+<h3 class="sub">9.1 风险结论速览</h3>
+<div class="risk-overview" aria-label="风险结论速览"><div class="risk-card attention"><div class="risk-label">综合风险</div><div class="risk-value">中</div><div class="risk-note">上游合营收益、采购和担保相互关联</div></div><div class="risk-card attention"><div class="risk-label">会计质量风险</div><div class="risk-value">中</div><div class="risk-note">一项主要回款红旗，尚无造假定性</div></div><div class="risk-card normal"><div class="risk-label">新增重大事件</div><div class="risk-value">有</div><div class="risk-note">商业秘密案件一审、担保落地及关联额度调整</div></div><div class="risk-card attention"><div class="risk-label">对基本面结论的影响</div><div class="risk-value">限制评级</div><div class="risk-note">维持经营判断，下调财务质量</div></div></div>
+<h3 class="sub">9.2 风险核验矩阵</h3>
+<div class="tbl-scroll risk-matrix"><table><thead><tr><th scope="col">风险维度</th><th scope="col">状态</th><th scope="col">核验结果</th><th scope="col">核心证据</th><th scope="col">结论影响</th></tr></thead><tbody><tr><th scope="row">盈利与持续经营</th><td><span class="risk-chip normal">正常</span></td><td>低风险</td><td>扣非翻倍，自由现金为正，但单季毛利率回落</td><td>盈利有周期性</td></tr><tr><th scope="row">审计与内控</th><td><span class="risk-chip attention">关注</span></td><td>中风险</td><td>2025年安永华明标准无保留意见，三季报未经审计，前员工泄密暴露技术资料管理风险</td><td>跟踪权限整改</td></tr><tr><th scope="row">现金流质量</th><td><span class="risk-chip attention">关注</span></td><td>中风险</td><td>经营现金充足，但付款负债增幅较大</td><td>不外推现金增速</td></tr><tr><th scope="row">应收、合同资产与存货</th><td><span class="risk-chip alert">警戒</span></td><td>高风险</td><td>信用减值损失由0.27亿升至1.26亿，资产减值损失由0.32亿降至0.25亿，库存翻倍</td><td>查账龄和跌价准备</td></tr><tr><th scope="row">监管与上市状态</th><td><span class="risk-chip normal">正常</span></td><td>低风险</td><td>截止日检索未见新增重大证券处罚、ST或退市提示，问询覆盖不保证完整</td><td>不作无风险推断</td></tr><tr><th scope="row">诉讼与合规</th><td><span class="risk-chip attention">关注</span></td><td>中风险</td><td>11月6日公告中公司是被害单位，前员工一审获刑，已支付2000万元赔偿，终审状态未核验</td><td>赔偿不作持续收益</td></tr><tr><th scope="row">股东、关联方与资金占用</th><td><span class="risk-chip attention">关注</span></td><td>中风险</td><td>1至11月关联交易28.26亿元未经审计，其中石磊采购24.68亿元，未见已确认违规占用</td><td>核验公允价格</td></tr><tr><th scope="row">负面信息与外部风险</th><td><span class="risk-chip attention">关注</span></td><td>中风险</td><td>海外项目面临汇兑、环保及认证风险，财务费用已受汇兑影响</td><td>限制扩产估值</td></tr></tbody></table></div>
+<p>11月25日披露石磊担保本金上限额度约2.14亿元，其中已签4282.51万元并取得全额反担保。公司实际担保总余额约1.50亿元。12月拟将全年关联交易预计额度增加400万元至51.7404亿元，2027年预计46.2404亿元，其中石磊采购上限40亿元。额度与实际采购须分开。若原料跌价，合营企业收益与反担保能力可能同时走弱。<sup class="scope-ref" id="ref-events-1"><a href="#scope-events" aria-label="查看数据口径注释 7">[7]</a></sup></p>
+<h3 class="sub">9.3 会计质量与财务造假风险初筛</h3>
+<div class="risk-conclusion"><div class="risk-conclusion-head"><h3>会计质量与财务造假风险初筛</h3><div class="risk-grade">中</div></div><div class="risk-counts"><span>重大红旗：1项，应收快于收入且信用损失上升</span><span>一般关注：3项，备货增长、应付扩张和关联采购集中</span><span>监管 / 审计 / 司法定性：未发现针对公司财务造假的确认</span></div><p><strong>主要依据：</strong>销售收现比例下降，但经营现金超过利润，年度审计意见正常</p><p><strong>判断边界：</strong>仅为风险初筛，事实定性须有监管、审计、司法或公司公告依据</p></div>
 </section>
 <section id="s10">
-<h2 class="sec"><span class="num">10</span>财务造假风险初筛</h2>
-<ul>
-<li>红旗数量：2 个主要红旗、1 个次要观察项。</li>
-<li>主要红旗：</li>
-<ol>
-<li>2025 年应收账款增长 51.34%，显著快于营业收入增长 22.84%；2026Q1 应收继续上升。</li>
-<li>2026Q1 经营现金流/净利润仅 0.29x，单季现金转化偏弱。</li>
-<li>次要观察项：2026Q1 预付款较年初增长约 106.6%，需结合原料采购、关联交易和后续交付验证。</li>
-</ol>
-<li>风险等级：中。</li>
-<li>解释：这是风险初筛，不是财务造假事实定性。支持风险不进一步上调的证据包括：2025 年审计意见为标准无保留意见、年度经营现金流覆盖净利润、扣非与归母利润高度一致、H1 预告非经常性损益占比低；支持继续维持中风险的证据是应收扩张和单季现金转化尚未得到 H1 正式现金流量表验证。只有监管、审计、司法或公司公告确认后，才能对财务造假作事实定性。</li>
-</ul>
-</section>
-<section id="s11">
-<h2 class="sec"><span class="num">11</span>后续跟踪清单</h2>
+<h2 class="sec"><span class="num">10</span>后续跟踪清单</h2>
 <div class="tbl-scroll">
 <table>
 <thead><tr>
@@ -1174,118 +1035,96 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
 <tr>
 <th scope="row">宁德时代协议实际执行量、价格与年度订单</th>
 <td>2026-07-09</td>
-<td>待验证</td>
-<td>H1 预告确认电池化学品销量和盈利大增，但未披露客户与订单金额</td>
 <td>部分验证</td>
-<td>2026H1 正式报告、客户订单公告或年度执行披露</td>
+<td>11月披露仍在履行，量价未核实</td>
+<td>部分验证</td>
+<td>年报核对复购和价格</td>
 </tr>
 <tr>
 <th scope="row">H1 应收账款是否继续快于收入</th>
 <td>2026-07-09</td>
 <td>待验证</td>
-<td>业绩预告未披露资产负债表</td>
-<td>待验证</td>
-<td>2026H1 正式报告；若应收增速继续高于收入 20pct 以上则下调财务质量</td>
+<td class="up">半年应收增长85.5%，前三季约102%</td>
+<td>已验证</td>
+<td>年报检查账龄与期后回款</td>
 </tr>
 <tr>
 <th scope="row">经营现金流/净利润能否回到 1 附近</th>
 <td>2026-07-09</td>
 <td>待验证</td>
-<td>H1 预告未披露现金流</td>
-<td>待验证</td>
-<td class="down">2026H1 正式报告；若低于 0.6x 则提高风险权重</td>
+<td>半年1.15倍，前三季1.33倍</td>
+<td>已验证</td>
+<td>年报剔除付款节奏影响再评估</td>
 </tr>
 <tr>
 <th scope="row">电池化学品毛利率能否回升</th>
 <td>2026-07-09</td>
-<td>待验证</td>
-<td class="up">H1 预告仅称销售额与盈利大幅增长，未披露毛利率</td>
 <td>部分验证</td>
-<td class="down">2026H1 分部数据；高于 15% 为明显改善，低于 10% 为恶化</td>
+<td>半年15.32%，超过15%</td>
+<td>已验证</td>
+<td>年报跌破10%重估</td>
 </tr>
 <tr>
 <th scope="row">电子信息化学品收入与毛利率是否继续提升</th>
 <td>2026-07-09</td>
-<td>待验证</td>
-<td class="up">公司称核心产品市占率提升、业务快速发展</td>
 <td>部分验证</td>
-<td>2026H1/2026A 分部收入与毛利率</td>
+<td>半年收入增40.8%，毛利率增3.86个百分点</td>
+<td>已验证</td>
+<td>年报核对新增毛利</td>
 </tr>
 <tr>
 <th scope="row">六氟、LiFSI、VC 与电解液价格趋势</th>
 <td>2026-07-09</td>
-<td>待验证</td>
-<td>7 月下旬电解液价格暂稳、六氟报价上行</td>
 <td>部分验证</td>
-<td>连续 4 周涨跌超过 10%，或公司披露价格传导变化</td>
+<td class="up">半年分部改善，四周连续报价未核验</td>
+<td>部分验证</td>
+<td>连续四周价格变动超10%</td>
 </tr>
 <tr>
 <th scope="row">LiFSI、VC、半导体化学品与海外产能进度</th>
 <td>2026-07-09</td>
 <td>待验证</td>
-<td>未出现改变结论的新投产公告</td>
-<td>待验证</td>
-<td>项目投产、产能利用率或客户认证公告</td>
+<td>波兰二期筹建，LiFSI及VC单项利用率未核实</td>
+<td>部分验证</td>
+<td>投产及客户认证公告</td>
 </tr>
 <tr>
 <th scope="row">关联采购与石磊氟材料担保风险</th>
 <td>2026-07-27</td>
-<td class="muted">不适用</td>
-<td>新增最高 2.14 亿元按比例担保并取得等额反担保</td>
 <td>待验证</td>
-<td>石磊氟材料偿债、关联采购占比和定价变化</td>
+<td>石磊采购24.68亿元，已签担保4282.51万元</td>
+<td>部分验证</td>
+<td>年报核定关联价格及担保余额</td>
+</tr>
+<tr>
+<th scope="row">亿纬预付与交付</th>
+<td>2026-12-13</td>
+<td>新增</td>
+<td>已签约，到账未核验</td>
+<td>待验证</td>
+<td>后续公告及年报核对订单、预付、合同负债</td>
+</tr>
+<tr>
+<th scope="row">营运资金与减值</th>
+<td>2026-12-13</td>
+<td>新增</td>
+<td>库存和应收同比翻倍</td>
+<td>待验证</td>
+<td class="down">年报若收现继续下降或经营现金低于归母的0.6倍，启动深度复盘</td>
+</tr>
+<tr>
+<th scope="row">资本与激励</th>
+<td>2026-12-13</td>
+<td>新增</td>
+<td>回购方案、激励草案及H股聆讯</td>
+<td>待验证</td>
+<td>股东会、发行结果和股份支付费用披露</td>
 </tr>
 </tbody></table></div>
-<ul>
-<li>新增订单金额与年初至今累计订单金额：公司未披露，不能自行估算。</li>
-<li>订单金额/上年营收：宁德时代协议未披露金额，无法计算。</li>
-<li>重点客户复购与新增客户：重点跟踪宁德时代、其他全球头部动力/储能电池客户，以及半导体和数据中心液冷客户。</li>
-<li>中标候选人转正式中标/签约情况：未发现明确的公开招投标链条。</li>
-<li>合同负债、存货、应收账款和经营现金流变化：正式 H1 报告是下一关键验证点。</li>
-<li>触发深度复盘条件：H1 正式报告发布；宁德时代协议执行发生重大变化；应收继续显著快于收入且经营现金流弱；电池化学品毛利率突破 15% 或跌破 10%；电子信息化学品收入/毛利率明显变化；发生重大安全环保、监管或关联交易事件。</li>
-</ul>
-</section>
-<section id="s12">
-<h2 class="sec"><span class="num">12</span>信息边界</h2>
-<ul>
-<li>分析范围：报告执行日为 2026-07-27；行情数据截至 2026-07-27 收盘；已报告财务数据覆盖 2023A–2025A 与 2026Q1；最新预报为 2026H1，公告日 2026-07-09、未经审计；上次报告版本为 2026-07-09。2024 年分业务毛利率包含按 2025 年报同比变动幅度反推的估算，可能削弱精确可比性。</li>
-<li>数据日期：财务数据截至 2026Q1，财务预报截至 2026H1，行情与估值截至 2026-07-27，行业价格与周评截至 2026-07-24 前后。</li>
-<li>主要数据来源：公司年度/季度报告、业绩预告、合同与担保公告、投资者关系记录；腾讯与东方财富行情；SMM 与长江有色行业价格信息。</li>
-<li>本地原始资料：</li>
-<ul>
-<li><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2024/20240401_2023A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_20240401747398.pdf">2023 年年度报告</a></li>
-<li><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告</a></li>
-<li><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260428_2026Q1_%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225220140.pdf">2026 年第一季度报告</a></li>
-<li><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260430_2026Q1_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_H2_AN202604301821834033_1.pdf">2026Q1 投资者关系活动记录</a></li>
-<li><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260608_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225356381.pdf">宁德时代电解液合作协议公告</a></li>
-<li><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260611_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225362898.pdf">合营企业担保暨关联交易公告</a></li>
-<li><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026 年半年度业绩预告</a></li>
-</ul>
-<li>尚未核验的信息：2026H1 营业收入、毛利率、经营现金流、应收与存货；具体客户订单价格、订单金额、客户名单；各业务板块对 H1 利润增量的精确贡献；完整实时机构家数。</li>
-<li>可能影响结论的新公告或市场事件：2026H1 正式报告、宁德时代协议执行、LiFSI/VC 和半导体化学品投产、H 股或海外产能进展、原料价格大幅波动、安全环保事件、海外贸易与 PFAS 监管变化。</li>
-</ul>
 </section>
 
-      <section id="note-friendly">
-        <h2 class="sec"><span class="num">◎</span>基本面速记</h2>
-        <div class="note-copy">
-          <h2>可复制摘要</h2>
-          <pre><code>【基本面速记】
-公司：新宙邦（300037.SZ）
-结论：基本面（强），财务质量（良好），估值（合理）。
-核心看点：
-1. 2026H1 归母净利润预计 9.70–10.30 亿元、扣非 9.55–10.15 亿元，主业盈利接近翻倍。
-2. 隐含 Q2 归母净利润约 4.90–5.50 亿元，同比 +92.75%–+116.37%、环比 +1.88%–+14.36%，修复未失速。
-3. 宁德时代 2026–2028 年电解液框架采购基准量合计 30 万吨，高毛利有机氟和电子信息化学品增强利润稳定性。
-主要风险：
-1. 2025 年应收账款增速显著快于收入，2026Q1 经营现金流/净利润仅 0.29x。
-2. 电池化学品 2025 年毛利率仅 10.93%，原料涨价能否顺利传导仍不确定。
-最新财务预报：2026H1 归母净利润同比 +100.48%–+112.88%，扣非同比 +104.88%–+117.75%；隐含 Q2 同比约翻倍、环比继续增长；信息可信度高；盈利质量判断强，但现金流和应收待正式半年报验证。
-财务造假风险初筛：中。理由：审计、扣非利润和年度现金流正常，但应收扩张、Q1 现金转化偏弱及预付款增长仍需跟踪。
-订单/需求验证：改善。依据：宁德时代长协、H1 电池化学品销量与盈利增长、储能需求；具体金额和实际执行量未披露。
-后续跟踪：H1 正式现金流与应收、分部毛利率、宁德时代执行量、六氟/VC/LiFSI 价格传导、关联采购与石磊氟材料担保。</code></pre>
-        </div>
-      </section>
+      <details id="scope-notes" class="scope-notes" aria-label="数据口径、来源与限制"><summary>数据口径、来源与限制</summary><div class="scope-notes-body"><p>正文仅保留会直接影响判断的限定词；完整的日期、统计定义、来源和适用边界统一列于此处。</p><ol class="scope-note-list"><li id="scope-market" value="1">2026-12-11 <a href="https://qt.gtimg.cn/q=sz300037,sz002709" target="_blank" rel="noopener">腾讯行情</a>，动态链接会更新。PE取行情，PS按滚动收入推算，分红见<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260821_2026H1_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225487079.pdf">2026年半年度报告</a>及<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261013_2026H1_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225601156.pdf">2026年半年度权益分派实施公告</a>。<a class="scope-back" href="#ref-market-1" aria-label="返回正文引用 1">↩</a></li><li id="scope-forecast" value="2"><a href="https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300037&amp;orgId=9900009195" target="_blank" rel="noopener">巨潮资讯</a>检索2026-11-14至12-13正式预告及修订。前期预告见<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260709_2026H1_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225416878.pdf">2026年半年度业绩预告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261013_2026Q3_%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A_1225601157.pdf">2026年前三季度业绩预告</a>。激励目标见<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261212_2026_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225722211.pdf">2026年限制性股票激励计划（草案）</a>。<a class="scope-back" href="#ref-forecast-1" aria-label="返回正文引用 1">↩</a></li><li id="scope-financial" value="3"><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2024/20240401_2023A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_20240401747398.pdf">2023 年年度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260324_2025A_%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225026296.pdf">2025 年年度报告，2026-03-24</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2025/20250826_2025H1_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1224572024.pdf">2025年半年度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2025/20251029_2025Q3_%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1224752123.pdf">2025年第三季度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260428_2026Q1_%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225220140.pdf">2026 年一季报，2026-04-28</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260821_2026H1_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225487079.pdf">2026年半年度报告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261027_2026Q3_%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225627130.pdf">2026年第三季度报告</a>第2至13页。期间报表按累计口径，2026年中期及三季度未经审计。自由现金流为经营净额减购建长期资产现金，净利率按扣非归母除收入，因取整存在尾差。<a class="scope-back" href="#ref-financial-1" aria-label="返回正文引用 1">↩1</a> <a class="scope-back" href="#ref-financial-2" aria-label="返回正文引用 2">↩2</a> <a class="scope-back" href="#ref-financial-3" aria-label="返回正文引用 3">↩3</a> <a class="scope-back" href="#ref-financial-4" aria-label="返回正文引用 4">↩4</a></li><li id="scope-orders" value="4">采购量为协议口径，履约进展参见<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261113_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225670670.pdf">关于与亿纬锂能签订《长期供货协议》的公告</a>第4页。新增溶剂项目见<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261027_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225627267.pdf">关于对外投资设立合资公司暨投资建设年产15万吨高纯电子级溶剂项目的公告</a>，历史技术沟通见<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260430_2026Q1_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_H2_AN202604301821834033_1.pdf">2026Q1 投资者关系活动记录</a>。<a class="scope-back" href="#ref-orders-1" aria-label="返回正文引用 1">↩</a></li><li id="scope-shareholder" value="5"><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260821_2026H1_%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_1225487079.pdf">2026年半年度报告</a>及<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261027_2026Q3_%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225627130.pdf">2026年第三季度报告</a>前十股东表，期末快照有滞后。另见<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261212_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225722209.pdf">关于回购公司股份方案的公告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261009_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225599906.pdf">关于香港联交所审议公司发行境外上市外资股（H股）的公告</a>。<a class="scope-back" href="#ref-shareholder-1" aria-label="返回正文引用 1">↩</a></li><li id="scope-peer" value="6"><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261030_2026Q3_%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A_1225641422.pdf">天赐材料2026年第三季度报告</a>与新宙邦同期合并口径比较，产品结构和上游一体化程度不同，行情倍数不能直接等同。<a class="scope-back" href="#ref-peer-1" aria-label="返回正文引用 1">↩</a></li><li id="scope-events" value="7"><a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261106_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225660885.pdf">关于收到《刑事判决书》的公告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20260611_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225362898.pdf">关于为合营企业提供担保暨关联交易的公告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261125_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225687565.pdf">关于为合营企业提供担保暨关联交易的进展公告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261212_2026_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225722221.pdf">关于增加2026年度日常关联交易预计额度及2027年度日常关联交易预计的公告</a>、<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261212_%E6%9C%9F%E9%97%B4%E5%BE%85%E6%A0%B8%E9%AA%8C_%E6%AD%A3%E5%BC%8F%E6%8A%AB%E9%9C%B2_1225722222.pdf">关于全资孙公司向银行申请项目贷款的公告</a>。关联交易与担保以各公告截止日为准。<a class="scope-back" href="#ref-events-1" aria-label="返回正文引用 1">↩</a></li></ol></div></details>
+
     </main>
   </div>
 
@@ -1293,8 +1132,7 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
     <div class="disclaimer">
       免责声明:本报告为基于公开财报、公告、行情与新闻资料的整理和财务质量初筛,不构成任何投资建议,不保证未来收益。投资有风险,决策需谨慎。所有数据以公司正式披露为准。
     </div>
-    <div>报告主体:新宙邦(300037.SZ) | 数据口径:财务数据截至 2026Q1，财务预报截至 2026H1，行情与估值截至 2026-07-27，行业价格与周评截至 2026-07-24 前后。</div>
-    <div>主要数据来源:公司年度/季度报告、业绩预告、合同与担保公告、投资者关系记录；腾讯与东方财富行情；SMM 与长江有色行业价格信息。</div>
+    <div>报告主体:新宙邦(300037.SZ) · 报告日期:2026-12-13</div>
     <div>自包含离线 HTML · 内联 CSS / 极简内联 JS · 可直接在浏览器打开</div>
   </footer>
 </div>
@@ -1302,6 +1140,13 @@ footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3p
 <script>
 (function(){
   var links = document.querySelectorAll('nav.toc a');
+  var scopeNotes = document.getElementById('scope-notes');
+  function revealScopeNote(){
+    var hash = window.location.hash || '';
+    if (scopeNotes && (hash === '#scope-notes' || hash.indexOf('#scope-') === 0)) scopeNotes.open = true;
+  }
+  window.addEventListener('hashchange', revealScopeNote);
+  revealScopeNote();
   var map = {};
   for (var i=0;i<links.length;i++){
     var href = links[i].getAttribute('href') || '';

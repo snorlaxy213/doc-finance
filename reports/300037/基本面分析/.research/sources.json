@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-07-27T23:56:48+08:00",
+  "updated_at": "2026-12-13T12:59:15+08:00",
   "sources": [
     {
       "source_id": "SRC-20260428-410c52fa",
@@ -17,7 +17,8 @@
       "retrieved_at": "2026-07-15T01:06:51+08:00",
       "used_by": [
         "新宙邦_300037_基本面分析_20260709.md",
-        "新宙邦_300037_基本面分析_20260727_235213.md"
+        "新宙邦_300037_基本面分析_20260727_235213.md",
+        "新宙邦_300037_基本面分析_20261213_125431.md"
       ],
       "status": "已归档"
     },
@@ -36,7 +37,8 @@
       "retrieved_at": "2026-07-15T01:06:53+08:00",
       "used_by": [
         "新宙邦_300037_基本面分析_20260709.md",
-        "新宙邦_300037_基本面分析_20260727_235213.md"
+        "新宙邦_300037_基本面分析_20260727_235213.md",
+        "新宙邦_300037_基本面分析_20261213_125431.md"
       ],
       "status": "已归档"
     },
@@ -55,7 +57,8 @@
       "retrieved_at": "2026-07-15T01:06:54+08:00",
       "used_by": [
         "新宙邦_300037_基本面分析_20260709.md",
-        "新宙邦_300037_基本面分析_20260727_235213.md"
+        "新宙邦_300037_基本面分析_20260727_235213.md",
+        "新宙邦_300037_基本面分析_20261213_125431.md"
       ],
       "status": "已归档"
     },
@@ -74,7 +77,8 @@
       "retrieved_at": "2026-07-15T01:06:54+08:00",
       "used_by": [
         "新宙邦_300037_基本面分析_20260709.md",
-        "新宙邦_300037_基本面分析_20260727_235213.md"
+        "新宙邦_300037_基本面分析_20260727_235213.md",
+        "新宙邦_300037_基本面分析_20261213_125431.md"
       ],
       "status": "已归档"
     },
@@ -93,7 +97,8 @@
       "retrieved_at": "2026-07-15T01:06:55+08:00",
       "used_by": [
         "新宙邦_300037_基本面分析_20260709.md",
-        "新宙邦_300037_基本面分析_20260727_235213.md"
+        "新宙邦_300037_基本面分析_20260727_235213.md",
+        "新宙邦_300037_基本面分析_20261213_125431.md"
       ],
       "status": "已归档"
     },
@@ -111,7 +116,8 @@
       "pages": 2,
       "retrieved_at": "2026-07-27T23:52:33+08:00",
       "used_by": [
-        "新宙邦_300037_基本面分析_20260727_235213.md"
+        "新宙邦_300037_基本面分析_20260727_235213.md",
+        "新宙邦_300037_基本面分析_20261213_125431.md"
       ],
       "status": "已归档"
     },
@@ -129,7 +135,296 @@
       "pages": 5,
       "retrieved_at": "2026-07-27T23:52:33+08:00",
       "used_by": [
-        "新宙邦_300037_基本面分析_20260727_235213.md"
+        "新宙邦_300037_基本面分析_20260727_235213.md",
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-855fe31f",
+      "title": "2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627130.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_1225627130.pdf",
+      "sha256": "855fe31fa538338b753aaebcac34857a3f6df5d52f6a41664c92f5ef7351c91a",
+      "bytes": 226202,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T12:54:31+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260821-9619da67",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260821",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487079.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260821_2026H1_半年度报告_1225487079.pdf",
+      "sha256": "9619da670d27a1d9ea392469529fc303ef79fe17ea180f3d0e18e34eda5d673a",
+      "bytes": 4695564,
+      "pages": 178,
+      "retrieved_at": "2026-12-13T12:54:41+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261106-916cb1d9",
+      "title": "关于收到《刑事判决书》的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261106",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225660885.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261106_期间待核验_正式披露_1225660885.pdf",
+      "sha256": "916cb1d992e998d5bd8689de8ab492f14edded229b3fddef4755418db5b1f010",
+      "bytes": 109827,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T12:54:42+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261113-66a28e0e",
+      "title": "关于与亿纬锂能签订《长期供货协议》的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261113",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225670670.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261113_期间待核验_正式披露_1225670670.pdf",
+      "sha256": "66a28e0ef3d9f9f5fafddf771932a196cc19f21b53a7ca50b92f26869f42a131",
+      "bytes": 173922,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T12:54:43+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261125-a8eca80c",
+      "title": "关于为合营企业提供担保暨关联交易的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261125",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225687565.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261125_期间待核验_正式披露_1225687565.pdf",
+      "sha256": "a8eca80ca7d8ace9205a6bb0b3fdff16b43653b4c569c962794cd083adf4349d",
+      "bytes": 216149,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T12:54:43+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261212-64c16685",
+      "title": "关于增加2026年度日常关联交易预计额度及2027年度日常关联交易预计的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261212",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722221.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261212_2026_正式披露_1225722221.pdf",
+      "sha256": "64c16685cceb1478c8034ee3e654f450eea8bf9c64faec6f92fd1b3471b15589",
+      "bytes": 151445,
+      "pages": 8,
+      "retrieved_at": "2026-12-13T12:54:44+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261212-dee16a49",
+      "title": "关于全资孙公司向银行申请项目贷款的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261212",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722222.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261212_期间待核验_正式披露_1225722222.pdf",
+      "sha256": "dee16a49f6e0d355830e578ef5ca75b5f42e549f739106d0e1a3a8b8b1ecdd6e",
+      "bytes": 106100,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T12:54:44+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261212-36d3f886",
+      "title": "关于回购公司股份方案的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261212",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722209.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261212_期间待核验_正式披露_1225722209.pdf",
+      "sha256": "36d3f8864afb1abde29b7ac71ff6006c1d8719ff308e008cf7e7e969e7a820aa",
+      "bytes": 144066,
+      "pages": 8,
+      "retrieved_at": "2026-12-13T12:54:44+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261013-39f883d2",
+      "title": "2026年前三季度业绩预告",
+      "document_type": "业绩预告",
+      "period": "2026Q3",
+      "published_date": "20261013",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225601157.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261013_2026Q3_业绩预告_1225601157.pdf",
+      "sha256": "39f883d2272ed7cf3cda7080023b129649c5112e1d3706345516f22e24327f75",
+      "bytes": 149410,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T12:54:45+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261013-e4a379d4",
+      "title": "2026年半年度权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "2026H1",
+      "published_date": "20261013",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225601156.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261013_2026H1_正式披露_1225601156.pdf",
+      "sha256": "e4a379d48dbc4414daa102757bdb4eba5b04d703e63129fc077ae467a97ceb6c",
+      "bytes": 119427,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T12:54:46+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261009-1cade6fc",
+      "title": "关于香港联交所审议公司发行境外上市外资股（H股）的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261009",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225599906.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261009_期间待核验_正式披露_1225599906.pdf",
+      "sha256": "1cade6fc7dcd338d03c714e8fec5a6c3e0735e1db36c845ffcaa2fcc66dbd582",
+      "bytes": 79867,
+      "pages": 1,
+      "retrieved_at": "2026-12-13T12:54:46+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-2218b81d",
+      "title": "关于对外投资设立合资公司暨投资建设年产15万吨高纯电子级溶剂项目的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627267.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_期间待核验_正式披露_1225627267.pdf",
+      "sha256": "2218b81daf10346c82298a421887f797a8649467d57bf8d2eb09f49b5653730a",
+      "bytes": 133065,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T12:54:47+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261212-612fa839",
+      "title": "2026年限制性股票激励计划（草案）",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261212",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722211.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261212_2026_正式披露_1225722211.pdf",
+      "sha256": "612fa839d3614c06a1f0ec2afb253179abb5266e74d85a8f784722b5d04e1eb2",
+      "bytes": 284360,
+      "pages": 37,
+      "retrieved_at": "2026-12-13T12:54:48+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-cb2c105b",
+      "title": "天赐材料2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641422.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225641422.pdf",
+      "sha256": "cb2c105bd720ae840d81b414f4c8d3187543d607c1cdbf0ace5ed5369ea2f800",
+      "bytes": 222905,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T12:54:48+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251029-2eeba38a",
+      "title": "2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-29/1224752123.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251029_2025Q3_第三季度报告_1224752123.pdf",
+      "sha256": "2eeba38aa9c2bf973b21fd5293835470d48144e690ab76b3e19a88a70c8f8112",
+      "bytes": 210227,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T12:55:47+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250826-c6af4a97",
+      "title": "2025年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2025H1",
+      "published_date": "20250826",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-08-26/1224572024.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250826_2025H1_半年度报告_1224572024.pdf",
+      "sha256": "c6af4a97aa6382a1e6b801e2fd05b19fffc41f63d47bd7dcc1d70ced0a9c97f6",
+      "bytes": 1230525,
+      "pages": 171,
+      "retrieved_at": "2026-12-13T12:55:48+08:00",
+      "used_by": [
+        "新宙邦_300037_基本面分析_20261213_125431.md"
       ],
       "status": "已归档"
     }
