@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-26T11:55:43+08:00",
+  "updated_at": "2026-12-13T18:25:56+08:00",
   "sources": [
     {
       "source_id": "SRC-20240508-fed03798",
@@ -16,7 +16,8 @@
       "pages": 231,
       "retrieved_at": "2026-08-08T17:46:33+08:00",
       "used_by": [
-        "胜宏科技_300476_基本面分析_20260808"
+        "胜宏科技_300476_基本面分析_20260808",
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
       ],
       "status": "已归档"
     },
@@ -34,7 +35,8 @@
       "pages": 223,
       "retrieved_at": "2026-08-08T17:46:33+08:00",
       "used_by": [
-        "胜宏科技_300476_基本面分析_20260808"
+        "胜宏科技_300476_基本面分析_20260808",
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
       ],
       "status": "已归档"
     },
@@ -52,7 +54,8 @@
       "pages": 230,
       "retrieved_at": "2026-08-08T17:46:34+08:00",
       "used_by": [
-        "胜宏科技_300476_基本面分析_20260808"
+        "胜宏科技_300476_基本面分析_20260808",
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
       ],
       "status": "已归档"
     },
@@ -70,7 +73,8 @@
       "pages": 12,
       "retrieved_at": "2026-08-08T17:46:34+08:00",
       "used_by": [
-        "胜宏科技_300476_基本面分析_20260808"
+        "胜宏科技_300476_基本面分析_20260808",
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
       ],
       "status": "已归档"
     },
@@ -160,7 +164,8 @@
       "pages": 183,
       "retrieved_at": "2026-09-26T11:45:37+08:00",
       "used_by": [
-        "2026-09-26 基本面报告"
+        "2026-09-26 基本面报告",
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
       ],
       "status": "已归档"
     },
@@ -178,7 +183,8 @@
       "pages": 3,
       "retrieved_at": "2026-09-26T11:47:00+08:00",
       "used_by": [
-        "2026-09-26 基本面报告"
+        "2026-09-26 基本面报告",
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
       ],
       "status": "已归档"
     },
@@ -199,6 +205,240 @@
       "used_by": [],
       "status": "归档失败",
       "error": "<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+    },
+    {
+      "source_id": "SRC-20261030-af2378a1",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644765.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026_正式披露_1225644765.pdf",
+      "sha256": "af2378a117a4478b320ecdd8bc8ea2dbde574dbe88c945d94c50acaa0798e945",
+      "bytes": 239804,
+      "pages": 14,
+      "retrieved_at": "2026-12-13T18:19:34+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251028-80aeea64",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-28/1224747048.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251028_2025_正式披露_1224747048.pdf",
+      "sha256": "80aeea6458c00926e12c04abdb636cdd24b733c59615ceaea5e7e8754d1978ba",
+      "bytes": 233434,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T18:19:34+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261211-49b7aa89",
+      "title": "H股公告-翌日披露报表",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261211",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225722042.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261211_期间待核验_正式披露_1225722042.pdf",
+      "sha256": "49b7aa8948de936c2dabec91622681fd537d59b70ac9913276a25386ef678e80",
+      "bytes": 487743,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T18:19:34+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-a715a12f",
+      "title": "关于公司高级管理人员辞任的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225717425.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_期间待核验_正式披露_1225717425.pdf",
+      "sha256": "a715a12f676f04ae126a4fe38b92dae5e9c1e29fdaee1fe8cd3703acff78b8b6",
+      "bytes": 72164,
+      "pages": 1,
+      "retrieved_at": "2026-12-13T18:19:34+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-b0725b22",
+      "title": "2026年第四次临时股东会决议公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225717423.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_2026_正式披露_1225717423.pdf",
+      "sha256": "b0725b2295a52d8f3b7c9d3099bf3f9e268862d3d8f6c4e1d26a962fb684afde",
+      "bytes": 117226,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T18:19:35+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261201-6d8cb48f",
+      "title": "关于回购公司股份的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261201",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225701239.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261201_期间待核验_正式披露_1225701239.pdf",
+      "sha256": "6d8cb48fa98a65bb8d793a01386c52f869be457497da850b63e56457a13102fe",
+      "bytes": 83642,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:19:35+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261124-33ee1e15",
+      "title": "关于2026年前三季度利润分配方案的公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261124",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225686772.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261124_2026Q3_正式披露_1225686772.pdf",
+      "sha256": "33ee1e15f1d898517fb0ea3b8ab02fb96111588c7780b019169740e1628abb8e",
+      "bytes": 89542,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:19:35+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261121-873bbba8",
+      "title": "回购股份报告书",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261121",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682491.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261121_期间待核验_正式披露_1225682491.pdf",
+      "sha256": "873bbba86a205de05e54ab51b08de01c72f49dd56ec14d356486c67b086d0ec7",
+      "bytes": 135165,
+      "pages": 9,
+      "retrieved_at": "2026-12-13T18:19:35+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261116-1f796ac9",
+      "title": "关于2027年度担保额度预计的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20261116",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674436.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261116_2027_正式披露_1225674436.pdf",
+      "sha256": "1f796ac9528428601599bf1c689f3b4df0400a822f90b0173e7d770859455b8e",
+      "bytes": 179809,
+      "pages": 9,
+      "retrieved_at": "2026-12-13T18:19:35+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261116-7365d1b4",
+      "title": "关于向2026年A股限制性股票激励计划激励对象首次授予限制性股票的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261116",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674440.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261116_2026_正式披露_1225674440.pdf",
+      "sha256": "7365d1b4bfb957c0238e962eee01342c80e4e281da3f7b6d67e9737c665302c0",
+      "bytes": 213047,
+      "pages": 10,
+      "retrieved_at": "2026-12-13T18:19:36+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261116-371424c4",
+      "title": "关于向三级全资子公司增资的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261116",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674433.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261116_期间待核验_正式披露_1225674433.pdf",
+      "sha256": "371424c49407c10b212b8bd1bcb89583dfd1b77b87206c08811ca87d919060a8",
+      "bytes": 130668,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:19:36+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261106-2e3ea100",
+      "title": "关于公司经营和回购情况的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261106",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225660607.pdf",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261106_期间待核验_正式披露_1225660607.pdf",
+      "sha256": "2e3ea100288269929fb199e1c4f2ea6adc5c7fbf3f511a1b65b80816ea06c08d",
+      "bytes": 134243,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:19:36+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261028-35fd87b6",
+      "title": "沪电股份2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_2026_正式披露_1225627804.pdf",
+      "sha256": "35fd87b6a6973e78236c5114f86493e8c7c477c04e50b8b36ff7a7d7da11ff0f",
+      "bytes": 461780,
+      "pages": 8,
+      "retrieved_at": "2026-12-13T18:20:34+08:00",
+      "used_by": [
+        "胜宏科技_300476_基本面分析_20261213_182529.md"
+      ],
+      "status": "已归档"
     }
   ]
 }
