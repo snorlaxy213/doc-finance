@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-26T02:08:23+08:00",
+  "updated_at": "2026-12-13T14:00:31+08:00",
   "sources": [
     {
       "source_id": "SRC-20260422-fe246fac",
@@ -259,6 +259,204 @@
       "used_by": [
         "东山精密_002384_基本面分析_最新.md",
         "东山精密_002384_基本面分析_20260926_020728.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261031-0f0680b9",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646907.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261031_2026_正式披露_1225646907.pdf",
+      "sha256": "0f0680b99d02a74c877ed56cf6cce8551efd00f63661ab27d161b740f17b65d4",
+      "bytes": 190833,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T13:59:12+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251022-0d378e44",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251022",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-22/1224723020.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251022_2025_正式披露_1224723020.pdf",
+      "sha256": "0d378e44a5e71d726dd709a4f236a3c65a196640383b1667096ff91e56a5cfc2",
+      "bytes": 183218,
+      "pages": 9,
+      "retrieved_at": "2026-12-13T13:59:12+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-95880b89",
+      "title": "关于境外上市股份（H股）挂牌并上市交易的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225632939.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_期间待核验_正式披露_1225632939.pdf",
+      "sha256": "95880b895d0e335cb82d8278f58b40a26ac00823f9f18b08d3f5f23bc9545203",
+      "bytes": 120657,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T13:59:13+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-499b84cf",
+      "title": "关于与苏州市吴中区人民政府签订合作框架协议的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714945.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_期间待核验_正式披露_1225714945.pdf",
+      "sha256": "499b84cf9116ec23218e112df7d198697dfc00911acdd98ea8cdcd88e3df26aa",
+      "bytes": 89521,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T13:59:13+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261205-bd26f27e",
+      "title": "关于变更注册资本并修订《公司章程》的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710042.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_期间待核验_正式披露_1225710042.pdf",
+      "sha256": "bd26f27ee512b20f0b9910eec5678da271e2b686e2c004a53eba0239023017c2",
+      "bytes": 70408,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T13:59:14+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261205-71fead0d",
+      "title": "关于2027年度对外担保额度预计的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710035.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_2027_正式披露_1225710035.pdf",
+      "sha256": "71fead0d62a9f7dab66e6d25d274bf449a99ec8aa25037078d9b9362d742810c",
+      "bytes": 182060,
+      "pages": 10,
+      "retrieved_at": "2026-12-13T13:59:14+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261205-29ca7da8",
+      "title": "关于2027年度日常关联交易额度预计的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710040.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_2027_正式披露_1225710040.pdf",
+      "sha256": "29ca7da8ba3d9aa817d2ef0990e6f1bffb25e15fd58608c9c54638444c96fd33",
+      "bytes": 102538,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T13:59:15+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261203-5e20b90e",
+      "title": "关于回购公司股份的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261203",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704548.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261203_期间待核验_正式披露_1225704548.pdf",
+      "sha256": "5e20b90e666fa097217f68686f99e4a7c3554dd8b5ef0dec25709d5e9bdbb881",
+      "bytes": 85155,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T13:59:15+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261123-0fd63323",
+      "title": "关于部分行使超额配售权、稳定价格行动及稳定价格期结束的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261123",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682713.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261123_期间待核验_正式披露_1225682713.pdf",
+      "sha256": "0fd63323c2ce675af2f70265afd3f0172a58b55dcc62ec14a797c8dc98d26b44",
+      "bytes": 77907,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T13:59:15+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261205-f74837d6",
+      "title": "关于统一采用中国企业会计准则编制财务报告的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225710044.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_期间待核验_正式披露_1225710044.pdf",
+      "sha256": "f74837d6c07cf573b9669a922696f351cae1bf092b50171d5b93f9c493a8884f",
+      "bytes": 86300,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T13:59:16+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-7a133d74",
+      "title": "中际旭创2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225643953.pdf",
+      "sha256": "7a133d74da02f470eea4bd237b1f9285b3656368fee247dc3bdfacf55ee495c8",
+      "bytes": 893684,
+      "pages": 14,
+      "retrieved_at": "2026-12-13T14:00:31+08:00",
+      "used_by": [
+        "东山精密_002384_基本面分析_20261213_135851.md"
       ],
       "status": "已归档"
     }
