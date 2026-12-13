@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T16:46:04+08:00",
+  "updated_at": "2026-12-13T18:47:50+08:00",
   "sources": [
     {
       "source_id": "SRC-20260820-ff691066",
@@ -161,6 +161,132 @@
       "retrieved_at": "2026-10-03T16:41:29+08:00",
       "used_by": [
         "恒瑞医药_600276_基本面分析_20261003_162829_932230.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261028-9fc0702f",
+      "title": "恒瑞医药2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225629197.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_2026Q3_第三季度报告_1225629197.pdf",
+      "sha256": "9fc0702f6de6d25d8bd2e8bfdbc57cc69b964459f38db9d87be83baa9dc0c073",
+      "bytes": 297239,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T18:45:44+08:00",
+      "used_by": [
+        "恒瑞医药_600276_基本面分析_20261213_184531.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261116-156c5d3b",
+      "title": "恒瑞医药关于公司药品纳入国家医保目录的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261116",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225672393.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261116_期间待核验_正式披露_1225672393.pdf",
+      "sha256": "156c5d3bb9b398e1f17d8bb69f1480f3a779039358d0b3e93235d2d05e869154",
+      "bytes": 125884,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:45:44+08:00",
+      "used_by": [
+        "恒瑞医药_600276_基本面分析_20261213_184531.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261201-731e9de1",
+      "title": "恒瑞医药关于2026年A股员工持股计划非交易过户完成的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261201",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696136.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261201_2026_正式披露_1225696136.pdf",
+      "sha256": "731e9de1412d833dac6f695e7ac9c41325b6cc32bb9d4c6a334e023894d080fd",
+      "bytes": 82742,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:45:45+08:00",
+      "used_by": [
+        "恒瑞医药_600276_基本面分析_20261213_184531.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261202-61eb62b8",
+      "title": "恒瑞医药关于回购公司A股股份的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261202",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225700039.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261202_期间待核验_正式披露_1225700039.pdf",
+      "sha256": "61eb62b829fa04988b64857ae78f62e3f85c4eb107c856fa98b5ccef11c7b350",
+      "bytes": 84268,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:45:45+08:00",
+      "used_by": [
+        "恒瑞医药_600276_基本面分析_20261213_184531.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261212-7537f2ba",
+      "title": "恒瑞医药关于获得药物临床试验批准通知书的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261212",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720373.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261212_期间待核验_正式披露_1225720373.pdf",
+      "sha256": "7537f2ba5e7e264f6f2edf0a11f90f3335dbe9644098ce926b0be3debff15349",
+      "bytes": 86562,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:45:45+08:00",
+      "used_by": [
+        "恒瑞医药_600276_基本面分析_20261213_184531.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260423-a19485e9",
+      "title": "恒瑞医药2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260423",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225145521.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260423_2026Q1_第一季度报告_1225145521.pdf",
+      "sha256": "a19485e9e1990141c43602db54efa7675a10dbb0a83a5e13a25324da45d4837e",
+      "bytes": 204691,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T18:46:30+08:00",
+      "used_by": [
+        "恒瑞医药_600276_基本面分析_20261213_184531.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251028-15136c6b",
+      "title": "恒瑞医药2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-28/1224743064.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251028_2025Q3_第三季度报告_1224743064.pdf",
+      "sha256": "15136c6bfd4c60e46e7ba36f6744f833aebf1f9aca05e000601d2fc3365abfb2",
+      "bytes": 178803,
+      "pages": 9,
+      "retrieved_at": "2026-12-13T18:47:50+08:00",
+      "used_by": [
+        "恒瑞医药_600276_基本面分析_20261213_184531.md"
       ],
       "status": "已归档"
     }
