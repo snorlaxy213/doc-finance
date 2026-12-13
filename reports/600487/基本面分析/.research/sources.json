@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-26T12:14:31+08:00",
+  "updated_at": "2026-12-13T18:30:20+08:00",
   "sources": [
     {
       "source_id": "SRC-20260425-249217ed",
@@ -51,9 +51,11 @@
       "bytes": 0,
       "pages": null,
       "retrieved_at": "",
-      "last_attempt_at": "2026-09-26T12:02:36+08:00",
+      "last_attempt_at": "2026-12-13T18:30:19+08:00",
       "used_by": [
-        "亨通光电_600487_基本面分析_最新.md"
+        "亨通光电_600487_基本面分析_最新.md",
+        "亨通光电_600487_基本面分析_20260926_121753.md",
+        "亨通光电_600487_基本面分析_20260926_121925.md"
       ],
       "status": "归档失败",
       "error": "下载内容不是有效 PDF 文件头"
@@ -71,9 +73,11 @@
       "bytes": 0,
       "pages": null,
       "retrieved_at": "",
-      "last_attempt_at": "2026-09-26T12:02:36+08:00",
+      "last_attempt_at": "2026-12-13T18:30:19+08:00",
       "used_by": [
-        "亨通光电_600487_基本面分析_最新.md"
+        "亨通光电_600487_基本面分析_最新.md",
+        "亨通光电_600487_基本面分析_20260926_121753.md",
+        "亨通光电_600487_基本面分析_20260926_121925.md"
       ],
       "status": "归档失败",
       "error": "下载内容不是有效 PDF 文件头"
@@ -91,9 +95,11 @@
       "bytes": 0,
       "pages": null,
       "retrieved_at": "",
-      "last_attempt_at": "2026-09-26T12:02:36+08:00",
+      "last_attempt_at": "2026-12-13T18:30:19+08:00",
       "used_by": [
-        "亨通光电_600487_基本面分析_最新.md"
+        "亨通光电_600487_基本面分析_最新.md",
+        "亨通光电_600487_基本面分析_20260926_121753.md",
+        "亨通光电_600487_基本面分析_20260926_121925.md"
       ],
       "status": "归档失败",
       "error": "下载内容不是有效 PDF 文件头"
@@ -240,6 +246,258 @@
       "retrieved_at": "2026-09-26T12:14:31+08:00",
       "used_by": [
         "亨通光电_600487_基本面分析_最新.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261212-cba68f4d",
+      "title": "亨通光电关于与亨通财务有限公司签署金融服务框架协议暨日常关联交易的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261212",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722533.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261212_期间待核验_正式披露_1225722533.pdf",
+      "sha256": "cba68f4dc2fe0c6230ffbd63049e1dd37802bee466fd3911e1bd4f3f58fa4569",
+      "bytes": 139374,
+      "pages": 6,
+      "retrieved_at": "2026-12-13T18:29:14+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261212-3dda5d24",
+      "title": "亨通光电关于预计公司2027年度发生的日常关联交易的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20261212",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722527.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261212_2027_正式披露_1225722527.pdf",
+      "sha256": "3dda5d24124ea1cd8508ef8e662d2caf85b206af8535dd054713551bd896ed48",
+      "bytes": 220225,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T18:29:14+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261212-2b8914fc",
+      "title": "亨通光电关于2027年度为控股子公司及联营企业提供担保的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20261212",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722521.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261212_2027_正式披露_1225722521.pdf",
+      "sha256": "2b8914fc43c2606b23d9fe4ed25a20b8f3d35dec66a6aba17fd3f92607d870e7",
+      "bytes": 239108,
+      "pages": 21,
+      "retrieved_at": "2026-12-13T18:29:14+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261205-62b5fe0b",
+      "title": "亨通光电关于召开2026年第六次临时股东会的通知",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708647.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_2026_正式披露_1225708647.pdf",
+      "sha256": "62b5fe0b5126db311741e637c3fb975453779e1915ae584cc4257ae909611977",
+      "bytes": 145513,
+      "pages": 8,
+      "retrieved_at": "2026-12-13T18:29:15+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261202-3d5ed77a",
+      "title": "亨通光电关于股份回购进展情况的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261202",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225698977.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261202_期间待核验_正式披露_1225698977.pdf",
+      "sha256": "3d5ed77a777167309f661fb41f29c54d6706826735adffcaa394c1485563fe65",
+      "bytes": 125953,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:29:15+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261121-a60eaf99",
+      "title": "亨通光电关于控股股东增持公司股份计划的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261121",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682103.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261121_期间待核验_正式披露_1225682103.pdf",
+      "sha256": "a60eaf99e8854d9b84f272fd9d75f196c3832b6033e9a7625fbf1875855bfa62",
+      "bytes": 105082,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T18:29:15+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261105-081a8780",
+      "title": "亨通光电2026年员工持股计划（草案修订稿）",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261105",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-05/1225658265.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261105_2026_正式披露_1225658265.pdf",
+      "sha256": "081a8780376dd27bfacc51cd997a3055cc9226b964ea03a6cb5f87eb8df53965",
+      "bytes": 313014,
+      "pages": 38,
+      "retrieved_at": "2026-12-13T18:29:16+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-ad3ca683",
+      "title": "亨通光电2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635137.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026Q3_第三季度报告_1225635137.pdf",
+      "sha256": "ad3ca68338a1fdf11b0c2792cfc084665dbb945d79889bc4d079213ccdb1d87f",
+      "bytes": 239750,
+      "pages": 15,
+      "retrieved_at": "2026-12-13T18:29:16+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261017-d72f9abf",
+      "title": "亨通光电2026年前三季度业绩情况的自愿性披露公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261017",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225608854.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261017_2026Q3_正式披露_1225608854.pdf",
+      "sha256": "d72f9abf7ad5bb2d82e767ac7a4fcd56f048e0cf622d1f8b949a23189953e157",
+      "bytes": 121481,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:29:16+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261001-9a4dbb38",
+      "title": "亨通光电关于控股股东部分股权解除质押公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261001",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-01/1225589741.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261001_期间待核验_正式披露_1225589741.pdf",
+      "sha256": "9a4dbb38a7705fdc15c92fce807876dcf37e1fe8e70d4367fafddaf9855ead02",
+      "bytes": 128376,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:29:16+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251028-bff87618",
+      "title": "亨通光电2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-28/1224745916.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251028_2025Q3_第三季度报告_1224745916.pdf",
+      "sha256": "bff87618a322f93969ebd66e28f879968fad0496a82dafb56085f091f0820fdf",
+      "bytes": 232995,
+      "pages": 14,
+      "retrieved_at": "2026-12-13T18:29:17+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251001-772f60c4",
+      "title": "亨通光电关于控股股东部分股权解除质押公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20251001",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-01/1224695036.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251001_期间待核验_正式披露_1224695036.pdf",
+      "sha256": "772f60c400ecfc5edb98552c78db269ec976db8b41a9cc8e2750175fc6779988",
+      "bytes": 126548,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T18:29:17+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260425-69c9adbd",
+      "title": "亨通光电2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260425",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225195807.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260425_2026Q1_第一季度报告_1225195807.pdf",
+      "sha256": "69c9adbd4d6a769a8fb68e7afeaebe9fde66a45561eb3cf1d9e1b579a4c2fb3e",
+      "bytes": 212741,
+      "pages": 14,
+      "retrieved_at": "2026-12-13T18:30:20+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-1b352920",
+      "title": "江苏中天科技股份有限公司2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639653.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225639653.pdf",
+      "sha256": "1b352920c7154aee1232a46d0240ec06a1472577190c622ae6e3fbc7f3cc4640",
+      "bytes": 208928,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T18:30:20+08:00",
+      "used_by": [
+        "亨通光电_600487_基本面分析_20261213_183258.md"
       ],
       "status": "已归档"
     }
