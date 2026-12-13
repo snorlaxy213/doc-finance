@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-13T13:35:56+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261027-64bf8022",
+      "title": "石大胜华2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225625264.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_1225625264.pdf",
+      "sha256": "64bf802217f4ffdad453b520bf6ef5ed5ee87d248f3be1b19061ddb97dc388f7",
+      "bytes": 195449,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T13:30:13+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-3a725e11",
+      "title": "石大胜华2026年前三季度主要经营数据公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225625177.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_正式披露_1225625177.pdf",
+      "sha256": "3a725e1101610f24020df0cab74f31545707d374283b68ce26a3a4d1808088a7",
+      "bytes": 106908,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T13:30:13+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260826-a0fb6c18",
+      "title": "石大胜华2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260826",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505897.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260826_2026H1_半年度报告_1225505897.pdf",
+      "sha256": "a0fb6c188c744f51cbd058bf1acc96bd6ace5989edf147bbbe2a2ee4372dc91b",
+      "bytes": 1168844,
+      "pages": 200,
+      "retrieved_at": "2026-12-13T13:30:14+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260331-95fb72d2",
+      "title": "石大胜华2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260331",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225062219.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260331_2025A_年度报告_1225062219.pdf",
+      "sha256": "95fb72d29f27fa957cf113199abf9f1b1a74735c13ff4f9a172708a4c124693d",
+      "bytes": 1704692,
+      "pages": 252,
+      "retrieved_at": "2026-12-13T13:30:15+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260429-3cbddcac",
+      "title": "石大胜华2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260429",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225237458.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260429_2026Q1_第一季度报告_1225237458.pdf",
+      "sha256": "3cbddcac00533e6267c5cad3bf60c76d63a429a85ddf1928b0d4d55a9ff0ac66",
+      "bytes": 176311,
+      "pages": 15,
+      "retrieved_at": "2026-12-13T13:30:15+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251031-a6818e39",
+      "title": "石大胜华2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224776032.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251031_2025Q3_第三季度报告_1224776032.pdf",
+      "sha256": "a6818e390cbf2e74d09276d4c5b38e18cbb585258165d11aa3baa97278d08f77",
+      "bytes": 216802,
+      "pages": 17,
+      "retrieved_at": "2026-12-13T13:30:16+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250411-3b908a84",
+      "title": "石大胜华2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250411",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-11/1223058924.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250411_2024A_年度报告_1223058924.pdf",
+      "sha256": "3b908a8473a8053a38012e93ac4a785a15a71479ac33f8516aa86626e0425d0a",
+      "bytes": 1527487,
+      "pages": 253,
+      "retrieved_at": "2026-12-13T13:30:17+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261211-4108c914",
+      "title": "石大胜华2026年第七次临时股东会决议公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261211",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225718596.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261211_2026_正式披露_1225718596.pdf",
+      "sha256": "4108c914b1ea42ab1d34534ea479e425e1bcfd6d21e52796710a60aa418b4ca8",
+      "bytes": 92849,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T13:30:17+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261125-0ac100e9",
+      "title": "石大胜华关于聘任2026年度审计机构的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261125",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225685622.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261125_2026_正式披露_1225685622.pdf",
+      "sha256": "0ac100e9f98ac95ad5b5ef8d3e320b6e1efc5bb641fc7edd17ba7559c2e4cb62",
+      "bytes": 106089,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T13:30:17+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261015-e15bb712",
+      "title": "石大胜华2026年前三季度业绩预盈公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261015",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225605212.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261015_2026Q3_正式披露_1225605212.pdf",
+      "sha256": "e15bb71280ab4366d207cc5d7c799969a34ad697e0b3061abbfb470362bf09f0",
+      "bytes": 83182,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T13:30:18+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260904-be368d18",
+      "title": "石大胜华关于控股子公司投资建设20万吨／年锂电池电解液项目的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260904",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-04/1225547116.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260904_期间待核验_正式披露_1225547116.pdf",
+      "sha256": "be368d18d686866f53133c618135034cc8eaef0e53333752aad6fc99d09aa243",
+      "bytes": 128704,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T13:30:19+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20240426-abb7e5eb",
+      "title": "胜华新材2023年年度报告",
+      "document_type": "年度报告",
+      "period": "2023A",
+      "published_date": "20240426",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2024-04-26/1219840194.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2024/20240426_2023A_年度报告_1219840194.pdf",
+      "sha256": "abb7e5ebbca9891560f5eeda6e14af66af15dda725c2fbdbad501296585faf2a",
+      "bytes": 4735287,
+      "pages": 264,
+      "retrieved_at": "2026-12-13T13:30:26+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261028-3e1675e8",
+      "title": "海科新源2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628398.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_2026_正式披露_1225628398.pdf",
+      "sha256": "3e1675e83348f8011b3196ab0288fd5e90308cb855a59fda9bf67d5e453061f9",
+      "bytes": 225880,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T13:30:27+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260805-dc0f224e",
+      "title": "石大胜华关于2025年年度报告的信息披露监管问询函的回复公告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260805",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-05/1225458670.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260805_2025A_年度报告_1225458670.pdf",
+      "sha256": "dc0f224e52b47bf7e13544719fd324b5bb63d00ef4bcb0b51c5d1e0dc3cf966c",
+      "bytes": 817171,
+      "pages": 111,
+      "retrieved_at": "2026-12-13T13:30:30+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260826-53d4e6f2",
+      "title": "石大胜华2026年半年度主要经营数据公告",
+      "document_type": "正式披露",
+      "period": "2026H1",
+      "published_date": "20260826",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506184.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260826_2026H1_正式披露_1225506184.pdf",
+      "sha256": "53d4e6f2d5ce6736c4133227e3b1fed546c5740800e494f25e6a1dbb69a50dd2",
+      "bytes": 105419,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T13:30:30+08:00",
+      "used_by": [
+        "石大胜华_603026_基本面分析_20261213_133544.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
