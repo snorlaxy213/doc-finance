@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-24T22:06:56+08:00",
+  "updated_at": "2026-12-13T13:05:24+08:00",
   "sources": [
     {
       "source_id": "SRC-20260818-56a4de0d",
@@ -251,6 +251,186 @@
       "retrieved_at": "2026-09-24T22:06:56+08:00",
       "used_by": [
         "多氟多2026-09-24基本面分析"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261022-dcbebd2e",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261022",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613679.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261022_2026_正式披露_1225613679.pdf",
+      "sha256": "dcbebd2e470314cace6bfe0c5c486ec644f9c9cc98cc53dc3982665dae8ee54a",
+      "bytes": 533155,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T13:05:17+08:00",
+      "used_by": [
+        "多氟多_002407_基本面分析_20261213_130515.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261105-8eff332a",
+      "title": "关于控股股东的一致行动人部分股份解质押的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261105",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-05/1225656756.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261105_期间待核验_正式披露_1225656756.pdf",
+      "sha256": "8eff332ac1b68b74a4400ccb196e0d64ba456c8ecd4594cdea0d955c28444ae7",
+      "bytes": 57723,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T13:05:18+08:00",
+      "used_by": [
+        "多氟多_002407_基本面分析_20261213_130515.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261106-fc5dd70d",
+      "title": "关于部分募集资金投资项目新增实施地点的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261106",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225658978.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261106_期间待核验_正式披露_1225658978.pdf",
+      "sha256": "fc5dd70dc32c59f4594336c4a583164b1ffc9e6283fa84fe85231579afa10c9f",
+      "bytes": 83300,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T13:05:18+08:00",
+      "used_by": [
+        "多氟多_002407_基本面分析_20261213_130515.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-2df1d168",
+      "title": "关于向控股子公司增资暨关联交易的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714875.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_期间待核验_正式披露_1225714875.pdf",
+      "sha256": "2df1d1682e534962668f75237b7b47e6f27aea85bc8bc97e18c7f598f6602d67",
+      "bytes": 104551,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T13:05:19+08:00",
+      "used_by": [
+        "多氟多_002407_基本面分析_20261213_130515.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-b9de867b",
+      "title": "关于召开2026年第二次临时股东会的通知",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714877.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_2026_正式披露_1225714877.pdf",
+      "sha256": "b9de867b25286f1c77defdd8c47283b98d343df23e6a55329341bd7288307ec8",
+      "bytes": 119749,
+      "pages": 6,
+      "retrieved_at": "2026-12-13T13:05:20+08:00",
+      "used_by": [
+        "多氟多_002407_基本面分析_20261213_130515.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-1cf60a57",
+      "title": "关于2027年度公司对外提供担保额度预计的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714878.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_2027_正式披露_1225714878.pdf",
+      "sha256": "1cf60a57c8f665d784bda291ff886785ce8e8569e7830fb312bedd713ee4947a",
+      "bytes": 141258,
+      "pages": 7,
+      "retrieved_at": "2026-12-13T13:05:20+08:00",
+      "used_by": [
+        "多氟多_002407_基本面分析_20261213_130515.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-7776ae5c",
+      "title": "关于调整2026年度日常关联交易额度及2027年度日常关联交易预计的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714879.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_2026_正式披露_1225714879.pdf",
+      "sha256": "7776ae5ccc257bcff38af9a630be27df452f9e3a670a6a64f1b2e96ca06015f3",
+      "bytes": 157346,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T13:05:21+08:00",
+      "used_by": [
+        "多氟多_002407_基本面分析_20261213_130515.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-869a2591",
+      "title": "关于续聘2026年度财务审计和内部控制审计机构的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714882.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_2026_正式披露_1225714882.pdf",
+      "sha256": "869a2591cca350b6a7b80874256962a561bfdcc3536761dc6bb388a27ef13f13",
+      "bytes": 148811,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T13:05:21+08:00",
+      "used_by": [
+        "多氟多_002407_基本面分析_20261213_130515.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251023-df2f9b90",
+      "title": "2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-23/1224724297.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251023_2025Q3_第三季度报告_1224724297.pdf",
+      "sha256": "df2f9b90f9c8e9ea178328b65d1b2cca050b7d5d3a68375e1502be8e78e64893",
+      "bytes": 533002,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T13:05:23+08:00",
+      "used_by": [
+        "多氟多_002407_基本面分析_20261213_130515.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261027-855fe31f",
+      "title": "新宙邦2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627130.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_1225627130.pdf",
+      "sha256": "855fe31fa538338b753aaebcac34857a3f6df5d52f6a41664c92f5ef7351c91a",
+      "bytes": 226202,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T13:05:24+08:00",
+      "used_by": [
+        "多氟多_002407_基本面分析_20261213_130515.md"
       ],
       "status": "已归档"
     }
