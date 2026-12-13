@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-04T10:15:53+08:00",
+  "updated_at": "2026-12-13T18:37:12+08:00",
   "sources": [
     {
       "source_id": "SRC-20260324-7f1431d6",
@@ -182,6 +182,114 @@
       ],
       "status": "已归档",
       "date_override": "20250728"
+    },
+    {
+      "source_id": "SRC-20261027-ec659697",
+      "title": "2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225624435.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261027_2026Q3_第三季度报告_1225624435.pdf",
+      "sha256": "ec659697d4a095ec6a4940a5e583c3be6c19ae345915fad78f1001707d281608",
+      "bytes": 236799,
+      "pages": 15,
+      "retrieved_at": "2026-12-13T18:37:11+08:00",
+      "used_by": [
+        "药明康德_603259_基本面分析_20261213_183633.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251027-7fdceafc",
+      "title": "2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251027",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224737987.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251027_2025Q3_第三季度报告_1224737987.pdf",
+      "sha256": "7fdceafcab53e1f67d20bfb508b280234570e9bd6ca1fa4733b63ce8b7336aef",
+      "bytes": 263908,
+      "pages": 24,
+      "retrieved_at": "2026-12-13T18:37:12+08:00",
+      "used_by": [
+        "药明康德_603259_基本面分析_20261213_183633.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261117-b28ecd6b",
+      "title": "自愿性公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261117",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225674874.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261117_期间待核验_正式披露_1225674874.pdf",
+      "sha256": "b28ecd6b0568a75b14690bc6828f99dc20d5fe07810b8cded2598d9f85500ae6",
+      "bytes": 70540,
+      "pages": 1,
+      "retrieved_at": "2026-12-13T18:37:12+08:00",
+      "used_by": [
+        "药明康德_603259_基本面分析_20261213_183633.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261110-db6dfede",
+      "title": "自愿性公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261110",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225664660.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261110_期间待核验_正式披露_1225664660.pdf",
+      "sha256": "db6dfedeab4f7889bf67f689fc1f3ffd5965b82a2464701d27fe01815281000e",
+      "bytes": 70710,
+      "pages": 1,
+      "retrieved_at": "2026-12-13T18:37:12+08:00",
+      "used_by": [
+        "药明康德_603259_基本面分析_20261213_183633.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261205-607a38da",
+      "title": "关于2026年A股员工持股计划非交易过户完成的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225707872.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_2026_正式披露_1225707872.pdf",
+      "sha256": "607a38da0e1d552c2ff26c87c4a97a68ad04b30546f2acc0b357b0ee2ae4d891",
+      "bytes": 99091,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T18:37:12+08:00",
+      "used_by": [
+        "药明康德_603259_基本面分析_20261213_183633.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261205-e5d017b9",
+      "title": "H股公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708569.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_期间待核验_正式披露_1225708569.pdf",
+      "sha256": "e5d017b9798bfa9e0835af5366d7373d7a874eaa4077e657f3c2f7e489761d88",
+      "bytes": 482185,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T18:37:12+08:00",
+      "used_by": [
+        "药明康德_603259_基本面分析_20261213_183633.md"
+      ],
+      "status": "已归档"
     }
   ]
 }
