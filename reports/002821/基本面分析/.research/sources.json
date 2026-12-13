@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-07-15T12:17:44+08:00",
+  "updated_at": "2026-12-13T19:08:15+08:00",
   "sources": [
     {
       "source_id": "SRC-20260331-1cc23f41",
@@ -16,7 +16,8 @@
       "pages": null,
       "retrieved_at": "2026-07-15T12:04:13+08:00",
       "used_by": [
-        "2026-07-15首次基线报告"
+        "2026-07-15首次基线报告",
+        "凯莱英_002821_基本面分析_20261213_190756.md"
       ],
       "status": "已归档"
     },
@@ -34,7 +35,8 @@
       "pages": null,
       "retrieved_at": "2026-07-15T12:04:14+08:00",
       "used_by": [
-        "2026-07-15首次基线报告"
+        "2026-07-15首次基线报告",
+        "凯莱英_002821_基本面分析_20261213_190756.md"
       ],
       "status": "已归档"
     },
@@ -52,7 +54,8 @@
       "pages": null,
       "retrieved_at": "2026-07-15T12:04:14+08:00",
       "used_by": [
-        "2026-07-15首次基线报告"
+        "2026-07-15首次基线报告",
+        "凯莱英_002821_基本面分析_20261213_190756.md"
       ],
       "status": "已归档"
     },
@@ -70,7 +73,8 @@
       "pages": null,
       "retrieved_at": "2026-07-15T12:04:15+08:00",
       "used_by": [
-        "2026-07-15首次基线报告"
+        "2026-07-15首次基线报告",
+        "凯莱英_002821_基本面分析_20261213_190756.md"
       ],
       "status": "已归档"
     },
@@ -88,7 +92,8 @@
       "pages": null,
       "retrieved_at": "2026-07-15T12:04:15+08:00",
       "used_by": [
-        "2026-07-15首次基线报告"
+        "2026-07-15首次基线报告",
+        "凯莱英_002821_基本面分析_20261213_190756.md"
       ],
       "status": "已归档"
     },
@@ -161,6 +166,150 @@
       "retrieved_at": "2026-07-15T12:13:30+08:00",
       "used_by": [
         "2026-07-15首次基线报告"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-0c30d204",
+      "title": "关于开展外汇衍生品交易业务的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714608.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_期间待核验_正式披露_1225714608.pdf",
+      "sha256": "0c30d20487a5fa7467eaefd0f1351d7271e1a897390b240a23e89dc13ea3ba09",
+      "bytes": 150344,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T19:04:21+08:00",
+      "used_by": [
+        "凯莱英_002821_基本面分析_20261213_190756.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261209-d7c07986",
+      "title": "关于与天津经济技术开发区管理委员会签署合作备忘录的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261209",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714606.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261209_期间待核验_正式披露_1225714606.pdf",
+      "sha256": "d7c07986ee4bd44d2e8a23e122fa0c190f8f1374063fca96ab984639f1a09223",
+      "bytes": 161026,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T19:04:21+08:00",
+      "used_by": [
+        "凯莱英_002821_基本面分析_20261213_190756.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261203-702fc654",
+      "title": "关于回购公司股份进展的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261203",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702672.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261203_期间待核验_正式披露_1225702672.pdf",
+      "sha256": "702fc654e3b21581b1cc8c56ce02edffa21bb91a19ac6c9821b6446e317c2382",
+      "bytes": 104056,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T19:04:21+08:00",
+      "used_by": [
+        "凯莱英_002821_基本面分析_20261213_190756.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261023-a86e1414",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615621.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261023_2026_正式披露_1225615621.pdf",
+      "sha256": "a86e14141210d792fd6aefe1dcd4889547f2080aaab97ee74ba6d3c68b6c9222",
+      "bytes": 743025,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T19:04:21+08:00",
+      "used_by": [
+        "凯莱英_002821_基本面分析_20261213_190756.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260924-a385ca18",
+      "title": "2026年A股限制性股票激励计划首次授予部分登记完成公告（回购股份）",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260924",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225582447.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260924_2026_正式披露_1225582447.pdf",
+      "sha256": "a385ca18af3e5049c8e699bef53cd5164de8ff5f7eeed76156713106de2b3af9",
+      "bytes": 194376,
+      "pages": 9,
+      "retrieved_at": "2026-12-13T19:04:22+08:00",
+      "used_by": [
+        "凯莱英_002821_基本面分析_20261213_190756.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260924-fe30eee8",
+      "title": "2026年A股限制性股票激励计划首次授予部分登记完成公告（定向增发）",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260924",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225579943.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260924_2026_正式披露_1225579943.pdf",
+      "sha256": "fe30eee83dc6e8311acc0ba1b5a09d6051ca5ce35aa301da39f2fea4702a7ce9",
+      "bytes": 185533,
+      "pages": 8,
+      "retrieved_at": "2026-12-13T19:04:22+08:00",
+      "used_by": [
+        "凯莱英_002821_基本面分析_20261213_190756.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260825-919e0a27",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260825",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225496302.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260825_2026H1_半年度报告_1225496302.pdf",
+      "sha256": "919e0a278cf0e6c214844180691cfbabcc35895559e1d83001b31c84802507ab",
+      "bytes": 4212220,
+      "pages": 130,
+      "retrieved_at": "2026-12-13T19:04:23+08:00",
+      "used_by": [
+        "凯莱英_002821_基本面分析_20261213_190756.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251031-a6ff5e46",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224770104.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251031_2025_正式披露_1224770104.pdf",
+      "sha256": "a6ff5e468c204ecd384659d51898eed687f00455bddc5a1baafea90ceee26f95",
+      "bytes": 725285,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T19:04:23+08:00",
+      "used_by": [
+        "凯莱英_002821_基本面分析_20261213_190756.md"
       ],
       "status": "已归档"
     }
