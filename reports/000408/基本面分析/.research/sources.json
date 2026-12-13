@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-08T17:33:19+08:00",
+  "updated_at": "2026-12-13T12:06:55+08:00",
   "sources": [
     {
       "source_id": "SRC-20260707-8cab962c",
@@ -125,6 +125,276 @@
         "藏格矿业_000408_基本面分析_20260808_增量更新",
         "藏格矿业_000408_基本面分析_20260808_173138.md",
         "藏格矿业_000408_基本面分析_20260808_173258.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261017-32424b32",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261017",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225608840.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261017_2026_正式披露_1225608840.pdf",
+      "sha256": "32424b32801fc1f83bfa5dcdf86c67d2b62f744e081e9230bc789ae8378e47ed",
+      "bytes": 420006,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T12:02:07+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260811-ec07c022",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260811",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225466935.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260811_2026H1_半年度报告_1225466935.pdf",
+      "sha256": "ec07c0221bf1edb3b73eb1ad9ed28a997b41598d798fa31a9264e650c07449dc",
+      "bytes": 23848854,
+      "pages": 150,
+      "retrieved_at": "2026-12-13T12:02:18+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261031-4aecf156",
+      "title": "关于藏格创投继续签署《表决权放弃承诺函》的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225647384.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261031_期间待核验_正式披露_1225647384.pdf",
+      "sha256": "4aecf1568923ba7add9f027de5683466ad51f181eb329a5bc72b964f90327569",
+      "bytes": 111699,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T12:02:18+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261008-bbc4e469",
+      "title": "关于收到参股公司巨龙铜业现金分红的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261008",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-08/1225591661.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261008_期间待核验_正式披露_1225591661.pdf",
+      "sha256": "bbc4e4696c430d80e0665e8242590a53285c4a2a144a27ce5e6b8aedffefa2e7",
+      "bytes": 90308,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T12:02:19+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260922-64ca669d",
+      "title": "关于对外投资设立控股公司及收购Kanga Potash92%股权的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260922",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575158.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260922_期间待核验_正式披露_1225575158.pdf",
+      "sha256": "64ca669d8adf33bc10959ac6bcc2eef19d30c5c27fb0340baeacdd51fa7b8f52",
+      "bytes": 127184,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T12:02:19+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260918-5571195d",
+      "title": "关于对外投资设立控股公司及收购Kanga Potash 92%股权的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260918",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-18/1225570881.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260918_期间待核验_正式披露_1225570881.pdf",
+      "sha256": "5571195d87271b39ef672fa1932cf41497a1238a07937ce4affc9840d6421215",
+      "bytes": 226311,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T12:02:20+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260912-2417a24d",
+      "title": "关于公司及子公司申请银行综合授信业务并提供担保的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260912",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225559826.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260912_期间待核验_正式披露_1225559826.pdf",
+      "sha256": "2417a24dc28d27ea943f3182b7ef6087a4d1ede3a72b75a12802dbd076481e55",
+      "bytes": 124265,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T12:02:21+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260908-01a6d93e",
+      "title": "关于持股5%以上股东及其一致行动人部分股份解除质押的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260908",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225550842.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260908_期间待核验_正式披露_1225550842.pdf",
+      "sha256": "01a6d93e95de782ffc2438130b31916271ba6ec12b8b470f0e4f849c8948b5f7",
+      "bytes": 103360,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T12:02:21+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260829-3cdfe06d",
+      "title": "关于持股5%以上股东部分股份被冻结的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260829",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529219.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260829_期间待核验_正式披露_1225529219.pdf",
+      "sha256": "3cdfe06d3b01dae086e5c87edad7116e3c514e1f5daae4b8455bdd16d2c03a72",
+      "bytes": 101409,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T12:02:22+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260828-a714b0ac",
+      "title": "2026年半年度权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "2026H1",
+      "published_date": "20260828",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225521733.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260828_2026H1_正式披露_1225521733.pdf",
+      "sha256": "a714b0ac5300c5dae61a0730a6060dfde57da7eb61a7410035387b326086c91a",
+      "bytes": 124010,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T12:02:23+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260811-d3aca514",
+      "title": "关于藏格矿业股份有限公司2026年度会计估计变更的专项报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260811",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225466944.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260811_2026_正式披露_1225466944.pdf",
+      "sha256": "d3aca514b3369e61eae667d13817ac2152b95a132c057c8b8a801e3a66fe5cb2",
+      "bytes": 2711525,
+      "pages": 10,
+      "retrieved_at": "2026-12-13T12:02:30+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261017-968fe140",
+      "title": "关于西藏藏青基金扩募并新增有限合伙人的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261017",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225608617.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261017_期间待核验_正式披露_1225608617.pdf",
+      "sha256": "968fe1401ab51a03c62c60439905f8ffc98bff370fb0f31651f57da23ba5c5d5",
+      "bytes": 179991,
+      "pages": 7,
+      "retrieved_at": "2026-12-13T12:02:30+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251017-782c6442",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251017",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-17/1224716827.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251017_2025_正式披露_1224716827.pdf",
+      "sha256": "782c644283b2176a540613879788d7538bd6814df349867826341159db32c82b",
+      "bytes": 513458,
+      "pages": 15,
+      "retrieved_at": "2026-12-13T12:03:11+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260811-234c1a14",
+      "title": "关于会计估计变更的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260811",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225466943.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260811_期间待核验_正式披露_1225466943.pdf",
+      "sha256": "234c1a149e4ca3768523653545c1bcbe21f5dc4b5e8c1fef8ec7d71eddd69f0d",
+      "bytes": 95823,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T12:03:11+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261028-53bd9eff",
+      "title": "关于西藏藏青基金完成变更备案的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630450.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_期间待核验_正式披露_1225630450.pdf",
+      "sha256": "53bd9effd7c072c26f4ebd9f173b92473913d5ed21d9329b3c072afcdfe2423f",
+      "bytes": 94535,
+      "pages": 1,
+      "retrieved_at": "2026-12-13T12:03:12+08:00",
+      "used_by": [
+        "藏格矿业_000408_基本面分析_20261213_120655.md"
       ],
       "status": "已归档"
     }
