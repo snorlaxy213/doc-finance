@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-13T13:16:44+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261203-bd7e4147",
+      "title": "关于为子公司提供担保的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261203",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702737.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261203_期间待核验_正式披露_1225702737.pdf",
+      "sha256": "bd7e4147762b2b57461cfcade2ca6d9da967715e98903a3490632606bb175145",
+      "bytes": 193875,
+      "pages": 3,
+      "retrieved_at": "2026-12-13T13:12:25+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261127-28c0886f",
+      "title": "关于控股股东部分股权质押的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261127",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225691356.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261127_期间待核验_正式披露_1225691356.pdf",
+      "sha256": "28c0886f7fb65ac13225e6f3a198c8a7bf5285bfebdf9faf038122ad21d6596a",
+      "bytes": 155477,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T13:12:26+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261024-eeaa649a",
+      "title": "关于部分限制性股票回购注销完成的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620072.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261024_期间待核验_正式披露_1225620072.pdf",
+      "sha256": "eeaa649a8e3152683fbd6edaffcdd390a30a68b75d57814885e18f88f476e393",
+      "bytes": 189687,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T13:12:26+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261017-9ee54772",
+      "title": "关于2026年前三季度计提资产减值准备的公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261017",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225608121.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261017_2026Q3_正式披露_1225608121.pdf",
+      "sha256": "9ee547722a6f82a12ffdea637d1e72bf08a11b2896349801754a7c1aba519d84",
+      "bytes": 170808,
+      "pages": 2,
+      "retrieved_at": "2026-12-13T13:12:27+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261017-f39a9ae5",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261017",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225608117.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261017_2026_正式披露_1225608117.pdf",
+      "sha256": "f39a9ae51eba8994099174db1ed5c064b258f6f15d372efd211288383ba00ff7",
+      "bytes": 218562,
+      "pages": 12,
+      "retrieved_at": "2026-12-13T13:12:27+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260826-935df618",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260826",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225503439.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260826_2026H1_半年度报告_1225503439.pdf",
+      "sha256": "935df618314744bb70a4525cf0e5d10a84f54cee96a94fa5bf3b341a446895ac",
+      "bytes": 935701,
+      "pages": 135,
+      "retrieved_at": "2026-12-13T13:12:28+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251029-5ab9a0b3",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-29/1224750761.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251029_2025_正式披露_1224750761.pdf",
+      "sha256": "5ab9a0b37144432682455ab8a0035741d08c33285c83404488e82832d89048a2",
+      "bytes": 204794,
+      "pages": 10,
+      "retrieved_at": "2026-12-13T13:12:29+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260428-51d62ebc",
+      "title": "2026年一季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260428",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225205617.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260428_2026_正式披露_1225205617.pdf",
+      "sha256": "51d62ebcc62de08d10a8350e16a7fde96589d79dd25f0d2f18166d8ba514861d",
+      "bytes": 185718,
+      "pages": 10,
+      "retrieved_at": "2026-12-13T13:12:30+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260428-5b84b007",
+      "title": "2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260428",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225205608.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260428_2025A_年度报告_1225205608.pdf",
+      "sha256": "5b84b007c7a0e3deee95e45a7b0cb7df89accec3f462525dadeeec7ebf1e29cb",
+      "bytes": 2954374,
+      "pages": 168,
+      "retrieved_at": "2026-12-13T13:12:37+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250428-5357cc1a",
+      "title": "2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250428",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-28/1223311878.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250428_2024A_年度报告_1223311878.pdf",
+      "sha256": "5357cc1a09eea07656962e704e5ad847e15dae02a1c47ccab706ca557502c5e8",
+      "bytes": 3473846,
+      "pages": 168,
+      "retrieved_at": "2026-12-13T13:12:46+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20240426-9f533767",
+      "title": "2023年年度报告",
+      "document_type": "年度报告",
+      "period": "2023A",
+      "published_date": "20240426",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2024-04-26/1219827732.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2024/20240426_2023A_年度报告_1219827732.pdf",
+      "sha256": "9f533767a5248713ddd793bb68c7a1994af909dd9710a31d8e59baaa5ad53e05",
+      "bytes": 4947443,
+      "pages": 175,
+      "retrieved_at": "2026-12-13T13:12:52+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260826-63218b23",
+      "title": "2026年度日常关联交易预计",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260826",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225503443.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260826_2026_正式披露_1225503443.pdf",
+      "sha256": "63218b2371bc9543961bff43c94171ea8bb1a391da8c8e70f0d8b8f666af4f29",
+      "bytes": 217642,
+      "pages": 4,
+      "retrieved_at": "2026-12-13T13:13:20+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261022-dcbebd2e",
+      "title": "多氟多2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261022",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225613679.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261022_2026_正式披露_1225613679.pdf",
+      "sha256": "dcbebd2e470314cace6bfe0c5c486ec644f9c9cc98cc53dc3982665dae8ee54a",
+      "bytes": 533155,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T13:14:43+08:00",
+      "used_by": [
+        "永太科技_002326_基本面分析_20261213_131629.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
