@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-07-27T17:42:32+08:00",
+  "updated_at": "2026-12-15T00:27:19+08:00",
   "sources": [
     {
       "source_id": "SRC-20260429-b56608f9",
@@ -13,10 +13,11 @@
       "local_path": "原始资料/2026/20260429_2025A_年度报告_2026042903341.pdf",
       "sha256": "b56608f91c63543ba9fb641ae2ff89e68d339350418a31bda88d28e583369f3c",
       "bytes": 2139378,
-      "pages": null,
+      "pages": 177,
       "retrieved_at": "2026-07-27T17:40:55+08:00",
       "used_by": [
-        "昭衍新药_603127_基本面分析_20260727_174036.md"
+        "昭衍新药_603127_基本面分析_20260727_174036.md",
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
       ],
       "status": "已归档"
     },
@@ -31,10 +32,11 @@
       "local_path": "原始资料/2025/20250429_2024A_年度报告_2025042903523.pdf",
       "sha256": "9ebee3d3646a65bd866245eba6fb25eab97ae8022257d6467d8aa58d78223b71",
       "bytes": 2071520,
-      "pages": null,
+      "pages": 189,
       "retrieved_at": "2026-07-27T17:40:58+08:00",
       "used_by": [
-        "昭衍新药_603127_基本面分析_20260727_174036.md"
+        "昭衍新药_603127_基本面分析_20260727_174036.md",
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
       ],
       "status": "已归档"
     },
@@ -49,10 +51,11 @@
       "local_path": "原始资料/2026/20260429_2026Q1_第一季度报告_2026042902973.pdf",
       "sha256": "16f47af31fa99c3a46f2092978294e5c2ded4dff89cbae6e0e1fe2760b559d18",
       "bytes": 151067,
-      "pages": null,
+      "pages": 20,
       "retrieved_at": "2026-07-27T17:41:00+08:00",
       "used_by": [
-        "昭衍新药_603127_基本面分析_20260727_174036.md"
+        "昭衍新药_603127_基本面分析_20260727_174036.md",
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
       ],
       "status": "已归档"
     },
@@ -67,10 +70,11 @@
       "local_path": "原始资料/2026/20260714_2026H1_业绩预告_2026071401040.pdf",
       "sha256": "1687d7d0fa1e28c41ba2decdfc86ff06fc773f95566cf8e9cfe739dd206c6bde",
       "bytes": 116091,
-      "pages": null,
+      "pages": 3,
       "retrieved_at": "2026-07-27T17:41:01+08:00",
       "used_by": [
-        "昭衍新药_603127_基本面分析_20260727_174036.md"
+        "昭衍新药_603127_基本面分析_20260727_174036.md",
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
       ],
       "status": "已归档"
     },
@@ -85,10 +89,11 @@
       "local_path": "原始资料/2026/20260123_2026_正式披露_2026012300699_c.pdf",
       "sha256": "17db56263d6e2337524aea7a48981b4efd63e59fcf4e0db179c3260ccf55b3e0",
       "bytes": 427022,
-      "pages": null,
+      "pages": 4,
       "retrieved_at": "2026-07-27T17:41:04+08:00",
       "used_by": [
-        "昭衍新药_603127_基本面分析_20260727_174036.md"
+        "昭衍新药_603127_基本面分析_20260727_174036.md",
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
       ],
       "status": "已归档"
     },
@@ -103,10 +108,11 @@
       "local_path": "原始资料/2026/20260622_2026_正式披露_2026062200758_c.pdf",
       "sha256": "fc31cde3340e885bed0eb96fb84a4672027547917186fc6ec41190894ee8dd29",
       "bytes": 454661,
-      "pages": null,
+      "pages": 5,
       "retrieved_at": "2026-07-27T17:41:06+08:00",
       "used_by": [
-        "昭衍新药_603127_基本面分析_20260727_174036.md"
+        "昭衍新药_603127_基本面分析_20260727_174036.md",
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
       ],
       "status": "已归档"
     },
@@ -121,10 +127,155 @@
       "local_path": "原始资料/2025/20250428_2025Q1_第一季度报告_2025042803563_c.pdf",
       "sha256": "ba40f07cdcb80ea209807859c72ad7c84b6b1b14122f39e886fb749942bf3ca9",
       "bytes": 980197,
-      "pages": null,
+      "pages": 21,
       "retrieved_at": "2026-07-27T17:42:32+08:00",
       "used_by": [
-        "昭衍新药_603127_基本面分析_20260727_174036.md"
+        "昭衍新药_603127_基本面分析_20260727_174036.md",
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261203-36afd5dc",
+      "title": "H股公告：11月月报表",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261203",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702480.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261203_期间待核验_正式披露_1225702480.pdf",
+      "sha256": "36afd5dcae46e63c1b61e28065b27f75e2bf8056203288c3afc3ad8ebc7db50f",
+      "bytes": 150216,
+      "pages": 11,
+      "retrieved_at": "2026-12-13T19:19:15+08:00",
+      "used_by": [
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261029-f2004e50",
+      "title": "昭衍新药2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634633.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261029_2026Q3_第三季度报告_1225634633.pdf",
+      "sha256": "f2004e500fc7916c0aa5805641af7ed5036ca68b7047bab19824ccde3541417e",
+      "bytes": 205343,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T19:19:15+08:00",
+      "used_by": [
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260924-050e45c0",
+      "title": "H股公告：须予披露交易进一步认购金融产品",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260924",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225578515.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260924_期间待核验_正式披露_1225578515.pdf",
+      "sha256": "050e45c0a6872e737c11ad59cf30ea8e5394b0f66bf3db62dba6c04ec8701632",
+      "bytes": 234121,
+      "pages": 9,
+      "retrieved_at": "2026-12-13T19:19:15+08:00",
+      "used_by": [
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260829-1776d24d",
+      "title": "H股公告：关连交易租赁协议",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260829",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526665.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260829_期间待核验_正式披露_1225526665.pdf",
+      "sha256": "1776d24d71743ffcc5d9b827d61a978059cb69cb1dbea47336058e7a8f290592",
+      "bytes": 256783,
+      "pages": 9,
+      "retrieved_at": "2026-12-13T19:19:16+08:00",
+      "used_by": [
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260829-aff5140a",
+      "title": "昭衍新药2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260829",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526391.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260829_2026H1_半年度报告_1225526391.pdf",
+      "sha256": "aff5140ad70f4f86039ecb281a8331cf9c7ea05bedc70bf033d786b22779f228",
+      "bytes": 1098296,
+      "pages": 166,
+      "retrieved_at": "2026-12-13T19:19:16+08:00",
+      "used_by": [
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260724-0b42b51c",
+      "title": "昭衍新药2026年A股限制性股票激励计划授予结果公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260724",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-07-24/1225438755.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260724_2026_正式披露_1225438755.pdf",
+      "sha256": "0b42b51cc6d0c0651081b682ecd21422c9129cc21338df924a4a7fae8538105a",
+      "bytes": 193712,
+      "pages": 5,
+      "retrieved_at": "2026-12-13T19:19:16+08:00",
+      "used_by": [
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251031-225d4d52",
+      "title": "昭衍新药2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224774871.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251031_2025Q3_第三季度报告_1224774871.pdf",
+      "sha256": "225d4d52fe7ca90346a686d7002a64c72386187e38007eab5ea49bf9f8ba9d6c",
+      "bytes": 201776,
+      "pages": 13,
+      "retrieved_at": "2026-12-13T19:19:17+08:00",
+      "used_by": [
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250827-7b312c2e",
+      "title": "昭衍新药2025年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2025H1",
+      "published_date": "20250827",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-08-27/1224583826.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250827_2025H1_半年度报告_1224583826.pdf",
+      "sha256": "7b312c2ee5140abdcf1a1746d040be069481a55847387730985800c69f154896",
+      "bytes": 1524500,
+      "pages": 165,
+      "retrieved_at": "2026-12-13T19:19:17+08:00",
+      "used_by": [
+        "昭衍新药_603127_基本面分析_20261215_002708.md"
       ],
       "status": "已归档"
     }
