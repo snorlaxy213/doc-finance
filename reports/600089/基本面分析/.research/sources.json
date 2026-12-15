@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-15T10:24:50+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261215-6e909eb0",
+      "title": "特变电工股份有限公司关于为控股公司提供担保的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261215",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225724658.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261215_期间待核验_正式披露_1225724658.pdf",
+      "sha256": "6e909eb0a1115bb260c929765b0104743153a72fadb3c50ddbf27c0cf9626430",
+      "bytes": 140623,
+      "pages": 6,
+      "retrieved_at": "2026-12-15T10:24:02+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261215-5b72dc03",
+      "title": "特变电工股份有限公司开展商品套期保值及外汇套期保值业务的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261215",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225724653.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261215_期间待核验_正式披露_1225724653.pdf",
+      "sha256": "5b72dc0323731af2af83fb424d8ef3f7c5d4c778d81e2d832e9cd9f067de2f38",
+      "bytes": 154718,
+      "pages": 6,
+      "retrieved_at": "2026-12-15T10:24:02+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261208-8744db51",
+      "title": "特变电工股份有限公司2026年第五次临时股东会决议公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261208",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225711661.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261208_2026_正式披露_1225711661.pdf",
+      "sha256": "8744db5117686b262b376a6c9f9259054f0bbd30325ef070533c77e1d23a3447",
+      "bytes": 93458,
+      "pages": 3,
+      "retrieved_at": "2026-12-15T10:24:03+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261121-cf11b357",
+      "title": "特变电工股份有限公司关于开展持有型不动产资产支持专项计划（机构间REIT）申报发行工作及相关授权事项的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261121",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225680937.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261121_期间待核验_正式披露_1225680937.pdf",
+      "sha256": "cf11b3570390f4a4d5cf749cde2a39f972b0e8471b566cc13d6e89b491935f2b",
+      "bytes": 143881,
+      "pages": 4,
+      "retrieved_at": "2026-12-15T10:24:03+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261121-59ce5dd3",
+      "title": "特变电工股份有限公司关于第一大股东名称变更的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261121",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225680926.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261121_期间待核验_正式披露_1225680926.pdf",
+      "sha256": "59ce5dd371160cab61f10da351068fabd4c0bb6bc2063fa209a5f849acfa8a65",
+      "bytes": 71344,
+      "pages": 1,
+      "retrieved_at": "2026-12-15T10:24:04+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261121-3ac9e050",
+      "title": "特变电工股份有限公司对外担保的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261121",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225680922.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261121_期间待核验_正式披露_1225680922.pdf",
+      "sha256": "3ac9e05085d4eac4f861e7612e38a6ff38285ef1117b9e19d189c411cdcfec4f",
+      "bytes": 141153,
+      "pages": 6,
+      "retrieved_at": "2026-12-15T10:24:04+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-4632fe36",
+      "title": "特变电工股份有限公司2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643203.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225643203.pdf",
+      "sha256": "4632fe3696b38a527bc30cf82c20065b3925e53deb0ffd50e4c5104e413fbb1d",
+      "bytes": 190083,
+      "pages": 20,
+      "retrieved_at": "2026-12-15T10:24:04+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-f7a40966",
+      "title": "特变电工股份有限公司关于2026年第三季度计提减值准备的公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643187.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_正式披露_1225643187.pdf",
+      "sha256": "f7a409666bd4db2ea13d790ebe21f5af226359907ceb72a5ec57ea73040b4e3d",
+      "bytes": 99084,
+      "pages": 3,
+      "retrieved_at": "2026-12-15T10:24:05+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261024-38ea62a8",
+      "title": "特变电工股份有限公司关于股东股票质押解除的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225619080.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261024_期间待核验_正式披露_1225619080.pdf",
+      "sha256": "38ea62a80b6b4b88fea7e277eabe0e0961b7815f15d60e9fb0718b3a058ffd1f",
+      "bytes": 86914,
+      "pages": 2,
+      "retrieved_at": "2026-12-15T10:24:05+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260822-f158db10",
+      "title": "特变电工股份有限公司2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260822",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225493638.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260822_2026H1_半年度报告_1225493638.pdf",
+      "sha256": "f158db10f765f4feb97df9d4026b032417336b90c3da19d8e560d4a349089ef4",
+      "bytes": 3407281,
+      "pages": 289,
+      "retrieved_at": "2026-12-15T10:24:07+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260630-6de6011f",
+      "title": "特变电工股份有限公司2025年年度权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20260630",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-06-30/1225396155.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260630_2025_正式披露_1225396155.pdf",
+      "sha256": "6de6011f71254a97c2c13ff01117dcbe8132f75ede462c14e9168f8a60cba7de",
+      "bytes": 121370,
+      "pages": 4,
+      "retrieved_at": "2026-12-15T10:24:07+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260430-f3d92853",
+      "title": "特变电工股份有限公司2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260430",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225255161.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260430_2026Q1_第一季度报告_1225255161.pdf",
+      "sha256": "f3d928539f5a11bca5d50b751984086556718d7d64a3b3831bb6dae980673c53",
+      "bytes": 185804,
+      "pages": 20,
+      "retrieved_at": "2026-12-15T10:24:07+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260416-84d08386",
+      "title": "特变电工股份有限公司2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260416",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-16/1225105816.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260416_2025A_年度报告_1225105816.pdf",
+      "sha256": "84d08386c5ad48875d48aeb32d611f75832ab0c6cef9d7fc15df1f3bec186c17",
+      "bytes": 4038937,
+      "pages": 387,
+      "retrieved_at": "2026-12-15T10:24:08+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251031-3e6f7c42",
+      "title": "特变电工股份有限公司2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251031",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224777106.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251031_2025Q3_第三季度报告_1224777106.pdf",
+      "sha256": "3e6f7c426160e19e5fbec91a0932c230bb2b2fde93e2c7644635450f70085f56",
+      "bytes": 217499,
+      "pages": 21,
+      "retrieved_at": "2026-12-15T10:24:09+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250422-3c3aa125",
+      "title": "特变电工股份有限公司2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250422",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-22/1223189910.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250422_2024A_年度报告_1223189910.pdf",
+      "sha256": "3c3aa125bf6fec062697228ba53832b3e3a2a400145bc639741ded96667c6b25",
+      "bytes": 2275047,
+      "pages": 399,
+      "retrieved_at": "2026-12-15T10:24:09+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261022-0748dedf",
+      "title": "河南平高电气股份有限公司2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261022",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225614399.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261022_2026Q3_第三季度报告_1225614399.pdf",
+      "sha256": "0748dedfd54c17ecbe729b8d0e4bf2c9f56d6b2db6911261a3761b298c491d82",
+      "bytes": 205776,
+      "pages": 11,
+      "retrieved_at": "2026-12-15T10:24:10+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261012-14a92691",
+      "title": "特变电工股份有限公司关于回购股份注销实施暨股份变动公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261012",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-12/1225600374.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261012_期间待核验_正式披露_1225600374.pdf",
+      "sha256": "14a92691568dab1a32836aaa4ccbb33b4bfc332ff7fe9b4a234dc380e05490eb",
+      "bytes": 100409,
+      "pages": 3,
+      "retrieved_at": "2026-12-15T10:24:50+08:00",
+      "used_by": [
+        "特变电工_600089_基本面分析_20261215_102804.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
