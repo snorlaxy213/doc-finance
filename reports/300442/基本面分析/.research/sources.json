@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-15T10:14:39+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261023-1547128b",
+      "title": "2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261023",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617368.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261023_2026_正式披露_1225617368.pdf",
+      "sha256": "1547128ba7695b52d79c62f6eb49f886bfacecb801a47322da0943209ba376aa",
+      "bytes": 212547,
+      "pages": 12,
+      "retrieved_at": "2026-12-15T10:14:34+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260828-53b580a1",
+      "title": "2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260828",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225521959.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260828_2026H1_半年度报告_1225521959.pdf",
+      "sha256": "53b580a1144d7f73feb43319e2224119a8618d9b9e34eccb9bdecf3f8e6dfab1",
+      "bytes": 1106588,
+      "pages": 150,
+      "retrieved_at": "2026-12-15T10:14:35+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260410-83350ce6",
+      "title": "2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260410",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225090821.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260410_2025A_年度报告_1225090821.pdf",
+      "sha256": "83350ce667699d2624240585bff0e30b7d2d7d63aff938365c02bee95efd201f",
+      "bytes": 1362652,
+      "pages": 186,
+      "retrieved_at": "2026-12-15T10:14:35+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260410-3483cde0",
+      "title": "2026年一季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20260410",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091386.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260410_2026_正式披露_1225091386.pdf",
+      "sha256": "3483cde03bd45420d95e80d96cb558c2ab71d98b20c233cd54f1e0e7ba32d8f1",
+      "bytes": 204862,
+      "pages": 11,
+      "retrieved_at": "2026-12-15T10:14:36+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251030-c8d86147",
+      "title": "2025年三季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20251030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-30/1224765882.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251030_2025_正式披露_1224765882.pdf",
+      "sha256": "c8d86147b84043873918366eb5590c83e92f9581e86203a86f05d15352a79a3c",
+      "bytes": 239505,
+      "pages": 14,
+      "retrieved_at": "2026-12-15T10:14:36+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250829-547e08d5",
+      "title": "2025年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2025H1",
+      "published_date": "20250829",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-08-29/1224612227.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250829_2025H1_半年度报告_1224612227.pdf",
+      "sha256": "547e08d54ddca8b3849fc8e4c9dc77e722d11788dbcf40c822194c1fa99797e9",
+      "bytes": 932744,
+      "pages": 135,
+      "retrieved_at": "2026-12-15T10:14:36+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250429-2156db87",
+      "title": "2025年一季度报告",
+      "document_type": "正式披露",
+      "period": "2025",
+      "published_date": "20250429",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223374679.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250429_2025_正式披露_1223374679.pdf",
+      "sha256": "2156db87a0c2cd66ce1b165aabdefc663da576a5f02d067feb8c10a79cf0849a",
+      "bytes": 445370,
+      "pages": 12,
+      "retrieved_at": "2026-12-15T10:14:36+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261210-02fca0b2",
+      "title": "关于财务负责人辞职暨聘任财务负责人的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261210",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717128.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261210_期间待核验_正式披露_1225717128.pdf",
+      "sha256": "02fca0b275c0a47454cad5087b1b4804e8ed5097b2d1bffa8226846ebcccb0ef",
+      "bytes": 123895,
+      "pages": 4,
+      "retrieved_at": "2026-12-15T10:14:37+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261210-946473f5",
+      "title": "关于2027年度日常关联交易预计的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20261210",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717127.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261210_2027_正式披露_1225717127.pdf",
+      "sha256": "946473f59ca7e86c4f1f898f8229998a8a5d952e47f5ad2040a32828fcd9af48",
+      "bytes": 206185,
+      "pages": 9,
+      "retrieved_at": "2026-12-15T10:14:37+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261210-05dc8566",
+      "title": "关于2027年度对外担保额度预计的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20261210",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717125.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261210_2027_正式披露_1225717125.pdf",
+      "sha256": "05dc8566b6f37eabc2e54d5785db983c939b9592a121d087dc25bb21e8794a0a",
+      "bytes": 254033,
+      "pages": 19,
+      "retrieved_at": "2026-12-15T10:14:37+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261210-80fcefac",
+      "title": "关于2027年度提供财务资助的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20261210",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717124.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261210_2027_正式披露_1225717124.pdf",
+      "sha256": "80fcefac9d92c99e8945609fa5cec7e5215922b470de261ed775930aabcad4c2",
+      "bytes": 339952,
+      "pages": 21,
+      "retrieved_at": "2026-12-15T10:14:37+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261210-17ad6e95",
+      "title": "关于控股股东增持股份取得专项贷款承诺书的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261210",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717121.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261210_期间待核验_正式披露_1225717121.pdf",
+      "sha256": "17ad6e9550019ae12906e052e255fac3abd6b2ed928729ea128c3fb4c1e0f2e4",
+      "bytes": 105983,
+      "pages": 2,
+      "retrieved_at": "2026-12-15T10:14:37+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261202-248a1a39",
+      "title": "关于收到深圳证券交易所《关于终止对润泽智算科技集团股份有限公司发行可转换公司债券购买资产并募集配套资金申请审核的决定》的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261202",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225704327.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261202_期间待核验_正式披露_1225704327.pdf",
+      "sha256": "248a1a398bd80c7bb6bc63ee9159c91290388c1b1b921b34358204c64c989ee7",
+      "bytes": 91625,
+      "pages": 2,
+      "retrieved_at": "2026-12-15T10:14:37+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261127-7c38fcea",
+      "title": "关于终止发行可转换公司债券购买资产并募集配套资金事项并撤回申请文件的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261127",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225694220.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261127_期间待核验_正式披露_1225694220.pdf",
+      "sha256": "7c38fcea86bc7baae84695c4c213868b288717db851c9a588030e41c01f0c756",
+      "bytes": 103939,
+      "pages": 4,
+      "retrieved_at": "2026-12-15T10:14:37+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261030-03707906",
+      "title": "奥飞数据2026年三季度报告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644400.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026_正式披露_1225644400.pdf",
+      "sha256": "0370790667850d517c3a1f3708f71756074b49397ec259e6cddce73fd09534b7",
+      "bytes": 448859,
+      "pages": 13,
+      "retrieved_at": "2026-12-15T10:14:38+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250424-cfbc634b",
+      "title": "2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250424",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-24/1223249829.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250424_2024A_年度报告_1223249829.pdf",
+      "sha256": "cfbc634b15fcdaf2b90a57f09699356dabc049873cc612567ec018e4c8e43537",
+      "bytes": 3249484,
+      "pages": 182,
+      "retrieved_at": "2026-12-15T10:14:39+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260922-4d6e382f",
+      "title": "关于特定股东减持计划期限届满的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20260922",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225577655.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260922_期间待核验_正式披露_1225577655.pdf",
+      "sha256": "4d6e382f0c920eb3e994b397dad7c848a722351452bfaa04efff5d247c54190d",
+      "bytes": 151228,
+      "pages": 3,
+      "retrieved_at": "2026-12-15T10:14:39+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260130-dc47b6c4",
+      "title": "2025年度业绩预告",
+      "document_type": "业绩预告",
+      "period": "2025",
+      "published_date": "20260130",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-01-30/1224959799.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260130_2025_业绩预告_1224959799.pdf",
+      "sha256": "dc47b6c43ae4df1e5cc0f084bafc8fa90baf37584ecb4c7bcc53bf57d7aa95c8",
+      "bytes": 126574,
+      "pages": 3,
+      "retrieved_at": "2026-12-15T10:14:39+08:00",
+      "used_by": [
+        "润泽科技_300442_基本面分析_20261215_102007.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
