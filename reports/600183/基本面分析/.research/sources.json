@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-15T10:06:17+08:00",
+  "sources": [
+    {
+      "source_id": "SRC-20261030-c2addfb9",
+      "title": "生益科技2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261030",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261030_2026Q3_第三季度报告_1225644504.pdf",
+      "sha256": "c2addfb9052f5d1e025e0b965ed8a3c5479e1ab7ccd156b022217d0a91cb8a80",
+      "bytes": 225752,
+      "pages": 17,
+      "retrieved_at": "2026-12-15T10:05:02+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260815-b65c0b08",
+      "title": "生益科技2026年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2026H1",
+      "published_date": "20260815",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475783.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260815_2026H1_半年度报告_1225475783.pdf",
+      "sha256": "b65c0b087906e08be536ed6466aee949664db5363b7da1cc985df77c7faeeb05",
+      "bytes": 1385653,
+      "pages": 187,
+      "retrieved_at": "2026-12-15T10:05:03+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260425-cf39d9c7",
+      "title": "生益科技2025年年度报告",
+      "document_type": "年度报告",
+      "period": "2025A",
+      "published_date": "20260425",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225195409.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260425_2025A_年度报告_1225195409.pdf",
+      "sha256": "cf39d9c7014358ef47ff0e38d3ae91cb9827c22432309b501165eafa95f00435",
+      "bytes": 1799800,
+      "pages": 235,
+      "retrieved_at": "2026-12-15T10:05:04+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260429-201cc8bb",
+      "title": "生益科技2026年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2026Q1",
+      "published_date": "20260429",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225230175.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260429_2026Q1_第一季度报告_1225230175.pdf",
+      "sha256": "201cc8bba65fe5d79614cc74b675c6510cef953db6cef92c803fd3ac60def877",
+      "bytes": 182362,
+      "pages": 17,
+      "retrieved_at": "2026-12-15T10:05:04+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261201-6e76b851",
+      "title": "生益科技股票交易异常波动公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261201",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225697759.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261201_期间待核验_正式披露_1225697759.pdf",
+      "sha256": "6e76b851e11cde02741fa7bbcb5448e8f5340c0c3c66a21172fbef01c474d556",
+      "bytes": 83306,
+      "pages": 3,
+      "retrieved_at": "2026-12-15T10:05:04+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261201-49432eb4",
+      "title": "生益科技关于预计2027年度日常关联交易的公告",
+      "document_type": "正式披露",
+      "period": "2027",
+      "published_date": "20261201",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225697756.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261201_2027_正式披露_1225697756.pdf",
+      "sha256": "49432eb445fdec682541aba6380f2f120ea91015d722268d476072ef89979dd8",
+      "bytes": 173861,
+      "pages": 9,
+      "retrieved_at": "2026-12-15T10:05:04+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261126-63c19833",
+      "title": "生益科技关于股份回购实施结果暨股份变动的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261126",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225688782.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261126_期间待核验_正式披露_1225688782.pdf",
+      "sha256": "63c19833edd56135c9c3d776f41745fd5b25c62ee57e2d1717b5b0da965f0ff6",
+      "bytes": 121168,
+      "pages": 3,
+      "retrieved_at": "2026-12-15T10:05:04+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261117-f24d6cd1",
+      "title": "生益科技关于湖南绿晟环保股份有限公司及其下属公司互相提供担保的进展公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261117",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225673675.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261117_期间待核验_正式披露_1225673675.pdf",
+      "sha256": "f24d6cd1ddf9fc72f539037d807c04cdfdbb5159306d365dbbf6e45b116e0487",
+      "bytes": 155646,
+      "pages": 5,
+      "retrieved_at": "2026-12-15T10:05:05+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251029-9fee0290",
+      "title": "生益科技2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251029",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-29/1224754863.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251029_2025Q3_第三季度报告_1224754863.pdf",
+      "sha256": "9fee029046c9f88836c67e4a289cc9b8b9a94c2d1ccdf6e687c2843aa15c789b",
+      "bytes": 212285,
+      "pages": 16,
+      "retrieved_at": "2026-12-15T10:05:05+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250816-c8b60bc7",
+      "title": "生益科技2025年半年度报告",
+      "document_type": "半年度报告",
+      "period": "2025H1",
+      "published_date": "20250816",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-08-16/1224499862.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250816_2025H1_半年度报告_1224499862.pdf",
+      "sha256": "c8b60bc7e939065f4de5270a2c138fcf662991b8fc172a50155fab44e0858ec4",
+      "bytes": 1188227,
+      "pages": 182,
+      "retrieved_at": "2026-12-15T10:05:05+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250429-d3a6f1ee",
+      "title": "生益科技2025年第一季度报告",
+      "document_type": "第一季度报告",
+      "period": "2025Q1",
+      "published_date": "20250429",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223383340.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250429_2025Q1_第一季度报告_1223383340.pdf",
+      "sha256": "d3a6f1ee47c72ff83ee6b1bf84dc1d00031aec01bb681618f48e010644a9a157",
+      "bytes": 176743,
+      "pages": 16,
+      "retrieved_at": "2026-12-15T10:05:05+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20250329-40f511c9",
+      "title": "生益科技2024年年度报告",
+      "document_type": "年度报告",
+      "period": "2024A",
+      "published_date": "20250329",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222952338.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20250329_2024A_年度报告_1222952338.pdf",
+      "sha256": "40f511c9a9f32fe67851a20d3d864bdd2810f6bb57e2db6ae4ccc11b4bcc5690",
+      "bytes": 1896423,
+      "pages": 260,
+      "retrieved_at": "2026-12-15T10:05:46+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261028-e76e8c31",
+      "title": "南亚新材2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261028",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630419.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261028_2026Q3_第三季度报告_1225630419.pdf",
+      "sha256": "e76e8c31937fce8afe0a6ef6554c65974c64d3a26e0707469023a4f033969377",
+      "bytes": 196470,
+      "pages": 12,
+      "retrieved_at": "2026-12-15T10:06:17+08:00",
+      "used_by": [
+        "生益科技_600183_基本面分析_20261215_100500.md"
+      ],
+      "status": "已归档"
+    }
+  ]
+}
