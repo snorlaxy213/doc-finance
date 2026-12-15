@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-16T09:34:32+08:00",
+  "updated_at": "2026-12-15T10:34:51+08:00",
   "sources": [
     {
       "source_id": "SRC-20260423-a57992ff",
@@ -223,6 +223,168 @@
       "retrieved_at": "2026-09-16T09:34:32+08:00",
       "used_by": [
         "20260916基本面分析"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261205-22c06a81",
+      "title": "爱玛科技关于向2026年限制性股票激励计划激励对象首次授予限制性股票的公告",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261205",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225709354.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261205_2026_正式披露_1225709354.pdf",
+      "sha256": "22c06a8155a3d9782a68d4c0b9fc953140d5975989890295bf166069373c05b4",
+      "bytes": 126758,
+      "pages": 7,
+      "retrieved_at": "2026-12-15T10:34:49+08:00",
+      "used_by": [
+        "爱玛科技_603529_基本面分析_20261215_103430.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261201-0ce64663",
+      "title": "爱玛科技关于2026年第三季度业绩说明会召开情况的公告",
+      "document_type": "正式披露",
+      "period": "2026Q3",
+      "published_date": "20261201",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225695506.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261201_2026Q3_正式披露_1225695506.pdf",
+      "sha256": "0ce64663902d72fb062f791ebc9c5340f57b3249c99f6bfe48a9ed6d2359c9d2",
+      "bytes": 101906,
+      "pages": 3,
+      "retrieved_at": "2026-12-15T10:34:50+08:00",
+      "used_by": [
+        "爱玛科技_603529_基本面分析_20261215_103430.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261118-74bea39a",
+      "title": "爱玛科技关于可转换公司债券募集资金投资项目结项暨节余募集资金永久补充流动资金的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261118",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225675628.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261118_期间待核验_正式披露_1225675628.pdf",
+      "sha256": "74bea39a5abb558d95019a5b9ef1de71b3d12b805d02e242f2372cc6de52b1ca",
+      "bytes": 117079,
+      "pages": 4,
+      "retrieved_at": "2026-12-15T10:34:50+08:00",
+      "used_by": [
+        "爱玛科技_603529_基本面分析_20261215_103430.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261107-397c756f",
+      "title": "爱玛科技2026年限制性股票激励计划实施考核管理办法",
+      "document_type": "正式披露",
+      "period": "2026",
+      "published_date": "20261107",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661386.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261107_2026_正式披露_1225661386.pdf",
+      "sha256": "397c756f55bd829af53f606bd961581f78e27ae79c5dd80aa6ef48ff11980642",
+      "bytes": 121648,
+      "pages": 4,
+      "retrieved_at": "2026-12-15T10:34:50+08:00",
+      "used_by": [
+        "爱玛科技_603529_基本面分析_20261215_103430.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261024-d83dad6e",
+      "title": "爱玛科技2026年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2026Q3",
+      "published_date": "20261024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620513.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261024_2026Q3_第三季度报告_1225620513.pdf",
+      "sha256": "d83dad6ed541bf4806dc3aef146de9056908246c928e2f5b3e590c46e29878b3",
+      "bytes": 186902,
+      "pages": 10,
+      "retrieved_at": "2026-12-15T10:34:50+08:00",
+      "used_by": [
+        "爱玛科技_603529_基本面分析_20261215_103430.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20261024-ffb7ef58",
+      "title": "爱玛科技关于部分限制性股票回购注销完成调整“爱玛转债”转股价格的公告",
+      "document_type": "正式披露",
+      "period": "期间待核验",
+      "published_date": "20261024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620510.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20261024_期间待核验_正式披露_1225620510.pdf",
+      "sha256": "ffb7ef587b92929e736142cb4f7f877cb6f8c41355b1a6fac3740a0de8cb8fc9",
+      "bytes": 77032,
+      "pages": 3,
+      "retrieved_at": "2026-12-15T10:34:50+08:00",
+      "used_by": [
+        "爱玛科技_603529_基本面分析_20261215_103430.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260922-5a7aad38",
+      "title": "爱玛科技关于2026年半年度业绩说明会召开情况的公告",
+      "document_type": "正式披露",
+      "period": "2026H1",
+      "published_date": "20260922",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225573817.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260922_2026H1_正式披露_1225573817.pdf",
+      "sha256": "5a7aad387c8f2728689b44246c1872aa10c2926b5eb174636526ed329f0b52f7",
+      "bytes": 108085,
+      "pages": 4,
+      "retrieved_at": "2026-12-15T10:34:51+08:00",
+      "used_by": [
+        "爱玛科技_603529_基本面分析_20261215_103430.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20260918-ada0034f",
+      "title": "爱玛科技2026年半年度权益分派实施公告",
+      "document_type": "正式披露",
+      "period": "2026H1",
+      "published_date": "20260918",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2026-09-18/1225570401.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2026/20260918_2026H1_正式披露_1225570401.pdf",
+      "sha256": "ada0034fd0fa19eac191ab7d83e61a1054a037bb4b1a4d8ccdb59a018d7420f5",
+      "bytes": 94984,
+      "pages": 5,
+      "retrieved_at": "2026-12-15T10:34:51+08:00",
+      "used_by": [
+        "爱玛科技_603529_基本面分析_20261215_103430.md"
+      ],
+      "status": "已归档"
+    },
+    {
+      "source_id": "SRC-20251024-2da59fc9",
+      "title": "爱玛科技2025年第三季度报告",
+      "document_type": "第三季度报告",
+      "period": "2025Q3",
+      "published_date": "20251024",
+      "official_url": "https://static.cninfo.com.cn/finalpage/2025-10-24/1224727512.PDF",
+      "alternate_urls": [],
+      "local_path": "原始资料/2025/20251024_2025Q3_第三季度报告_1224727512.pdf",
+      "sha256": "2da59fc92e6e2af66ee332de2bfb1fb09dcfde3a1a9ac821396d34cfc991e08a",
+      "bytes": 181989,
+      "pages": 10,
+      "retrieved_at": "2026-12-15T10:34:51+08:00",
+      "used_by": [
+        "爱玛科技_603529_基本面分析_20261215_103430.md"
       ],
       "status": "已归档"
     }
