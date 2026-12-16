@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苹果(AAPL)基本面分析</title>
+<style>
+:root{
+  --ink:#1a2433;
+  --ink-soft:#46546a;
+  --line:#d8dee7;
+  --line-soft:#eef1f5;
+  --bg:#ffffff;
+  --brand:#1f3a5f;
+  --brand-2:#3b5b85;
+  --brand-light:#eaf0f8;
+  --accent:#8a6d3b;
+  --up:#b73333;
+  --down:#2f7a52;
+  --warn:#a06a1f;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:#fff;
+  line-height:1.7;
+  font-size:14.5px;
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+}
+.page{max-width:1600px;margin:0 auto;padding:0 32px;}
+.masthead{
+  display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;
+  border-bottom:2px solid var(--brand);padding:24px 0 18px;
+}
+.masthead .m-left{min-width:280px;}
+.masthead .kode{font-size:12px;letter-spacing:.12em;color:var(--ink-soft);}
+.masthead h1{
+  font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC","Times New Roman",serif;
+  font-size:30px;font-weight:700;margin:6px 0 4px;color:var(--brand);letter-spacing:.5px;
+}
+.masthead .sub{font-size:13px;color:var(--ink-soft);}
+.masthead .meta{font-size:12.5px;color:var(--ink-soft);margin-top:12px;}
+.masthead .meta b{color:var(--ink);font-weight:600;}
+.masthead .m-stats{display:flex;gap:34px;flex-wrap:wrap;}
+.masthead .m-stats .ms-v{font-size:25px;font-weight:700;color:var(--brand);line-height:1;font-variant-numeric:tabular-nums;}
+.masthead .m-stats .ms-v span{font-size:13px;font-weight:500;color:var(--ink-soft);margin-left:2px;}
+.masthead .m-stats .ms-l{font-size:11.5px;color:var(--ink-soft);margin-top:5px;letter-spacing:.02em;}
+.verdict{
+  margin:16px 0 4px;border:1px solid #d8e2ef;border-left:4px solid var(--brand);
+  background:linear-gradient(135deg,#f7faff 0%,#fff 68%);border-radius:4px;padding:16px 20px;
+}
+.verdict-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-bottom:14px;}
+.verdict-head h2{margin:0;font-size:14px;letter-spacing:.1em;color:var(--brand);font-weight:700;}
+.verdict-headline{
+  margin:-2px 0 0;padding:10px 12px;border:1px solid #dfe7f1;border-radius:4px;
+  background:#fff;color:var(--ink);font-size:15px;font-weight:600;line-height:1.7;
+}
+.verdict-headline .label{display:block;margin-bottom:2px;color:var(--brand);font-size:11px;font-weight:700;letter-spacing:.1em;}
+.badges{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px;margin:0;}
+.badge{
+  display:inline-flex;align-items:center;gap:6px;font-size:12.5px;
+  padding:5px 11px;border-radius:999px;font-weight:600;line-height:1.4;
+}
+.badge .k{font-weight:500;opacity:.85;}
+.badge.fund{background:#fdecec;color:#9a2c2c;}
+.badge.qual{background:#eef3f8;color:#1f3a5f;}
+.badge.valu{background:#fdf3e3;color:#8a5a16;}
+.badge.fraud{background:#eef7f1;color:#2f6a48;}
+.verdict-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;}
+.verdict-grid .v-title{font-size:12.5px;font-weight:700;letter-spacing:.04em;margin-bottom:8px;padding-bottom:5px;border-bottom:1px solid var(--line);}
+.verdict-grid .v-title::before{content:"";display:inline-block;width:3px;height:12px;margin-right:7px;vertical-align:-1px;border-radius:2px;}
+.verdict-grid .v-up .v-title{color:var(--brand);}
+.verdict-grid .v-up .v-title::before{background:var(--brand);}
+.verdict-grid .v-risk .v-title{color:var(--warn);}
+.verdict-grid .v-risk .v-title::before{background:var(--warn);}
+.verdict-grid ul{margin:0;padding-left:18px;}
+.verdict-grid li{font-size:13.5px;margin:6px 0;line-height:1.65;}
+.note{
+  font-size:12px;color:var(--ink-soft);background:var(--line-soft);
+  padding:3px 8px;border-radius:3px;display:inline-block;
+}
+.verdict .note{display:block;margin-top:14px;}
+.kpis{
+  display:grid;grid-template-columns:repeat(6,1fr);gap:1px;margin:14px 0 0;
+  background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden;
+}
+.kpi{background:#fff;padding:13px 15px;min-width:0;}
+.kpi .kl{font-size:11.5px;color:var(--ink-soft);line-height:1.3;min-height:30px;}
+.kpi .kv{font-size:20px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;margin-top:5px;word-break:break-word;}
+.kpi .kv.up{color:var(--up);}
+.kpi .kv.down{color:var(--down);}
+.kpi .ks{font-size:11px;color:var(--ink-soft);margin-top:3px;font-variant-numeric:tabular-nums;}
+.forecast-panel{
+  margin:16px 0 6px;padding:18px 20px;border:1px solid #d8e2ef;border-left:4px solid var(--brand);
+  border-radius:4px;background:linear-gradient(135deg,#f7faff 0%,#fff 68%);
+}
+.forecast-panel.forecast-empty{padding:14px 18px;background:#fbfcfe;border-left-color:#a8b5c4;}
+.forecast-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap;}
+.forecast-kicker{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--brand);margin-bottom:5px;}
+.forecast-head h2{margin:0;font-size:18px;line-height:1.35;color:var(--ink);}
+.forecast-tags{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end;}
+.forecast-tag{display:inline-flex;padding:4px 9px;border-radius:999px;background:#eaf1f8;color:#294d73;font-size:11px;font-weight:600;}
+.forecast-tag.warn{background:#fff0dc;color:#8a5615;}
+.forecast-tag.neutral{background:#edf0f3;color:#5e6873;}
+.forecast-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px;}
+.forecast-card{background:#fff;border:1px solid #e0e7ef;border-radius:4px;padding:12px 14px;min-width:0;}
+.forecast-label{font-size:11px;color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.forecast-value{font-size:20px;font-weight:700;color:var(--brand);line-height:1.3;margin-top:4px;font-variant-numeric:tabular-nums;}
+.forecast-change{font-size:11.5px;color:var(--ink-soft);margin-top:4px;}
+.forecast-note{margin:11px 0 0!important;font-size:11px!important;color:var(--ink-soft)!important;}
+.layout{
+  display:grid;grid-template-columns:208px minmax(0,1fr);gap:36px;align-items:start;
+  padding:14px 0 0;
+}
+.sidebar{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto;padding:0 8px 0 0;}
+.sidebar::-webkit-scrollbar{width:6px;}
+.sidebar::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px;}
+.toc{position:static;background:transparent;border:none;margin:12px 0 16px;padding:0;}
+.toc .scroll{overflow:visible;white-space:normal;display:flex;flex-direction:column;gap:2px;}
+.toc a{
+  display:flex;align-items:center;gap:9px;
+  font-size:14px;line-height:1.25;color:var(--ink-soft);text-decoration:none;
+  padding:6px 8px;border-radius:5px;margin:0;border:1px solid transparent;
+}
+.toc a .toc-num{
+  flex:0 0 auto;font-family:"Times New Roman",serif;font-size:12px;font-weight:600;
+  color:var(--ink-soft);background:var(--line-soft);
+  width:22px;height:22px;border-radius:4px;font-variant-numeric:tabular-nums;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+.toc a:hover{background:var(--brand-light);color:var(--brand);}
+.toc a:hover .toc-num{background:#fff;color:var(--brand);}
+.toc a.active{background:var(--brand);color:#fff;font-weight:600;}
+.toc a.active .toc-num{background:rgba(255,255,255,.22);color:#fff;}
+.main{min-width:0;}
+section{padding:16px 0 8px;border-top:1px solid var(--line-soft);scroll-margin-top:64px;}
+section:first-of-type{border-top:none;padding-top:6px;}
+h2.sec{
+  font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif;
+  font-size:19px;color:var(--brand);margin:6px 0 12px;font-weight:700;
+  display:flex;align-items:baseline;gap:10px;
+}
+h2.sec .num{
+  font-family:"Times New Roman",serif;font-size:14px;color:#fff;background:var(--brand);
+  padding:2px 9px;border-radius:3px;letter-spacing:.05em;font-weight:600;flex:0 0 auto;
+}
+h3.sub{font-size:14.5px;color:var(--ink);margin:16px 0 6px;font-weight:700;}
+p{margin:8px 0;}
+ul,ol{margin:8px 0;padding-left:22px;}
+li{margin:4px 0;}
+strong{color:var(--ink);}
+.tbl-scroll{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:4px;}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums;}
+thead th{
+  background:#f3f6fa;color:var(--brand);font-weight:700;text-align:right;
+  padding:10px 12px;border-bottom:1.5px solid var(--brand);white-space:nowrap;
+  font-size:12.5px;letter-spacing:.02em;
+}
+thead th[scope=col]:first-child{text-align:left;}
+tbody td{padding:9px 12px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:normal;word-break:break-word;}
+tbody th[scope=row]{
+  text-align:left;color:var(--ink);font-weight:600;
+  padding:9px 12px;border-bottom:1px solid var(--line-soft);white-space:nowrap;font-size:13px;background:#fafbfd;
+}
+tbody tr:nth-child(even) td{background:#fafbfd;}
+tbody tr:hover td{background:var(--brand-light);}
+.up{color:var(--up);}
+.down{color:var(--down);}
+.muted{color:var(--ink-soft);}
+a{color:var(--brand-2);text-decoration:underline;text-underline-offset:2px;word-break:break-all;}
+a:hover{color:var(--brand);}
+.note-copy{
+  margin:20px 0;border:1px solid var(--line);border-left:4px solid var(--accent);
+  background:#fbfcfe;border-radius:4px;padding:14px 16px;
+}
+.note-copy h2{margin:0 0 10px;font-size:13px;letter-spacing:.1em;color:var(--brand);font-weight:700;}
+pre{
+  margin:10px 0;padding:12px 14px;background:#f7f9fc;border:1px solid var(--line-soft);
+  border-radius:4px;overflow:auto;color:var(--ink);font-size:12.5px;line-height:1.6;
+}
+code{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;}
+footer{
+  margin-top:22px;border-top:2px solid var(--brand);padding:14px 0 30px;
+  font-size:11.5px;color:var(--ink-soft);line-height:1.7;font-variant-numeric:tabular-nums;
+}
+footer .disclaimer{background:var(--line-soft);padding:8px 12px;border-radius:3px;margin-bottom:8px;}
+@media (max-width:1100px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:0;}
+  .sidebar{position:static;max-height:none;overflow:visible;padding:0;}
+  .toc{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);
+    border-bottom:1px solid var(--line);margin:0 -32px 16px;padding:10px 32px;}
+  .toc .scroll{overflow-x:auto;white-space:nowrap;flex-direction:row;}
+  .toc a{display:inline-flex;white-space:nowrap;border-left:none;border:1px solid transparent;padding:3px 9px;margin:2px;}
+  .toc a.active{border-left:none;background:var(--brand);color:#fff;}
+}
+@media (max-width:760px){
+  .verdict-grid{grid-template-columns:1fr;}
+  .kpis{grid-template-columns:repeat(3,1fr);}
+  .forecast-grid{grid-template-columns:1fr;}
+  .page{padding:0 18px;}
+  .toc{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px;}
+  .masthead .m-stats{gap:22px;}
+}
+@media (max-width:460px){.kpis{grid-template-columns:repeat(2,1fr);}}
+@media print{
+  body{background:#fff;font-size:10.5px;}
+  .page{max-width:none;padding:0;}
+  .layout{grid-template-columns:1fr;}
+  .sidebar{position:static;max-height:none;overflow:visible;}
+  .toc{position:static;border:none;padding:0;margin:0 0 8px;}
+  .toc .scroll{overflow:visible;display:block;}
+  .toc a{font-size:10px;padding:1px 5px;display:inline-flex;}
+  .toc a.active{background:transparent;color:var(--ink);}
+  section{break-inside:avoid;padding-top:10px;}
+  table{font-size:9.5px;}
+  thead{display:table-header-group;}
+  tbody tr{break-inside:avoid;}
+  .badge{border:1px solid #ccc;}
+  .note-copy,.tbl-scroll,.kpis,.verdict,.forecast-panel{break-inside:avoid;}
+  footer{break-inside:avoid;}
+  a{color:var(--ink);text-decoration:none;}
+  .kpi{border:1px solid #ccc;}
+}
+
+/* New-report layout: compact decision card, source-backed SVG charts, and auditable detail tables. */
+
+
+.financial-visuals{margin:14px 0 0;padding:0;border:none;border-left:none;border-radius:0;background:none;}.visuals-head{display:none;}.chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}.chart-card{min-width:0;padding:13px 14px;border:1px solid #dfe7ef;border-radius:4px;background:#fff;}.chart-card h3{margin:0 0 8px;font-size:13px;color:var(--ink);}.chart-body{overflow-x:auto;}.chart-svg{display:block;width:100%;min-width:500px;height:auto;}.chart-svg .chart-axis{stroke:#aebdcd;stroke-width:1;}.chart-svg .chart-grid{stroke:#e4eaf1;stroke-width:1;}.chart-svg .chart-unit,.chart-svg .chart-legend,.chart-svg .chart-label,.chart-svg .chart-series-label{fill:#566579;font-size:12px;}.chart-svg .chart-value{fill:#1a2433;font-size:11px;font-weight:600;}.chart-svg .chart-track{fill:#edf2f7;}.chart-empty{min-height:130px;display:flex;align-items:center;justify-content:center;padding:18px;border:1px dashed #bdc9d6;border-radius:3px;background:#fbfcfe;color:var(--ink-soft);text-align:center;font-size:12px;}.chart-meta{margin:8px 0 0!important;color:var(--ink-soft);font-size:11px!important;line-height:1.65;}
+details.detail-table{margin:10px 0;border:1px solid var(--line);border-radius:4px;background:#fff;}details.detail-table>summary{cursor:pointer;padding:10px 12px;color:var(--brand);font-size:12.5px;font-weight:700;list-style:none;}details.detail-table>summary::-webkit-details-marker{display:none;}details.detail-table>summary::before{content:"+";display:inline-flex;width:18px;height:18px;margin-right:7px;align-items:center;justify-content:center;border-radius:50%;background:var(--brand-light);vertical-align:-3px;}details.detail-table[open]>summary::before{content:"−";}details.detail-table .tbl-scroll{margin:0;border:0;border-top:1px solid var(--line);border-radius:0;}
+.scope-ref{font-size:.68em;font-weight:700;line-height:1;vertical-align:super}.scope-ref a{color:var(--brand);text-decoration:none;word-break:normal}.scope-link{color:var(--brand);font-weight:700;text-decoration:none;word-break:normal}.scope-notes{margin-top:28px;border-top:2px solid var(--brand);background:#fbfcfe}.scope-notes>summary{cursor:pointer;padding:16px 4px;color:var(--ink);font-size:18px;font-weight:700;list-style:none}.scope-notes>summary::-webkit-details-marker{display:none}.scope-notes>summary::before{content:"+";display:inline-flex;width:22px;height:22px;margin-right:9px;align-items:center;justify-content:center;border-radius:50%;background:var(--brand-light);color:var(--brand);font-size:14px;vertical-align:1px}.scope-notes[open]>summary::before{content:"−"}.scope-notes-body{padding:0 4px 16px}.scope-note-list{margin:12px 0 0;padding:0;list-style:none;counter-reset:scope-note}.scope-note-list>li{position:relative;margin:0;padding:14px 14px 14px 48px;border-top:1px solid var(--line);counter-increment:scope-note;color:var(--ink-soft);font-size:13px;line-height:1.8}.scope-note-list>li:first-child{border-top:0}.scope-note-list>li::before{content:"[" counter(scope-note) "]";position:absolute;left:8px;top:14px;color:var(--brand);font-weight:700}.scope-note-list strong{color:var(--ink)}.scope-back{margin-left:5px;color:var(--brand);font-size:11px;text-decoration:none;word-break:normal}.scope-limit{margin:16px 8px 0;padding:14px 16px;border-left:3px solid #aebdcd;background:#f5f7fa}.scope-limit h3{margin:0 0 8px;font-size:13px}.scope-limit ul{margin:0;padding-left:18px}.scope-limit li{color:var(--ink-soft);font-size:12px;line-height:1.75}
+.risk-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 16px}.risk-card{padding:14px;border:1px solid var(--line);border-top:3px solid #4e8b6d;border-radius:4px;background:#fff}.risk-card.attention{border-top-color:#c18a2e;background:#fffaf0}.risk-card.alert{border-top-color:#b73333;background:#fff5f5}.risk-card.unverified{border-top-color:#aebdcd;background:#f7f8fa}.risk-card .risk-label{color:var(--ink-soft);font-size:11px}.risk-card .risk-value{margin-top:5px;color:var(--ink);font-size:18px;font-weight:700}.risk-card .risk-note{margin-top:4px;color:var(--ink-soft);font-size:11px;line-height:1.55}.risk-chip{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap}.risk-chip::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}.risk-chip.normal{background:#eaf5ef;color:#2f7654}.risk-chip.attention{background:#fff2d8;color:#94620c}.risk-chip.alert{background:#fdecec;color:#a22f2f}.risk-chip.unverified{background:#eef1f5;color:#687789}.risk-matrix thead th,.risk-matrix tbody td{text-align:left}.risk-matrix td:last-child{font-weight:600}.risk-conclusion{margin:16px 0 0;padding:17px 18px;border:1px solid #ead8b6;border-left:4px solid #c18a2e;border-radius:4px;background:#fffaf0}.risk-conclusion-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.risk-conclusion h3{margin:0;font-size:15px}.risk-conclusion .risk-grade{color:#94620c;font-size:20px;font-weight:800}.risk-counts{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.risk-counts span{padding:5px 9px;border:1px solid #ead8b6;border-radius:3px;background:#fff;font-size:11px}.risk-conclusion p{margin:8px 0 0!important;font-size:13px!important;line-height:1.8!important}@media(max-width:860px){.risk-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.risk-overview{grid-template-columns:1fr}}
+@media (max-width:920px){.decision-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.chart-grid{grid-template-columns:1fr;}}@media (max-width:560px){.decision-grid{grid-template-columns:1fr;}.financial-visuals{padding:15px 14px;}.chart-card{padding:11px;}}@media print{.financial-visuals,.decision-card,details.detail-table{break-inside:avoid;}details.detail-table>summary{display:none;}details.detail-table .tbl-scroll{display:block;}}
+/* detail-table 默认展开：隐藏折叠手柄，保留块级容器样式 */
+details.detail-table>summary{display:none;}
+details.detail-table{margin-top:0;}
+details.detail-table .tbl-scroll{border-top:0;}
+
+
+.summary-evidence-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 22px}.summary-evidence-card{min-width:0;padding:16px;border:1px solid var(--line);border-top:3px solid var(--brand);border-radius:4px;background:#f8fafc}.summary-evidence-card h4{margin:6px 0 10px;font-size:17px;color:var(--ink)}.summary-evidence{font-size:13px;line-height:1.7}.summary-evidence-card p{font-size:12px!important;line-height:1.7!important;color:var(--ink-soft);margin:8px 0 0!important}.summary-change-matrix th,.summary-change-matrix td{text-align:left!important}.investment-conclusion{margin:14px 0;padding:18px;border:1px solid var(--line);border-left:4px solid #aebdcd;border-radius:4px;background:#f7f8fa}.investment-conclusion.normal{border-left-color:#4e8b6d;background:#f4faf6}.investment-conclusion.attention{border-left-color:#c18a2e;background:#fffaf0}.investment-conclusion.alert{border-left-color:#b73333;background:#fff5f5}.investment-meta{margin-top:8px;font-size:11px;color:var(--ink-soft)}.investment-basis{font-size:13px!important;line-height:1.8!important;margin:12px 0!important}.investment-conditions{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid var(--line);padding-top:12px}.investment-conditions h4{font-size:13px;margin:0 0 8px;color:var(--brand)}.investment-conditions ul{padding-left:18px;margin:0}.investment-conditions li{font-size:13px;line-height:1.8;margin:0 0 7px}.investment-conditions p{font-size:13px!important;line-height:1.8!important;margin:0!important}.summary-evidence-card,.investment-conclusion{overflow-wrap:anywhere}@media(max-width:760px){.summary-evidence-grid,.investment-conditions{grid-template-columns:1fr}.investment-conditions{gap:16px}}@media print{.summary-evidence-card,.investment-conclusion{break-inside:avoid}}
+
+/* 头部速览面板：结论、关键指标与财务趋势合并为统一整体 */
+.overview-panel{
+  margin:16px 0 4px;border:1px solid #d8e2ef;border-left:4px solid var(--brand);
+  background:linear-gradient(135deg,#f7faff 0%,#fff 68%);border-radius:4px;padding:18px 20px;
+}
+.overview-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;}
+.overview-head h2{margin:0;font-size:14px;letter-spacing:.1em;color:var(--brand);font-weight:700;}
+.overview-head .badges{justify-content:flex-end;}
+.overview-headline{
+  margin:12px 0 0;padding:10px 12px;border:1px solid #dfe7f1;border-radius:4px;
+  background:#fff;color:var(--ink);font-size:15px;font-weight:600;line-height:1.7;
+}
+.overview-headline .label{display:block;margin-bottom:2px;color:var(--brand);font-size:11px;font-weight:700;letter-spacing:.1em;}
+.overview-divider{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line-soft);}
+.overview-label{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--brand);}
+.overview-hint{float:right;font-size:11px;font-weight:400;letter-spacing:0;color:var(--ink-soft);}
+@media (max-width:760px){.overview-hint{float:none;display:block;margin-top:2px;}}
+@media print{.overview-panel{break-inside:avoid;}}
+
+/* 第4节 公司与行业：业务布局速览卡片 */
+.biz-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 16px;}
+.biz-card{padding:14px;border:1px solid var(--line);border-top:3px solid var(--brand);border-radius:4px;background:#fff;}
+.biz-card.biz-warn{border-top-color:#c18a2e;background:#fffaf0;}
+.biz-card .biz-label{color:var(--ink-soft);font-size:11px;}
+.biz-card .biz-value{margin-top:5px;color:var(--ink);font-size:16px;font-weight:700;line-height:1.4;}
+.biz-card .biz-note{margin-top:4px;color:var(--ink-soft);font-size:11px;line-height:1.55;}
+@media(max-width:860px){.biz-overview{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:520px){.biz-overview{grid-template-columns:1fr;}}
+@media print{.biz-card{break-inside:avoid;}}
+
+/* 第6节 财务质量验证：指标速览卡片 */
+.fin-quality{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:14px 0 16px;}
+.fq-card{padding:14px;border:1px solid var(--line);border-top:3px solid #aebdcd;border-radius:4px;background:#fff;}
+.fq-card.fq-normal{border-top-color:#4e8b6d;background:#f4faf6;}
+.fq-card.fq-attention{border-top-color:#c18a2e;background:#fffaf0;}
+.fq-card.fq-alert{border-top-color:#b73333;background:#fff5f5;}
+.fq-card .fq-label{color:var(--ink-soft);font-size:11px;}
+.fq-card .fq-value{margin-top:5px;color:var(--ink);font-size:18px;font-weight:700;}
+.fq-card .fq-note{margin-top:4px;color:var(--ink-soft);font-size:11px;line-height:1.55;}
+@media(max-width:1100px){.fin-quality{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:860px){.fin-quality{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:520px){.fin-quality{grid-template-columns:1fr;}}
+@media print{.fq-card{break-inside:avoid;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <div class="m-left">
+      <div class="kode">AAPL · NASDAQ · 基本面分析</div>
+      <h1>苹果 · 基本面分析</h1>
+      <div class="sub">基本面、财务质量、估值与风险初筛</div>
+      <div class="meta">报告日期 <b>2026-12-15</b> · 生成时间 <b>2026-12-15 00:40</b> · <a class="scope-link" href="#scope-notes">数据口径、来源与限制</a></div>
+    </div>
+    <div class="m-stats">
+      <div><div class="ms-v">338.65 美元</div><div class="ms-l">收盘价</div></div>
+<div><div class="ms-v">49213.23 亿美元</div><div class="ms-l">总市值</div></div>
+<div><div class="ms-v">37.71 倍</div><div class="ms-l">PE</div></div>
+<div><div class="ms-v">43.90 倍</div><div class="ms-l">PB</div></div>
+    </div>
+  </header>
+
+  <section class="overview-panel" aria-label="结论速览">
+    <div class="overview-head">
+      <h2>结论速览</h2>
+      <div class="badges">
+        <span class="badge fund"><span class="k">基本面</span> 强</span>
+<span class="badge qual"><span class="k">财务质量</span> 良好</span>
+<span class="badge valu"><span class="k">估值</span> 偏高</span>
+<span class="badge fraud"><span class="k">造假风险初筛</span> 低</span>
+      </div>
+    </div>
+    <div class="overview-headline"><span class="label">一句话结论</span>iPhone 拉动七成收入增量，但库存猛增，现价要求盈利持续高速增长。</div>
+
+    <div class="overview-divider">
+      <p class="overview-label">关键指标 · FY26 Q4</p>
+      <div class="kpis" aria-label="关键指标速览">
+        <div class="kpi"><div class="kl">FY26 Q4归母净利</div><div class="kv">307.11</div><div class="ks">归母净利润</div></div>
+<div class="kpi"><div class="kl">2026A扣非净利</div><div class="kv">—</div><div class="ks">扣非归母净利润</div></div>
+<div class="kpi"><div class="kl">FY26 Q4毛利率</div><div class="kv">47.89%</div><div class="ks">毛利率</div></div>
+<div class="kpi"><div class="kl">FY26 Q4经营现金流</div><div class="kv">281.01</div><div class="ks">经营现金流净额</div></div>
+<div class="kpi"><div class="kl">2026A存货</div><div class="kv">145.41</div><div class="ks">存货</div></div>
+      </div>
+    </div>
+
+    <div class="overview-divider">
+      <p class="overview-label">财务趋势<span class="overview-hint">图表展示趋势；原始明细表格保留在对应章节，直接展开呈现。</span></p>
+<div class="chart-grid"><article class="chart-card"><h3>经营规模与利润趋势</h3><div class="chart-body"><svg class="chart-svg" viewBox="0 0 720 290" role="img" aria-label="经营规模与利润趋势柱状图"><line x1="44" x2="702" y1="242.0" y2="242.0" class="chart-axis"/><text x="44" y="22" class="chart-unit">单位：亿美元</text><rect x="44" y="29" width="10" height="10" rx="2" fill="#1f5d8f"/><text x="59" y="38" class="chart-legend">营业收入</text><rect x="182" y="29" width="10" height="10" rx="2" fill="#b65c3b"/><text x="197" y="38" class="chart-legend">归母净利润</text><text x="153.7" y="274" text-anchor="middle" class="chart-label">2024A</text><rect x="139.7" y="85.2" width="26.0" height="156.8" rx="2" fill="#1f5d8f"/><text x="152.7" y="80.2" text-anchor="middle" class="chart-value">3910.35</text><rect x="167.7" y="204.4" width="26.0" height="37.6" rx="2" fill="#b65c3b"/><text x="180.7" y="199.4" text-anchor="middle" class="chart-value">937.36</text><text x="373.0" y="274" text-anchor="middle" class="chart-label">2025A</text><rect x="359.0" y="75.1" width="26.0" height="166.9" rx="2" fill="#1f5d8f"/><text x="372.0" y="70.1" text-anchor="middle" class="chart-value">4161.61</text><rect x="387.0" y="197.1" width="26.0" height="44.9" rx="2" fill="#b65c3b"/><text x="400.0" y="192.1" text-anchor="middle" class="chart-value">1120.1</text><text x="592.3" y="274" text-anchor="middle" class="chart-label">2026A</text><rect x="578.3" y="50.0" width="26.0" height="192.0" rx="2" fill="#1f5d8f"/><text x="591.3" y="45.0" text-anchor="middle" class="chart-value">4788.34</text><rect x="606.3" y="189.0" width="26.0" height="53.0" rx="2" fill="#b65c3b"/><text x="619.3" y="184.0" text-anchor="middle" class="chart-value">1321.75</text></svg></div><p class="chart-meta"><b>数据期间：</b>2024A / 2025A / 2026A <sup class="scope-ref" id="ref-financial-1"><a href="#scope-financial" aria-label="查看数据口径注释 3">[3]</a></sup></p></article><article class="chart-card"><h3>盈利与现金质量趋势</h3><div class="chart-body"><svg class="chart-svg quality-svg" viewBox="0 0 720 238" role="img" aria-label="盈利与现金质量趋势图"><text x="8" y="36.0" class="chart-series-label">毛利率</text><line x1="126" x2="702" y1="62.0" y2="62.0" class="chart-grid"/><polyline fill="none" stroke="#1f5d8f" stroke-width="3" points="126.0,62.0 414.0,52.0 702.0,25.0"/><circle cx="126.0" cy="62.0" r="4" fill="#1f5d8f"/><text x="126.0" y="54.0" text-anchor="middle" class="chart-value">46.2</text><circle cx="414.0" cy="52.0" r="4" fill="#1f5d8f"/><text x="414.0" y="44.0" text-anchor="middle" class="chart-value">46.9</text><circle cx="702.0" cy="25.0" r="4" fill="#1f5d8f"/><text x="702.0" y="17.0" text-anchor="middle" class="chart-value">48.8</text><text x="8" y="100.0" class="chart-series-label">ROE</text><line x1="126" x2="702" y1="126.0" y2="126.0" class="chart-grid"/><polyline fill="none" stroke="#b65c3b" stroke-width="3" points="126.0,106.8 414.0,89.0 702.0,126.0"/><circle cx="126.0" cy="106.8" r="4" fill="#b65c3b"/><text x="126.0" y="98.8" text-anchor="middle" class="chart-value">157.4</text><circle cx="414.0" cy="89.0" r="4" fill="#b65c3b"/><text x="414.0" y="81.0" text-anchor="middle" class="chart-value">171.4</text><circle cx="702.0" cy="126.0" r="4" fill="#b65c3b"/><text x="702.0" y="118.0" text-anchor="middle" class="chart-value">142.3</text><text x="8" y="164.0" class="chart-series-label">经营现金流/净利润</text><line x1="126" x2="702" y1="190.0" y2="190.0" class="chart-grid"/><polyline fill="none" stroke="#427a62" stroke-width="3" points="126.0,153.0 414.0,190.0 702.0,175.8"/><circle cx="126.0" cy="153.0" r="4" fill="#427a62"/><text x="126.0" y="145.0" text-anchor="middle" class="chart-value">1.26</text><text x="126.0" y="230" text-anchor="middle" class="chart-label">2024A</text><circle cx="414.0" cy="190.0" r="4" fill="#427a62"/><text x="414.0" y="182.0" text-anchor="middle" class="chart-value">1</text><text x="414.0" y="230" text-anchor="middle" class="chart-label">2025A</text><circle cx="702.0" cy="175.8" r="4" fill="#427a62"/><text x="702.0" y="167.8" text-anchor="middle" class="chart-value">1.1</text><text x="702.0" y="230" text-anchor="middle" class="chart-label">2026A</text></svg></div><p class="chart-meta"><b>数据期间：</b>2024A / 2025A / 2026A <sup class="scope-ref" id="ref-financial-2"><a href="#scope-financial" aria-label="查看数据口径注释 3">[3]</a></sup></p></article></div>
+    </div>
+  </section>
+
+
+
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="toc" aria-label="目录">
+        <div class="scroll" id="toc-scroll">
+          <a href="#s1"><span class="toc-num">01</span>核心财务指标</a>
+<a href="#s2"><span class="toc-num">02</span>近两年财报趋势与业务结构</a>
+<a href="#s3"><span class="toc-num">03</span>结论摘要</a>
+<a href="#s4"><span class="toc-num">04</span>公司与行业</a>
+<a href="#s5"><span class="toc-num">05</span>订单与需求验证</a>
+<a href="#s6"><span class="toc-num">06</span>财务质量验证</a>
+<a href="#s7"><span class="toc-num">07</span>股东与机构</a>
+<a href="#s8"><span class="toc-num">08</span>估值与同行对比</a>
+<a href="#s9"><span class="toc-num">09</span>风险、治理与会计质量</a>
+<a href="#s10"><span class="toc-num">10</span>后续跟踪清单</a>
+        </div>
+      </nav>
+    </aside>
+    <main class="main">
+      <section id="s1">
+<h2 class="sec"><span class="num">01</span>核心财务指标</h2>
+<h3 class="sub">1.1 当前估值快照<sup class="scope-ref" id="ref-market-1"><a href="#scope-market" aria-label="查看数据口径注释 1">[1]</a></sup></h3>
+<p>2026-12-15 上海时间。除每股金额为美元外，财务金额均为亿美元。财年按苹果口径，FY2026 截至 2026-09-26。</p>
+<details class="detail-table" open><summary>查看原始财务明细</summary><div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">项目</th>
+<th scope="col">最新数据</th>
+<th scope="col">解读</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">收盘价</th>
+<td>338.65 美元</td>
+<td>2026-12-11 美东未复权，14 日尚未收盘</td>
+</tr>
+<tr>
+<th scope="row">总市值</th>
+<td>49213.23 亿美元</td>
+<td>按 10 月 23 日流通在外 145.32182 亿股估算，后续回购有误差</td>
+</tr>
+<tr>
+<th scope="row">流通市值</th>
+<td>未核验</td>
+<td>自由流通股另计</td>
+</tr>
+<tr>
+<th scope="row">PE</th>
+<td>37.71 倍</td>
+<td>TTM 稀释 EPS 8.98</td>
+</tr>
+<tr>
+<th scope="row">PB</th>
+<td>43.90 倍</td>
+<td>回购压低账面权益</td>
+</tr>
+<tr>
+<th scope="row">PS</th>
+<td>10.28 倍</td>
+<td class="up">收入增长放缓时依赖利润率</td>
+</tr>
+<tr>
+<th scope="row">股息率</th>
+<td>0.32%</td>
+<td>季息 0.27 美元简单年化</td>
+</tr>
+</tbody></table></div></details>
+<h3 class="sub">1.2 最新财务预报与质量解读<sup class="scope-ref" id="ref-forecast-1"><a href="#scope-forecast" aria-label="查看数据口径注释 2">[2]</a></sup></h3>
+<p>2026-11-16 至 12-15 检索 Apple Newsroom 和 EDGAR，未检出新增正式盈警、业绩预告或修订。SEC 批量索引访问受限，无法保证穷尽。无可据以倒推单季净利的累计区间。</p>
+<p>11 月 2 日业绩会在窗口外。管理层预计 FY27 首季收入同比增 7%—10%，服务增 8%—9%，综合毛利率 45%—46%。假设关税政策稳定、宏观环境不恶化。以上年同期收入推算本季收入 1538.19—1581.32，毛利约 692.19—727.41，低端几乎与去年 692.31 持平。内存涨价可能消耗收入增量，不能据此推断净利同步增长。</p>
+<h3 class="sub">1.3 已披露当年期间财报<sup class="scope-ref" id="ref-financial-3"><a href="#scope-financial" aria-label="查看数据口径注释 3">[3]</a></sup></h3>
+<details class="detail-table" open><summary>查看原始财务明细</summary><div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">指标</th>
+<th scope="col">FY26 Q1</th>
+<th scope="col">FY26 Q2</th>
+<th scope="col">FY26 Q3</th>
+<th scope="col">FY26 Q4</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">营业收入</th>
+<td>1437.56</td>
+<td>1111.84</td>
+<td>1094.17</td>
+<td>1144.77</td>
+</tr>
+<tr>
+<th scope="row">收入同比</th>
+<td>15.65%</td>
+<td>16.59%</td>
+<td>16.36%</td>
+<td>11.72%</td>
+</tr>
+<tr>
+<th scope="row">归母净利润</th>
+<td>420.97</td>
+<td>295.78</td>
+<td>297.89</td>
+<td>307.11</td>
+</tr>
+<tr>
+<th scope="row">EPS</th>
+<td>2.84</td>
+<td>2.01</td>
+<td>2.02</td>
+<td>2.10</td>
+</tr>
+<tr>
+<th scope="row">毛利率</th>
+<td>48.16%</td>
+<td>49.27%</td>
+<td>50.06%</td>
+<td>47.89%</td>
+</tr>
+<tr>
+<th scope="row">经营现金流净额</th>
+<td>539.25</td>
+<td>287.02</td>
+<td>343.69</td>
+<td>281.01</td>
+</tr>
+<tr>
+<th scope="row">资本开支</th>
+<td>23.73</td>
+<td>19.71</td>
+<td>24.55</td>
+<td>22.42</td>
+</tr>
+</tbody></table></div></details>
+<p>第四季收入环比增 4.6%，净利同比增 11.8%、环比增 3.1%。剔除当季约 1 个百分点退款贡献，毛利率约 46.9%，略低于上年同期 47.18%。季度 EPS 分别计算，受加权股数及四舍五入影响。</p>
+<h3 class="sub">1.4 最近三年年度财报<sup class="scope-ref" id="ref-financial-4"><a href="#scope-financial" aria-label="查看数据口径注释 3">[3]</a></sup></h3>
+<details class="detail-table" open><summary>查看原始财务明细</summary><div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">指标</th>
+<th scope="col">2024A</th>
+<th scope="col">2025A</th>
+<th scope="col">2026A</th>
+<th scope="col">变化解读</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">营业收入</th>
+<td>3910.35</td>
+<td>4161.61</td>
+<td>4788.34</td>
+<td class="up">增速从 6.4% 提升至 15.1%</td>
+</tr>
+<tr>
+<th scope="row">归母净利润</th>
+<td>937.36</td>
+<td>1120.10</td>
+<td>1321.75</td>
+<td>同比增 18.0%</td>
+</tr>
+<tr>
+<th scope="row">扣非归母净利润</th>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>美国准则无同口径指标</td>
+</tr>
+<tr>
+<th scope="row">经营现金流净额</th>
+<td>1182.54</td>
+<td>1114.82</td>
+<td>1450.97</td>
+<td>营运资金波动明显</td>
+</tr>
+<tr>
+<th scope="row">经营现金流/净利润</th>
+<td>1.26</td>
+<td>1.00</td>
+<td>1.10</td>
+<td>FY25 未取整为 0.995</td>
+</tr>
+<tr>
+<th scope="row">自由现金流</th>
+<td>1088.07</td>
+<td>987.67</td>
+<td>1360.56</td>
+<td>经营净流入减购建固定资产</td>
+</tr>
+<tr>
+<th scope="row">EPS</th>
+<td>6.08</td>
+<td>7.46</td>
+<td>8.98</td>
+<td>稀释口径</td>
+</tr>
+<tr>
+<th scope="row">ROE</th>
+<td>157.4%</td>
+<td>171.4%</td>
+<td>142.3%</td>
+<td>期初期末平均权益，回购影响大</td>
+</tr>
+<tr>
+<th scope="row">毛利率</th>
+<td>46.2%</td>
+<td>46.9%</td>
+<td>48.8%</td>
+<td class="up">组合改善与退款</td>
+</tr>
+<tr>
+<th scope="row">净利率</th>
+<td>24.0%</td>
+<td>26.9%</td>
+<td>27.6%</td>
+<td>FY24 含欧洲税务影响</td>
+</tr>
+<tr>
+<th scope="row">资本开支</th>
+<td>94.47</td>
+<td>127.15</td>
+<td>90.41</td>
+<td>本年占收入 1.9%</td>
+</tr>
+<tr>
+<th scope="row">存货</th>
+<td>72.86</td>
+<td>57.18</td>
+<td>145.41</td>
+<td>同比增 154%</td>
+</tr>
+<tr>
+<th scope="row">应收账款</th>
+<td>334.10</td>
+<td>397.77</td>
+<td>438.17</td>
+<td>增幅低于收入</td>
+</tr>
+<tr>
+<th scope="row">总资产</th>
+<td>3649.80</td>
+<td>3592.41</td>
+<td>4045.48</td>
+<td>存货和无形资产扩张</td>
+</tr>
+<tr>
+<th scope="row">归母净资产</th>
+<td>569.50</td>
+<td>737.33</td>
+<td>1120.93</td>
+<td>增速快于净利</td>
+</tr>
+</tbody></table></div></details>
+</section>
+<section id="s2">
+<h2 class="sec"><span class="num">02</span>近两年财报趋势与业务结构</h2>
+<h3 class="sub">2.1 近两年财报趋势</h3>
+<p>FY26 收入增加 626.73，iPhone 贡献 445.12，约占增量 71%。大中华区收入从 643.77 升到 823.78，贡献全球增量约 29%。地区与品类相互重叠。研发费从 345.50 增至 457.65，吞掉新增毛利约 29%，营业利润仍增长 18.8%。</p>
+<h3 class="sub">2.2 分业务情况</h3>
+<details class="detail-table" open><summary>查看原始财务明细</summary><div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">业务</th>
+<th scope="col">FY25 收入</th>
+<th scope="col">FY26 收入</th>
+<th scope="col">FY26 占比</th>
+<th scope="col">同比</th>
+<th scope="col">盈利线索</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">iPhone</th>
+<td>2095.86</td>
+<td>2540.98</td>
+<td>53.1%</td>
+<td>21.2%</td>
+<td>换机与高端机型组合关键</td>
+</tr>
+<tr>
+<th scope="row">Mac</th>
+<td>337.08</td>
+<td>379.29</td>
+<td>7.9%</td>
+<td>12.5%</td>
+<td>Q4 增 23.7%</td>
+</tr>
+<tr>
+<th scope="row">iPad</th>
+<td>280.23</td>
+<td>279.29</td>
+<td>5.8%</td>
+<td class="down">-0.3%</td>
+<td class="down">Q4 同比下滑</td>
+</tr>
+<tr>
+<th scope="row">可穿戴、家居与配件</th>
+<td>356.86</td>
+<td>355.77</td>
+<td>7.4%</td>
+<td class="down">-0.3%</td>
+<td class="up">尚无全年增长</td>
+</tr>
+<tr>
+<th scope="row">服务</th>
+<td>1091.58</td>
+<td>1233.01</td>
+<td>25.8%</td>
+<td>13.0%</td>
+<td>毛利率从 75.4% 升至 76.2%</td>
+</tr>
+</tbody></table></div></details>
+<p>硬件整体毛利率从 36.8% 升至 39.3%，未披露各单品毛利率。服务贡献毛利 939.43，占比 40.2%。若服务毛利率单独下降 3 个百分点，按本年规模静态测算，毛利减少约 37，综合毛利率降低 0.77 个百分点。</p>
+</section>
+<section id="s3">
+<h2 class="sec"><span class="num">03</span>结论摘要</h2>
+<h3 class="sub">3.1 当前结论</h3>
+<div class="summary-evidence-grid"><article class="summary-evidence-card"><div class="risk-label">核心看点</div><h4>增长集中</h4><div class="summary-evidence">手机收入增 21.2%</div><p>第 2 节显示平板及配件暂难接力</p></article><article class="summary-evidence-card"><div class="risk-label">盈利兑现</div><h4>全年强、季末弱</h4><div class="summary-evidence">末季经营现金流仅为净利的 92%</div><p>第 6 节跟踪库存和应付回落</p></article><article class="summary-evidence-card"><div class="risk-label">估值约束</div><h4>依赖高倍数</h4><div class="summary-evidence">正常化 PE 38.4 倍</div><p>第 8 节基准回报略负</p></article></div>
+<h3 class="sub">3.2 与上次报告相比</h3>
+<div class="summary-change-matrix"><div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">项目</th>
+<th scope="col">上次</th>
+<th scope="col">本次</th>
+<th scope="col">状态</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">首次基线</th>
+<td class="muted">无</td>
+<td>记录 FY26 年报及 FY27 首季指引</td>
+<td>无旧假设或遗留事项</td>
+</tr>
+</tbody></table></div></div>
+<h3 class="sub">3.3 当前投资价值与介入条件</h3>
+<div class="investment-conclusion alert"><div class="risk-conclusion-head"><strong>当前投资价值</strong><span class="risk-chip alert">已透支</span></div><div class="investment-meta">338.65 美元，2026-12-11 · 未来 12—24 个月</div><p class="investment-basis"><strong>核心依据：</strong>第 8 节基准情景即使实现每股盈利年增 8%，两年含息回报仍约为负 2%。</p><div class="investment-conditions"><div><h4>介入条件</h4><ul><li>价格回到约 274 美元或以下，且基准盈利仍成立、库存增速回落至不高于收入增速、滚动四季经营现金流覆盖净利润。</li></ul></div><div><h4>推翻条件</h4><ul><li>连续两季毛利率低于 45% 或平台收费受限使服务毛利率持续低于 73%，应下修基准。若常态 EPS 年增超过 20% 且现金同步兑现，则重评现价。</li></ul></div></div></div>
+</section>
+<section id="s4">
+<h2 class="sec"><span class="num">04</span>公司与行业</h2>
+<p>苹果把设备、系统、应用分发和订阅连接起来。用户换机时能保留数据、已购内容与配件关系，降低转向 Android 的意愿。三星等高端厂商以硬件差异化竞争，中国本地品牌增加定价压力。高端机型占比上升能推高收入，即使销量不变。未核验同期终端份额、销量与平均单价，故不把收入增长直接解释成抢占份额。</p>
+<p>外包生产降低自有工厂投入，也使零部件涨价和供应集中直接影响毛利。服务增长有助缓冲，但全年的硬件成本若额外上升 2%，静态影响约 43，已超过服务毛利率提升 3 个百分点的增益。</p>
+</section>
+<section id="s5">
+<h2 class="sec"><span class="num">05</span>订单与需求验证</h2>
+<div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">证据</th>
+<th scope="col">能确认什么</th>
+<th scope="col">反证与限制</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">Q4 手机收入由 490.25 增至 575.83</th>
+<td class="up">已确认销售改善</td>
+<td>渠道进货早于用户激活</td>
+</tr>
+<tr>
+<th scope="row">Q4 服务收入由 287.50 增至 315.73</th>
+<td>同比增约 9.8%</td>
+<td>增速低于全年，续订与广告未拆分</td>
+</tr>
+<tr>
+<th scope="row">流动递延收入 96.36，上期 90.55</th>
+<td class="up">已收未确认部分增长约 6%</td>
+<td>不能代表全部订阅或设备订单</td>
+</tr>
+<tr>
+<th scope="row">制造采购承诺 897，其中 827 一年内应付</th>
+<td>供应端提前锁量</td>
+<td>若销量不及预期，备货占用现金</td>
+</tr>
+</tbody></table></div>
+<p><strong>需求改善，持续性待验。</strong> 消费电子零售缺乏可代表全公司的公开招标样本。客户订单余额、终端激活和渠道库存未核实，不把供应链备货传闻计入预测。</p>
+</section>
+<section id="s6">
+<h2 class="sec"><span class="num">06</span>财务质量验证</h2>
+<div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">项目</th>
+<th scope="col">FY26 证据</th>
+<th scope="col">判断</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">回款</th>
+<td class="up">应收增长 10.2%，供应商非贸易应收从 331.80 升至 398.96</td>
+<td>两类不可相加当销售赊账，销售收现未单列</td>
+</tr>
+<tr>
+<th scope="row">现金转换</th>
+<td class="up">Q4 经营净流入由 297.28 降至 281.01，净利却增长 11.8%</td>
+<td>全年现金充足，单季回款与备货需要拆解</td>
+</tr>
+<tr>
+<th scope="row">营运资金</th>
+<td>现金流表中存货消耗 89.05，应付贡献 121.71，其他流动及非流动负债贡献 137.03</td>
+<td>负债增加有时间差，不能把全年现金增速外推</td>
+</tr>
+<tr>
+<th scope="row">库存周转</th>
+<td>按硬件成本除平均存货，从约 29.7 次降至 21.3 次</td>
+<td class="up">提前锁料与滞销均能导致增长，观察节后折价和减值</td>
+</tr>
+<tr>
+<th scope="row">偿付</th>
+<td>现金及有价证券 1369.35，商业票据及长短债共 801.11，资产负债率 72.3%</td>
+<td>未扣租赁的净现金 568.24，但流动比率仅 1.02</td>
+</tr>
+<tr>
+<th scope="row">再投资</th>
+<td>折旧摊销 134.23，高于购建支出 90.41，无形资产净额由 110.93 增至 202.78</td>
+<td>摊销口径更广，不能据此认定设备投资不足</td>
+</tr>
+<tr>
+<th scope="row">分配</th>
+<td>现金回购 863.90、分红及等价物 157.21，合占自由现金流约 75%</td>
+<td>股份支付 137.89 已计入利润，回购部分用于抵消稀释</td>
+</tr>
+</tbody></table></div>
+<p>以市值计，自由现金流收益率约 2.76%。若仅消除本年应付账款增加的现金贡献，其他项目不变，收益率降至约 2.52%。这是单项敏感性测试。商誉、合同资产、预付款、在建工程及各项减值未取得统一独立拆分，未计算可比 ROIC。</p>
+</section>
+<section id="s7">
+<h2 class="sec"><span class="num">07</span>股东与机构</h2>
+<h3 class="sub">7.1 机构持仓与最新披露变动<sup class="scope-ref" id="ref-shareholder-1"><a href="#scope-shareholder" aria-label="查看数据口径注释 4">[4]</a></sup></h3>
+<div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">主体</th>
+<th scope="col">持股基准日</th>
+<th scope="col">股数</th>
+<th scope="col">比例</th>
+<th scope="col">变化判断</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">Vanguard Capital Management</th>
+<td>2026-03-31</td>
+<td>10.992 亿股</td>
+<td>7.48%</td>
+<td>4 月 29 日签署的 13G，申报主体独立核算</td>
+</tr>
+<tr>
+<th scope="row">其他机构</th>
+<td>未完整核验</td>
+<td>—</td>
+<td>—</td>
+<td>未汇总 9 月末全部 13F，无法判断净增减</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub">7.2 股东与治理判断</h3>
+<p>资产管理人的受益持股包含代客管理，独立投票权仅约 1.45 亿股。不能将其与原集团申报直接相减。未确认单一控制股东，前十集中度、内部人近期出售计划及质押跨度未完整核验。回购价格越高，同等现金减少的股数越少，应同时检查稀释股数和每股现金流。</p>
+</section>
+<section id="s8">
+<h2 class="sec"><span class="num">08</span>估值与同行对比</h2>
+<p>FY26 稀释 EPS 8.98 美元，减第三、四季退款贡献 0.11 和 0.05，得 <strong>8.82 美元</strong>。这是以季度披露近似调整的盈利基准，保留股份报酬及其他经营成本。按现价约 38.4 倍。</p>
+<p><a href="https://stockanalysis.com/stocks/aapl/financials/ratios/" target="_blank" rel="noopener">苹果历年财年末 PE</a> 在 FY22—26 依次为 24.22、27.60、36.95、33.85、37.66 倍。<a href="https://stockanalysis.com/stocks/msft/financials/ratios/" target="_blank" rel="noopener">微软</a> FY26 六月末为 20.72 倍，FY25 为 36.31 倍。微软企业订阅和云业务占重要地位，数据中心资本需求也更高。财年末日期不同，仅用于检验优质平台估值波动范围。</p>
+<p>用 FY28 盈利在 2028 年 12 月估值。假设每季股息维持 0.27 美元，八季共 2.16 美元，简化为期末收取，不计税费与再投资。10% 年化为研究回报假设。</p>
+<div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">情景</th>
+<th scope="col">盈利驱动假设</th>
+<th scope="col">EPS 年增</th>
+<th scope="col">FY28 EPS</th>
+<th scope="col">期末 PE</th>
+<th scope="col">期末股价</th>
+<th scope="col">两年含息回报</th>
+<th scope="col">折现值</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">承压</th>
+<td class="down">硬件涨价抑制销量，毛利下降抵消服务及回购贡献</td>
+<td>0%</td>
+<td>8.82</td>
+<td>26</td>
+<td>229.32</td>
+<td class="down">-31.6%</td>
+<td>191.31</td>
+</tr>
+<tr>
+<th scope="row">基准</th>
+<td>营收年增约 7%，净利率稳定，股数年降约 1%</td>
+<td>8%</td>
+<td>10.29</td>
+<td>32</td>
+<td>329.20</td>
+<td class="down">-2.2%</td>
+<td>273.86</td>
+</tr>
+<tr>
+<th scope="row">乐观</th>
+<td class="up">营收年增约 11%，利润率改善与回购再贡献约 3 个百分点</td>
+<td>14%</td>
+<td>11.46</td>
+<td>37</td>
+<td>424.11</td>
+<td class="up">+25.9%</td>
+<td>352.29</td>
+</tr>
+</tbody></table></div>
+<p>基准取首季收入指引下沿延伸两年，假设后续成本缓解。26 倍接近 FY22—23 水平，32 倍处于五年区间中部，37 倍要求市场继续给予近年高位溢价。各情景均为推算，未赋予概率。</p>
+<p>期末股价为 8.82 × (1 + 年增速)² × 期末 PE，折现值为含息终值除以 1.21。按 <strong>32 倍、年回报 10%</strong> 倒算，现价要求 FY28 EPS 达到 12.74 美元，年增约 <strong>20.2%</strong>。若仍给 37 倍，所需增速降至约 11.8%。因此高倍数延续是对偏贵判断最有力的反证。基准盈利下每变动一倍 PE，期末价值相差约 10.29 美元。</p>
+</section>
+<section id="s9">
+<h2 class="sec"><span class="num">09</span>风险、治理与会计质量</h2>
+<h3 class="sub">9.1 风险结论速览</h3>
+<p>经营与估值综合风险中高。先看内存采购与毛利，再看服务收费规则，两者可能同时冲击盈利和估值。</p>
+<h3 class="sub">9.2 风险核验矩阵</h3>
+<div class="tbl-scroll risk-matrix"><table><thead><tr><th scope="col">风险</th><th scope="col">已核验证据</th><th scope="col">影响及复查</th></tr></thead><tbody><tr><th scope="row">成本与需求</th><td>首季毛利指引低于上年，存货增幅远超销售</td><td>若连续两季低于 45%，下调盈利</td></tr><tr><th scope="row">竞争与渠道</th><td>大中华区收入同比增长约 28%，基数抬升</td><td>核对下一轮促销后收入和收款</td></tr><tr><th scope="row">监管诉讼</th><td>10-K Item 3 列示美国司法部反垄断诉讼及 Epic 外链禁令争议</td><td>诉请不等于定责，跟踪外部支付分流与服务毛利</td></tr><tr><th scope="row">海外分发</th><td><a href="https://australianapplenews.com/2026/12/08/apple-forced-to-allow-third-party-app-stores-in-australia/" target="_blank" rel="noopener">12 月 8 日澳洲报道</a>提及第三方商店开放</td><td>未独立复核当地命令全文，未计入确定损失</td></tr><tr><th scope="row">审计和治理</th><td>安永对年报出具无保留意见，关键审计事项涉及不确定税务立场</td><td>关注税务准备转回及现金缴纳；关联担保、资金占用及监管进展未逐笔排除</td></tr></tbody></table></div>
+<h3 class="sub">9.3 会计质量与财务造假风险初筛</h3>
+<p>年度经营现金覆盖盈利、销售应收增幅低于收入、审计意见正常，支持低风险初筛。反向证据是存货周转放慢、非贸易应收扩张和末季现金转换转弱。若未来库存与应收同步快于销售且经营现金持续落后，应复核收入截止、供应商结算和存货减值。公开报表不能验证每笔渠道交易的真实性。</p>
+</section>
+<section id="s10">
+<h2 class="sec"><span class="num">10</span>后续跟踪清单</h2>
+<div class="tbl-scroll">
+<table>
+<thead><tr>
+<th scope="col">事项</th>
+<th scope="col">当前基线</th>
+<th scope="col">复查窗口</th>
+<th scope="col">触发与处理</th>
+<th scope="col">状态</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">首季兑现</th>
+<td>指引收入增 7%—10%，毛利率 45%—46%</td>
+<td>FY27 Q1</td>
+<td>落在下沿以下则重算利润</td>
+<td>新增待核</td>
+</tr>
+<tr>
+<th scope="row">库存与现金</th>
+<td>存货 145.41，全年现金覆盖 1.10</td>
+<td>FY27 Q1—Q2</td>
+<td>存货增幅仍超销售且滚动覆盖低于 1，调低质量</td>
+<td>新增待核</td>
+</tr>
+<tr>
+<th scope="row">服务经济性</th>
+<td>毛利率 76.2%</td>
+<td>后续两季及裁决时</td>
+<td>持续低于 73% 则下调估值倍数</td>
+<td>新增待核</td>
+</tr>
+<tr>
+<th scope="row">股权治理</th>
+<td>机构披露不完整</td>
+<td>下期代理声明与 13G</td>
+<td>按同一申报主体核对变化</td>
+<td>新增待核</td>
+</tr>
+</tbody></table></div>
+</section>
+
+      <details id="scope-notes" class="scope-notes" aria-label="数据口径、来源与限制"><summary>数据口径、来源与限制</summary><div class="scope-notes-body"><p>正文仅保留会直接影响判断的限定词；完整的日期、统计定义、来源和适用边界统一列于此处。</p><ol class="scope-note-list"><li id="scope-market" value="1"><a href="https://stockanalysis.com/stocks/aapl/history/" target="_blank" rel="noopener">收盘记录</a>与<a href="https://finance.yahoo.com/quote/AAPL/history/" target="_blank" rel="noopener">Yahoo Finance</a>，股数见 10-K 封面。市值用期点股数，PE 用加权稀释股数。<a class="scope-back" href="#ref-market-1" aria-label="返回正文引用 1">↩</a></li><li id="scope-forecast" value="2"><a href="https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/" target="_blank" rel="noopener">第三季公告</a>、<a href="https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/" target="_blank" rel="noopener">第四季公告</a>、<a href="https://www.fool.com/earnings/call-transcripts/2026/11/02/apple-aapl-q4-2026-earnings-call-transcript/" target="_blank" rel="noopener">11 月 2 日业绩会记录</a>、<a href="https://www.sec.gov/edgar/browse/?CIK=320193" target="_blank" rel="noopener">SEC 披露入口</a>。<a class="scope-back" href="#ref-forecast-1" aria-label="返回正文引用 1">↩</a></li><li id="scope-financial" value="3"><a href="https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm" target="_blank" rel="noopener">FY26 10-K</a> Item 3、7、8 及<a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/2026/20261102_FY26Q4_%E8%B4%A2%E5%8A%A1%E6%8A%A5%E8%A1%A8_Apple.pdf">苹果第四季财务报表第 1—3 页</a>。季度与往年余额补充自<a href="https://stockanalysis.com/stocks/aapl/financials/?p=quarterly" target="_blank" rel="noopener">季度表</a>及<a href="https://stockanalysis.com/stocks/aapl/financials/balance-sheet/" target="_blank" rel="noopener">历史资产负债表</a>。年报优先，业绩快报未经审计。<a class="scope-back" href="#ref-financial-1" aria-label="返回正文引用 1">↩1</a> <a class="scope-back" href="#ref-financial-2" aria-label="返回正文引用 2">↩2</a> <a class="scope-back" href="#ref-financial-3" aria-label="返回正文引用 3">↩3</a> <a class="scope-back" href="#ref-financial-4" aria-label="返回正文引用 4">↩4</a></li><li id="scope-shareholder" value="4"><a href="https://www.sec.gov/Archives/edgar/data/320193/000210011926000139/xslSCHEDULE_13G_X02/primary_doc.xml" target="_blank" rel="noopener">Vanguard Capital Management 13G</a>，仅代表申报基准日。<a class="scope-back" href="#ref-shareholder-1" aria-label="返回正文引用 1">↩</a></li></ol></div></details>
+
+    </main>
+  </div>
+
+  <footer>
+    <div class="disclaimer">
+      免责声明:本报告为基于公开财报、公告、行情与新闻资料的整理和财务质量初筛,不构成任何投资建议,不保证未来收益。投资有风险,决策需谨慎。所有数据以公司正式披露为准。
+    </div>
+    <div>报告主体:苹果(AAPL) · 报告日期:2026-12-15</div>
+    <div>自包含离线 HTML · 内联 CSS / 极简内联 JS · 可直接在浏览器打开</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var links = document.querySelectorAll('nav.toc a');
+  var scopeNotes = document.getElementById('scope-notes');
+  function revealScopeNote(){
+    var hash = window.location.hash || '';
+    if (scopeNotes && (hash === '#scope-notes' || hash.indexOf('#scope-') === 0)) scopeNotes.open = true;
+  }
+  window.addEventListener('hashchange', revealScopeNote);
+  revealScopeNote();
+  var map = {};
+  for (var i=0;i<links.length;i++){
+    var href = links[i].getAttribute('href') || '';
+    if (href.charAt(0) === '#') map[href.slice(1)] = links[i];
+  }
+  var sections = document.querySelectorAll('main section[id]');
+  function onScroll(){
+    var pos = (window.scrollY || document.documentElement.scrollTop) + 90;
+    var cur = null;
+    for (var j=0;j<sections.length;j++){
+      if (sections[j].offsetTop <= pos) cur = sections[j].id;
+    }
+    for (var k=0;k<links.length;k++) links[k].classList.remove('active');
+    if (cur && map[cur]) {
+      map[cur].classList.add('active');
+      var act = map[cur];
+      var sc = document.getElementById('toc-scroll');
+      if (sc && act.offsetLeft < sc.scrollLeft) sc.scrollLeft = act.offsetLeft - 8;
+      if (sc && act.offsetLeft + act.offsetWidth > sc.scrollLeft + sc.clientWidth) {
+        sc.scrollLeft = act.offsetLeft + act.offsetWidth - sc.clientWidth + 8;
+      }
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
